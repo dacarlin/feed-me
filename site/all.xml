@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-11-27T21:18:33Z</updated>
+  <updated>2026-11-30T00:10:23Z</updated>
   <entry>
     <id>urn:uuid:7a38650e-4605-58b7-8107-a471c067f01c</id>
     <title>Atomic functional site scaffolding in biopolymers with RFdiffusion3.</title>
@@ -9000,8 +9000,9 @@
     <id>urn:uuid:673cd65e-cae6-543b-a5bb-abecc8dafd15</id>
     <title>Protein interactions in human pathogens revealed through deep learning.</title>
     <published>2024-09-18T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
+    <updated>2026-11-30T00:10:23Z</updated>
     <link href="https://doi.org/10.1038/s41564-024-01791-x" rel="alternate" />
+    <link href="https://doi.org/10.1101/2024.04.12.589144" rel="related" title="pubmed" />
     <category term="published" />
     <author>
       <name>Ian R Humphreys</name>
@@ -9055,8 +9056,10 @@
 &lt;p&gt;Journal: Nature microbiology&lt;/p&gt;
 &lt;p&gt;Identification of bacterial protein-protein interactions and predicting the structures of these complexes could aid in the understanding of pathogenicity mechanisms and developing treatments for infectious diseases. Here we developed RoseTTAFold2-Lite, a rapid deep learning model that leverages residue-residue coevolution and protein structure prediction to systematically identify and structurally characterize protein-protein interactions at the proteome-wide scale. Using this pipeline, we searched through 78 million pairs of proteins across 19 human bacterial pathogens and identified 1,923 confidently predicted complexes involving essential genes and 256 involving virulence factors. Many of these complexes were not previously known; we experimentally tested 12 such predictions, and half of them were validated. The predicted interactions span core metabolic and virulence pathways ranging from post-transcriptional modification to acid neutralization to outer-membrane machinery and should contribute to our understanding of the biology of these important pathogens and the design of drugs to combat them.&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.04.12.589144"&gt;pubmed (preprint) — DOI: 10.1101/2024.04.12.589144&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41564-024-01791-x"&gt;pubmed (published) — DOI: 10.1038/s41564-024-01791-x&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41564-024-01791-x"&gt;Published version — DOI: 10.1038/s41564-024-01791-x&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/39294458/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>

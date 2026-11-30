@@ -2,19 +2,19 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-11-29T17:47:52Z",
+      "last_success": "2026-11-30T00:10:23Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-11-29T17:47:52Z",
+      "last_success": "2026-11-30T00:10:23Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
-      "last_success": "2026-11-29T07:23:15Z",
+      "last_success": "2026-11-30T00:10:23Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-11-29T17:47:52Z",
+      "last_success": "2026-11-30T00:10:23Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -111,10 +111,10 @@
     "pubmed:41332722": "2026-11-29T07:23:15Z",
     "pubmed:41086805": "2026-11-29T07:23:15Z",
     "pubmed:41659604": "2026-11-29T07:23:15Z",
-    "biorxiv:10.1101/2025.11.20.689622": "2026-11-23T01:40:10Z",
-    "pubmed:41959461": "2026-11-23T12:33:20Z",
-    "pubmed:38097544": "2026-11-23T12:33:20Z",
-    "pubmed:37590357": "2026-11-23T12:33:20Z",
+    "biorxiv:10.1101/2025.11.20.689622": "2026-11-30T00:10:23Z",
+    "pubmed:41959461": "2026-11-30T00:10:23Z",
+    "pubmed:38097544": "2026-11-30T00:10:23Z",
+    "pubmed:37590357": "2026-11-30T00:10:23Z",
     "pubmed:40745094": "2026-11-24T02:12:03Z",
     "pubmed:39143214": "2026-11-24T02:12:03Z",
     "pubmed:38187589": "2026-11-24T02:12:03Z",
@@ -168,53 +168,53 @@
     "pubmed:37695922": "2026-11-27T01:43:27Z",
     "pubmed:37632837": "2026-11-27T01:43:27Z",
     "pubmed:25389263": "2026-11-27T01:43:27Z",
-    "pubmed:42926814": "2026-11-23T12:33:20Z",
-    "pubmed:41339749": "2026-11-23T12:33:20Z",
-    "pubmed:40993395": "2026-11-23T12:33:20Z",
-    "pubmed:40665050": "2026-11-23T12:33:20Z",
-    "pubmed:40542165": "2026-11-23T12:33:20Z",
-    "pubmed:40155723": "2026-11-23T12:33:20Z",
-    "pubmed:39695230": "2026-11-23T12:33:20Z",
-    "pubmed:39542025": "2026-11-23T12:33:20Z",
-    "pubmed:39294458": "2026-11-23T12:33:20Z",
-    "pubmed:39103633": "2026-11-23T12:33:20Z",
-    "pubmed:38831036": "2026-11-23T12:33:20Z",
-    "pubmed:38816644": "2026-11-23T12:33:20Z",
-    "pubmed:38724718": "2026-11-23T12:33:20Z",
-    "pubmed:38570702": "2026-11-23T12:33:20Z",
-    "pubmed:38503834": "2026-11-23T12:33:20Z",
-    "pubmed:38109936": "2026-11-23T12:33:20Z",
-    "pubmed:37770718": "2026-11-23T12:33:20Z",
-    "pubmed:37667012": "2026-11-23T12:33:20Z",
-    "pubmed:37024727": "2026-11-23T12:33:20Z",
-    "pubmed:36813896": "2026-11-23T12:33:20Z",
-    "pubmed:36522429": "2026-11-23T12:33:20Z",
-    "pubmed:35732732": "2026-11-23T12:33:20Z",
-    "pubmed:35484405": "2026-11-23T12:33:20Z",
-    "pubmed:35332283": "2026-11-23T12:33:20Z",
-    "pubmed:34853475": "2026-11-23T12:33:20Z",
-    "pubmed:34518698": "2026-11-23T12:33:20Z",
-    "pubmed:33762730": "2026-11-23T12:33:20Z",
-    "pubmed:33723378": "2026-11-23T12:33:20Z",
-    "pubmed:33408408": "2026-11-23T12:33:20Z",
-    "pubmed:32848250": "2026-11-23T12:33:20Z",
-    "pubmed:32483333": "2026-11-23T12:33:20Z",
-    "pubmed:31501561": "2026-11-23T12:33:20Z",
-    "pubmed:31341284": "2026-11-23T12:33:20Z",
-    "pubmed:31292559": "2026-11-23T12:33:20Z",
-    "pubmed:31168091": "2026-11-23T12:33:20Z",
-    "pubmed:31086346": "2026-11-23T12:33:20Z",
-    "pubmed:30568301": "2026-11-23T12:33:20Z",
-    "pubmed:30374087": "2026-11-23T12:33:20Z",
-    "pubmed:29269835": "2026-11-23T12:33:20Z",
-    "pubmed:28953867": "2026-11-23T12:33:20Z",
-    "pubmed:28604661": "2026-11-23T12:33:20Z",
-    "pubmed:27626386": "2026-11-23T12:33:20Z",
-    "pubmed:26689263": "2026-11-23T12:33:20Z",
-    "pubmed:26675729": "2026-11-23T12:33:20Z",
-    "pubmed:26641932": "2026-11-23T12:33:20Z",
-    "pubmed:26598135": "2026-11-23T12:33:20Z",
-    "pubmed:25436519": "2026-11-23T12:33:20Z",
+    "pubmed:42926814": "2026-11-30T00:10:23Z",
+    "pubmed:41339749": "2026-11-30T00:10:23Z",
+    "pubmed:40993395": "2026-11-30T00:10:23Z",
+    "pubmed:40665050": "2026-11-30T00:10:23Z",
+    "pubmed:40542165": "2026-11-30T00:10:23Z",
+    "pubmed:40155723": "2026-11-30T00:10:23Z",
+    "pubmed:39695230": "2026-11-30T00:10:23Z",
+    "pubmed:39542025": "2026-11-30T00:10:23Z",
+    "pubmed:39294458": "2026-11-30T00:10:23Z",
+    "pubmed:39103633": "2026-11-30T00:10:23Z",
+    "pubmed:38831036": "2026-11-30T00:10:23Z",
+    "pubmed:38816644": "2026-11-30T00:10:23Z",
+    "pubmed:38724718": "2026-11-30T00:10:23Z",
+    "pubmed:38570702": "2026-11-30T00:10:23Z",
+    "pubmed:38503834": "2026-11-30T00:10:23Z",
+    "pubmed:38109936": "2026-11-30T00:10:23Z",
+    "pubmed:37770718": "2026-11-30T00:10:23Z",
+    "pubmed:37667012": "2026-11-30T00:10:23Z",
+    "pubmed:37024727": "2026-11-30T00:10:23Z",
+    "pubmed:36813896": "2026-11-30T00:10:23Z",
+    "pubmed:36522429": "2026-11-30T00:10:23Z",
+    "pubmed:35732732": "2026-11-30T00:10:23Z",
+    "pubmed:35484405": "2026-11-30T00:10:23Z",
+    "pubmed:35332283": "2026-11-30T00:10:23Z",
+    "pubmed:34853475": "2026-11-30T00:10:23Z",
+    "pubmed:34518698": "2026-11-30T00:10:23Z",
+    "pubmed:33762730": "2026-11-30T00:10:23Z",
+    "pubmed:33723378": "2026-11-30T00:10:23Z",
+    "pubmed:33408408": "2026-11-30T00:10:23Z",
+    "pubmed:32848250": "2026-11-30T00:10:23Z",
+    "pubmed:32483333": "2026-11-30T00:10:23Z",
+    "pubmed:31501561": "2026-11-30T00:10:23Z",
+    "pubmed:31341284": "2026-11-30T00:10:23Z",
+    "pubmed:31292559": "2026-11-30T00:10:23Z",
+    "pubmed:31168091": "2026-11-30T00:10:23Z",
+    "pubmed:31086346": "2026-11-30T00:10:23Z",
+    "pubmed:30568301": "2026-11-30T00:10:23Z",
+    "pubmed:30374087": "2026-11-30T00:10:23Z",
+    "pubmed:29269835": "2026-11-30T00:10:23Z",
+    "pubmed:28953867": "2026-11-30T00:10:23Z",
+    "pubmed:28604661": "2026-11-30T00:10:23Z",
+    "pubmed:27626386": "2026-11-30T00:10:23Z",
+    "pubmed:26689263": "2026-11-30T00:10:23Z",
+    "pubmed:26675729": "2026-11-30T00:10:23Z",
+    "pubmed:26641932": "2026-11-30T00:10:23Z",
+    "pubmed:26598135": "2026-11-30T00:10:23Z",
+    "pubmed:25436519": "2026-11-30T00:10:23Z",
     "pubmed:39714958": "2026-11-24T02:12:03Z",
     "pubmed:36493355": "2026-11-24T02:12:03Z",
     "biorxiv:10.1101/2024.06.24.600095": "2026-11-27T01:43:27Z",
@@ -225,19 +225,19 @@
     "pubmed:30012568": "2026-11-29T07:23:15Z",
     "pubmed:29927110": "2026-11-29T07:23:15Z",
     "pubmed:24682825": "2026-11-29T07:23:15Z",
-    "pubmed:30152054": "2026-11-23T12:33:20Z",
-    "pubmed:29496879": "2026-11-23T12:33:20Z",
-    "pubmed:28784799": "2026-11-23T12:33:20Z",
-    "pubmed:27633552": "2026-11-23T12:33:20Z",
-    "pubmed:26873166": "2026-11-23T12:33:20Z",
-    "pubmed:26553805": "2026-11-23T12:33:20Z",
-    "pubmed:25902402": "2026-11-23T12:33:20Z",
+    "pubmed:30152054": "2026-11-30T00:10:23Z",
+    "pubmed:29496879": "2026-11-30T00:10:23Z",
+    "pubmed:28784799": "2026-11-30T00:10:23Z",
+    "pubmed:27633552": "2026-11-30T00:10:23Z",
+    "pubmed:26873166": "2026-11-30T00:10:23Z",
+    "pubmed:26553805": "2026-11-30T00:10:23Z",
+    "pubmed:25902402": "2026-11-30T00:10:23Z",
     "pubmed:43003026": "2026-11-24T02:12:03Z",
     "pubmed:43003839": "2026-11-24T02:12:03Z",
     "pubmed:40894640": "2026-11-26T03:32:33Z",
     "pubmed:42258711": "2026-11-27T01:43:27Z",
     "biorxiv:10.64898/2026.04.26.720818": "2026-11-27T01:43:27Z",
-    "pubmed:42995841": "2026-11-23T12:33:20Z",
+    "pubmed:42995841": "2026-11-30T00:10:23Z",
     "pubmed:37131615": "2026-11-25T08:29:05Z",
     "biorxiv:10.64898/2026.11.17.767279": "2026-11-26T03:32:33Z",
     "pubmed:43053449": "2026-11-26T03:32:33Z",
@@ -283,14 +283,15 @@
     "pubmed:31296772": "2026-11-29T07:23:15Z",
     "pubmed:41117072": "2026-11-29T07:23:15Z",
     "pubmed:40489013": "2026-11-29T07:23:15Z",
-    "pubmed:41519898": "2026-11-23T12:33:20Z",
+    "pubmed:41519898": "2026-11-30T00:10:23Z",
     "pubmed:36305767": "2026-11-24T02:12:03Z",
     "pubmed:37996753": "2026-11-24T23:52:47Z",
     "pubmed:40744494": "2026-11-25T19:14:19Z",
     "pubmed:39386640": "2026-11-25T19:14:19Z",
     "pubmed:43084643": "2026-11-26T03:32:33Z",
     "pubmed:43100275": "2026-11-27T12:14:26Z",
-    "pubmed:43100765": "2026-11-27T21:18:33Z"
+    "pubmed:43100765": "2026-11-27T21:18:33Z",
+    "pubmed:38645026": "2026-11-30T00:10:23Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -38995,7 +38996,7 @@
     "urn:uuid:673cd65e-cae6-543b-a5bb-abecc8dafd15": {
       "id": "urn:uuid:673cd65e-cae6-543b-a5bb-abecc8dafd15",
       "first_seen": "2026-11-02T21:41:53Z",
-      "updated": "2026-11-02T21:41:53Z",
+      "updated": "2026-11-30T00:10:23Z",
       "records": {
         "pubmed:39294458": {
           "source": "pubmed",
@@ -39143,6 +39144,106 @@
               "evidence": "PubMed UpdateOf; target must be a preprint"
             }
           ]
+        },
+        "pubmed:38645026": {
+          "source": "pubmed",
+          "source_id": "38645026",
+          "title": "Essential and virulence-related protein interactions of pathogens revealed through deep learning.",
+          "authors": [
+            {
+              "name": "Ian R Humphreys",
+              "affiliations": [],
+              "orcid": "0000-0002-3058-6714"
+            },
+            {
+              "name": "Jing Zhang",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Minkyung Baek",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Yaxi Wang",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Aditya Krishnakumar",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Jimin Pei",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Ivan Anishchenko",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Catherine A Tower",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Blake A Jackson",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Thulasi Warrier",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Deborah T Hung",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "S Brook Peterson",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Joseph D Mougous",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "Qian Cong",
+              "affiliations": [],
+              "orcid": null
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [],
+              "orcid": null
+            }
+          ],
+          "abstract": "Identification of bacterial protein-protein interactions and predicting the structures of the complexes could aid in the understanding of pathogenicity mechanisms and developing treatments for infectious diseases. Here, we developed a deep learning-based pipeline that leverages residue-residue coevolution and protein structure prediction to systematically identify and structurally characterize protein-protein interactions at the proteome-wide scale. Using this pipeline, we searched through 78 million pairs of proteins across 19 human bacterial pathogens and identified 1923 confidently predicted complexes involving essential genes and 256 involving virulence factors. Many of these complexes were not previously known; we experimentally tested 12 such predictions, and half of them were validated. The predicted interactions span core metabolic and virulence pathways ranging from post-transcriptional modification to acid neutralization to outer membrane machinery and should contribute to our understanding of the biology of these important pathogens and the design of drugs to combat them.",
+          "date": "2024-04-12",
+          "url": "https://doi.org/10.1101/2024.04.12.589144",
+          "doi": "10.1101/2024.04.12.589144",
+          "status": "preprint",
+          "journal": "bioRxiv : the preprint server for biology",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [
+            "pmc:PMC11030334"
+          ],
+          "relations": [
+            {
+              "kind": "is_preprint_of",
+              "target": "pubmed:39294458",
+              "evidence": "PubMed preprint UpdateIn"
+            }
+          ]
         }
       },
       "matched_researchers": {
@@ -39158,6 +39259,14 @@
                 "orcid": "0000-0001-7896-6217"
               }
             ]
+          },
+          {
+            "record": "pubmed:38645026",
+            "matched": true,
+            "reason": "identity inherited through a strong work identifier",
+            "via_work": "urn:uuid:673cd65e-cae6-543b-a5bb-abecc8dafd15",
+            "via_record": "pubmed:39294458",
+            "method": "explicit_relationship"
           }
         ]
       },
@@ -39166,6 +39275,20 @@
           "record": "pubmed:39294458",
           "method": "new_work",
           "reason": "no existing work"
+        },
+        {
+          "record": "pubmed:38645026",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:38645026",
+            "pubmed:39294458"
+          ],
+          "evidence": [
+            "PubMed UpdateOf; target must be a preprint",
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:39294458"
         }
       ],
       "published": "2024-09-18T00:00:00Z"
