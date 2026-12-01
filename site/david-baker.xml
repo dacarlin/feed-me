@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-11-30T08:16:46Z</updated>
+  <updated>2026-12-01T16:01:46Z</updated>
   <entry>
     <id>urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8</id>
     <title>Template-based RNA structure prediction advanced through a blind code competition</title>
@@ -824,6 +824,35 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;biorxiv (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;pubmed (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:f648394e-290d-500e-8f47-5baeb27194d1</id>
+    <title>Binding of a Macrocyclic Nonapeptide Inhibitor to Histone Deacetylase 6.</title>
+    <published>2026-11-03T00:00:00Z</published>
+    <updated>2026-12-01T16:01:46Z</updated>
+    <link href="https://doi.org/10.64898/2026.10.10.758213" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Abraham Eafa</name>
+    </author>
+    <author>
+      <name>Parisa Hosseinzadeh</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>David W Christianson</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Abraham Eafa; Parisa Hosseinzadeh; David Baker; David W Christianson&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-11-03&lt;/p&gt;
+&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
+&lt;p&gt;Histone deacetylase 6 (HDAC6) plays an essential role in the regulation of post-translational lysine acetylation. Myriad biological processes depend on the precise regulation of lysine acetylation-deacetylation cycles, and their dysregulation is linked to human pathologies such as cancer and neurodegeneration. Broad-specificity HDAC inhibitors are efficacious in treating disease, but the inhibitors currently approved for clinical use often cause deleterious side effects due to inhibition of multiple HDAC isozymes as well as other zinc enzymes. Cyclic peptides comprise novel platforms that, in principle, can be tailored for affinity and selectivity. A key advantage of cyclic peptide design is the ability to incorporate both canonical and noncanonical amino acids. As part of our program focusing on cyclic peptide HDAC inhibitors, we now report the 1.9-Å resolution crystal structure of HDAC6 CD2 complexed with macrocyclic nonapeptide 1. The structure reveals zinc coordination by a noncanonical thiolate-containing amino acid, plus direct and water-mediated enzyme-inhibitor hydrogen bonds that contribute to nanomolar inhibitory potency. Structural comparisons with previously reported HDAC6 CD2 complexes with tetrapeptide and octapeptide macrocycles reveal similar networks of direct and water-mediated interactions. Given the surge of interest in cyclic peptide inhibitors, fueled in part by advances in computational design approaches, the crystal structure of the HDAC6 CD2-1 complex sets an important foundation for further development of macrocyclic peptide inhibitors.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.10.10.758213"&gt;pubmed (preprint) — DOI: 10.64898/2026.10.10.758213&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -9039,6 +9068,102 @@
 &lt;/ul&gt;</content>
   </entry>
   <entry>
+    <id>urn:uuid:ca75994b-bc55-542d-a87f-bd297b8cba93</id>
+    <title>Preclinical proof of principle for orally delivered Th17 antagonist miniproteins.</title>
+    <published>2024-06-26T00:00:00Z</published>
+    <updated>2026-12-01T16:01:46Z</updated>
+    <link href="https://doi.org/10.1016/j.cell.2024.05.052" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Stephanie Berger</name>
+    </author>
+    <author>
+      <name>Franziska Seeger</name>
+    </author>
+    <author>
+      <name>Ta-Yi Yu</name>
+    </author>
+    <author>
+      <name>Merve Aydin</name>
+    </author>
+    <author>
+      <name>Huilin Yang</name>
+    </author>
+    <author>
+      <name>Daniel Rosenblum</name>
+    </author>
+    <author>
+      <name>Laure Guenin-Macé</name>
+    </author>
+    <author>
+      <name>Caleb Glassman</name>
+    </author>
+    <author>
+      <name>Lauren Arguinchona</name>
+    </author>
+    <author>
+      <name>Catherine Sniezek</name>
+    </author>
+    <author>
+      <name>Alyssa Blackstone</name>
+    </author>
+    <author>
+      <name>Lauren Carter</name>
+    </author>
+    <author>
+      <name>Rashmi Ravichandran</name>
+    </author>
+    <author>
+      <name>Maggie Ahlrichs</name>
+    </author>
+    <author>
+      <name>Michael Murphy</name>
+    </author>
+    <author>
+      <name>Ingrid Swanson Pultz</name>
+    </author>
+    <author>
+      <name>Alex Kang</name>
+    </author>
+    <author>
+      <name>Asim K Bera</name>
+    </author>
+    <author>
+      <name>Lance Stewart</name>
+    </author>
+    <author>
+      <name>K Christopher Garcia</name>
+    </author>
+    <author>
+      <name>Shruti Naik</name>
+    </author>
+    <author>
+      <name>Jamie B Spangler</name>
+    </author>
+    <author>
+      <name>Florian Beigel</name>
+    </author>
+    <author>
+      <name>Matthias Siebeck</name>
+    </author>
+    <author>
+      <name>Roswitha Gropp</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Stephanie Berger; Franziska Seeger; Ta-Yi Yu; Merve Aydin; Huilin Yang; Daniel Rosenblum; Laure Guenin-Macé; Caleb Glassman; Lauren Arguinchona; Catherine Sniezek; Alyssa Blackstone; Lauren Carter; Rashmi Ravichandran; Maggie Ahlrichs; Michael Murphy; Ingrid Swanson Pultz; Alex Kang; Asim K Bera; Lance Stewart; K Christopher Garcia; Shruti Naik; Jamie B Spangler; Florian Beigel; Matthias Siebeck; Roswitha Gropp; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2024-06-26&lt;/p&gt;
+&lt;p&gt;Journal: Cell&lt;/p&gt;
+&lt;p&gt;Interleukin (IL)-23 and IL-17 are well-validated therapeutic targets in autoinflammatory diseases. Antibodies targeting IL-23 and IL-17 have shown clinical efficacy but are limited by high costs, safety risks, lack of sustained efficacy, and poor patient convenience as they require parenteral administration. Here, we present designed miniproteins inhibiting IL-23R and IL-17 with antibody-like, low picomolar affinities at a fraction of the molecular size. The minibinders potently block cell signaling in vitro and are extremely stable, enabling oral administration and low-cost manufacturing. The orally administered IL-23R minibinder shows efficacy better than a clinical anti-IL-23 antibody in mouse colitis and has a favorable pharmacokinetics (PK) and biodistribution profile in rats. This work demonstrates that orally administered de novo-designed minibinders can reach a therapeutic target past the gut epithelial barrier. With high potency, gut stability, and straightforward manufacturability, de novo-designed minibinders are a promising modality for oral biologics.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.cell.2024.05.052"&gt;pubmed (published) — DOI: 10.1016/j.cell.2024.05.052&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.cell.2024.05.052"&gt;Published version — DOI: 10.1016/j.cell.2024.05.052&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>urn:uuid:92a0e118-1577-5a2d-b7d2-8cda4d4fd789</id>
     <title>Modulation of FGF pathway signaling and vascular differentiation using designed oligomeric assemblies.</title>
     <published>2024-06-10T00:00:00Z</published>
@@ -9573,6 +9698,90 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.adk1687"&gt;pubmed (published) — DOI: 10.1126/science.adk1687&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.adk1687"&gt;Published version — DOI: 10.1126/science.adk1687&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:fa5104b2-335f-5589-8437-8248d0636961</id>
+    <title>Generalized biomolecular modeling and design with RoseTTAFold All-Atom.</title>
+    <published>2024-04-19T00:00:00Z</published>
+    <updated>2026-12-01T16:01:46Z</updated>
+    <link href="https://doi.org/10.1126/science.adl2528" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Rohith Krishna</name>
+    </author>
+    <author>
+      <name>Jue Wang</name>
+    </author>
+    <author>
+      <name>Woody Ahern</name>
+    </author>
+    <author>
+      <name>Pascal Sturmfels</name>
+    </author>
+    <author>
+      <name>Preetham Venkatesh</name>
+    </author>
+    <author>
+      <name>Indrek Kalvet</name>
+    </author>
+    <author>
+      <name>Gyu Rie Lee</name>
+    </author>
+    <author>
+      <name>Felix S Morey-Burrows</name>
+    </author>
+    <author>
+      <name>Ivan Anishchenko</name>
+    </author>
+    <author>
+      <name>Ian R Humphreys</name>
+    </author>
+    <author>
+      <name>Ryan McHugh</name>
+    </author>
+    <author>
+      <name>Dionne Vafeados</name>
+    </author>
+    <author>
+      <name>Xinting Li</name>
+    </author>
+    <author>
+      <name>George A Sutherland</name>
+    </author>
+    <author>
+      <name>Andrew Hitchcock</name>
+    </author>
+    <author>
+      <name>C Neil Hunter</name>
+    </author>
+    <author>
+      <name>Alex Kang</name>
+    </author>
+    <author>
+      <name>Evans Brackenbrough</name>
+    </author>
+    <author>
+      <name>Asim K Bera</name>
+    </author>
+    <author>
+      <name>Minkyung Baek</name>
+    </author>
+    <author>
+      <name>Frank DiMaio</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Rohith Krishna; Jue Wang; Woody Ahern; Pascal Sturmfels; Preetham Venkatesh; Indrek Kalvet; Gyu Rie Lee; Felix S Morey-Burrows; Ivan Anishchenko; Ian R Humphreys; Ryan McHugh; Dionne Vafeados; Xinting Li; George A Sutherland; Andrew Hitchcock; C Neil Hunter; Alex Kang; Evans Brackenbrough; Asim K Bera; Minkyung Baek; Frank DiMaio; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2024-04-19&lt;/p&gt;
+&lt;p&gt;Journal: Science (New York, N.Y.)&lt;/p&gt;
+&lt;p&gt;Deep-learning methods have revolutionized protein structure prediction and design but are presently limited to protein-only systems. We describe RoseTTAFold All-Atom (RFAA), which combines a residue-based representation of amino acids and DNA bases with an atomic representation of all other groups to model assemblies that contain proteins, nucleic acids, small molecules, metals, and covalent modifications, given their sequences and chemical structures. By fine-tuning on denoising tasks, we developed RFdiffusion All-Atom (RFdiffusionAA), which builds protein structures around small molecules. Starting from random distributions of amino acid residues surrounding target small molecules, we designed and experimentally validated, through crystallography and binding measurements, proteins that bind the cardiac disease therapeutic digoxigenin, the enzymatic cofactor heme, and the light-harvesting molecule bilin.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.adl2528"&gt;pubmed (published) — DOI: 10.1126/science.adl2528&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.adl2528"&gt;Published version — DOI: 10.1126/science.adl2528&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14342,231 +14551,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1274-4"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1274-4&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1274-4"&gt;Published version — DOI: 10.1038/s41586-019-1274-4&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:cbf5755e-57a5-5eb7-a9fe-c583fe2e2f1c</id>
-    <title>Receptor subtype discrimination using extensive shape complementary designed interfaces.</title>
-    <published>2019-05-13T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41594-019-0224-z" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Luke T Dang</name>
-    </author>
-    <author>
-      <name>Yi Miao</name>
-    </author>
-    <author>
-      <name>Andrew Ha</name>
-    </author>
-    <author>
-      <name>Kanako Yuki</name>
-    </author>
-    <author>
-      <name>Keunwan Park</name>
-    </author>
-    <author>
-      <name>Claudia Y Janda</name>
-    </author>
-    <author>
-      <name>Kevin M Jude</name>
-    </author>
-    <author>
-      <name>Kritika Mohan</name>
-    </author>
-    <author>
-      <name>Nhi Ha</name>
-    </author>
-    <author>
-      <name>Mario Vallon</name>
-    </author>
-    <author>
-      <name>Jenny Yuan</name>
-    </author>
-    <author>
-      <name>José G Vilches-Moure</name>
-    </author>
-    <author>
-      <name>Calvin J Kuo</name>
-    </author>
-    <author>
-      <name>K Christopher Garcia</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Luke T Dang; Yi Miao; Andrew Ha; Kanako Yuki; Keunwan Park; Claudia Y Janda; Kevin M Jude; Kritika Mohan; Nhi Ha; Mario Vallon; Jenny Yuan; José G Vilches-Moure; Calvin J Kuo; K Christopher Garcia; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-05-13&lt;/p&gt;
-&lt;p&gt;Journal: Nature structural &amp;amp; molecular biology&lt;/p&gt;
-&lt;p&gt;To discriminate between closely related members of a protein family that differ at a limited number of spatially distant positions is a challenge for drug discovery. We describe a combined computational design and experimental selection approach for generating binders targeting functional sites with large, shape complementary interfaces to read out subtle sequence differences for subtype-specific antagonism. Repeat proteins are computationally docked against a functionally relevant region of the target protein surface that varies in the different subtypes, and the interface sequences are optimized for affinity and specificity first computationally and then experimentally. We used this approach to generate a series of human Frizzled (Fz) subtype-selective antagonists with extensive shape complementary interaction surfaces considerably larger than those of repeat proteins selected from random libraries. In vivo administration revealed that Wnt-dependent pericentral liver gene expression involves multiple Fz subtypes, while maintenance of the intestinal crypt stem cell compartment involves only a limited subset.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41594-019-0224-z"&gt;pubmed (published) — DOI: 10.1038/s41594-019-0224-z&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41594-019-0224-z"&gt;Published version — DOI: 10.1038/s41594-019-0224-z&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:c9cb3847-c77a-5705-80f1-7c79f8a834b0</id>
-    <title>Induction of Potent Neutralizing Antibody Responses by a Designed Protein Nanoparticle Vaccine for Respiratory Syncytial Virus.</title>
-    <published>2019-03-07T00:00:00Z</published>
-    <updated>2026-11-21T10:58:20Z</updated>
-    <link href="https://doi.org/10.1016/j.cell.2019.01.046" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Jessica Marcandalli</name>
-    </author>
-    <author>
-      <name>Brooke Fiala</name>
-    </author>
-    <author>
-      <name>Sebastian Ols</name>
-    </author>
-    <author>
-      <name>Michela Perotti</name>
-    </author>
-    <author>
-      <name>Willem de van der Schueren</name>
-    </author>
-    <author>
-      <name>Joost Snijder</name>
-    </author>
-    <author>
-      <name>Edgar Hodge</name>
-    </author>
-    <author>
-      <name>Mark Benhaim</name>
-    </author>
-    <author>
-      <name>Rashmi Ravichandran</name>
-    </author>
-    <author>
-      <name>Lauren Carter</name>
-    </author>
-    <author>
-      <name>Will Sheffler</name>
-    </author>
-    <author>
-      <name>Livia Brunner</name>
-    </author>
-    <author>
-      <name>Maria Lawrenz</name>
-    </author>
-    <author>
-      <name>Patrice Dubois</name>
-    </author>
-    <author>
-      <name>Antonio Lanzavecchia</name>
-    </author>
-    <author>
-      <name>Federica Sallusto</name>
-    </author>
-    <author>
-      <name>Kelly K Lee</name>
-    </author>
-    <author>
-      <name>David Veesler</name>
-    </author>
-    <author>
-      <name>Colin E Correnti</name>
-    </author>
-    <author>
-      <name>Lance J Stewart</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Karin Loré</name>
-    </author>
-    <author>
-      <name>Laurent Perez</name>
-    </author>
-    <author>
-      <name>Neil P King</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Jessica Marcandalli; Brooke Fiala; Sebastian Ols; Michela Perotti; Willem de van der Schueren; Joost Snijder; Edgar Hodge; Mark Benhaim; Rashmi Ravichandran; Lauren Carter; Will Sheffler; Livia Brunner; Maria Lawrenz; Patrice Dubois; Antonio Lanzavecchia; Federica Sallusto; Kelly K Lee; David Veesler; Colin E Correnti; Lance J Stewart; David Baker; Karin Loré; Laurent Perez; Neil P King&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-03-07&lt;/p&gt;
-&lt;p&gt;Journal: Cell&lt;/p&gt;
-&lt;p&gt;Respiratory syncytial virus (RSV) is a worldwide public health concern for which no vaccine is available. Elucidation of the prefusion structure of the RSV F glycoprotein and its identification as the main target of neutralizing antibodies have provided new opportunities for development of an effective vaccine. Here, we describe the structure-based design of a self-assembling protein nanoparticle presenting a prefusion-stabilized variant of the F glycoprotein trimer (DS-Cav1) in a repetitive array on the nanoparticle exterior. The two-component nature of the nanoparticle scaffold enabled the production of highly ordered, monodisperse immunogens that display DS-Cav1 at controllable density. In mice and nonhuman primates, the full-valency nanoparticle immunogen displaying 20 DS-Cav1 trimers induced neutralizing antibody responses ∼10-fold higher than trimeric DS-Cav1. These results motivate continued development of this promising nanoparticle RSV vaccine candidate and establish computationally designed two-component nanoparticles as a robust and customizable platform for structure-based vaccine design.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.cell.2019.01.046"&gt;pubmed (published) — DOI: 10.1016/j.cell.2019.01.046&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.cell.2019.01.046"&gt;Published version — DOI: 10.1016/j.cell.2019.01.046&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:a3664d1b-b2f5-5776-802d-0597fd727626</id>
-    <title>Programmable design of orthogonal protein heterodimers.</title>
-    <published>2018-12-19T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41586-018-0802-y" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Zibo Chen</name>
-    </author>
-    <author>
-      <name>Scott E Boyken</name>
-    </author>
-    <author>
-      <name>Mengxuan Jia</name>
-    </author>
-    <author>
-      <name>Florian Busch</name>
-    </author>
-    <author>
-      <name>David Flores-Solis</name>
-    </author>
-    <author>
-      <name>Matthew J Bick</name>
-    </author>
-    <author>
-      <name>Peilong Lu</name>
-    </author>
-    <author>
-      <name>Zachary L VanAernum</name>
-    </author>
-    <author>
-      <name>Aniruddha Sahasrabuddhe</name>
-    </author>
-    <author>
-      <name>Robert A Langan</name>
-    </author>
-    <author>
-      <name>Sherry Bermeo</name>
-    </author>
-    <author>
-      <name>T J Brunette</name>
-    </author>
-    <author>
-      <name>Vikram Khipple Mulligan</name>
-    </author>
-    <author>
-      <name>Lauren P Carter</name>
-    </author>
-    <author>
-      <name>Frank DiMaio</name>
-    </author>
-    <author>
-      <name>Nikolaos G Sgourakis</name>
-    </author>
-    <author>
-      <name>Vicki H Wysocki</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Zibo Chen; Scott E Boyken; Mengxuan Jia; Florian Busch; David Flores-Solis; Matthew J Bick; Peilong Lu; Zachary L VanAernum; Aniruddha Sahasrabuddhe; Robert A Langan; Sherry Bermeo; T J Brunette; Vikram Khipple Mulligan; Lauren P Carter; Frank DiMaio; Nikolaos G Sgourakis; Vicki H Wysocki; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2018-12-19&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;Specificity of interactions between two DNA strands, or between protein and DNA, is often achieved by varying bases or side chains coming off the DNA or protein backbone-for example, the bases participating in Watson-Crick pairing in the double helix, or the side chains contacting DNA in TALEN-DNA complexes. By contrast, specificity of protein-protein interactions usually involves backbone shape complementarity1, which is less modular and hence harder to generalize. Coiled-coil heterodimers are an exception, but the restricted geometry of interactions across the heterodimer interface (primarily at the heptad a and d positions2) limits the number of orthogonal pairs that can be created simply by varying side-chain interactions3,4. Here we show that protein-protein interaction specificity can be achieved using extensive and modular side-chain hydrogen-bond networks. We used the Crick generating equations5 to produce millions of four-helix backbones with varying degrees of supercoiling around a central axis, identified those accommodating extensive hydrogen-bond networks, and used Rosetta to connect pairs of helices with short loops and to optimize the remainder of the sequence. Of 97 such designs expressed in Escherichia coli, 65 formed constitutive heterodimers, and the crystal structures of four designs were in close agreement with the computational models and confirmed the designed hydrogen-bond networks. In cells, six heterodimers were fully orthogonal, and in vitro-following mixing of 32 chains from 16 heterodimer designs, denaturation in 5 M guanidine hydrochloride and reannealing-almost all of the interactions observed by native mass spectrometry were between the designed cognate pairs. The ability to design orthogonal protein heterodimers should enable sophisticated protein-based control logic for synthetic biology, and illustrates that nature has not fully explored the possibilities for programmable biomolecular interaction modalities.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-018-0802-y"&gt;pubmed (published) — DOI: 10.1038/s41586-018-0802-y&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-018-0802-y"&gt;Published version — DOI: 10.1038/s41586-018-0802-y&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

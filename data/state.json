@@ -2,19 +2,19 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-11-30T22:30:13Z",
+      "last_success": "2026-12-01T16:01:46Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-11-30T22:30:13Z",
+      "last_success": "2026-12-01T16:01:46Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
-      "last_success": "2026-11-30T00:10:23Z",
+      "last_success": "2026-12-01T16:01:46Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-11-30T22:30:13Z",
+      "last_success": "2026-12-01T16:01:46Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -115,9 +115,9 @@
     "pubmed:41959461": "2026-11-30T00:10:23Z",
     "pubmed:38097544": "2026-11-30T00:10:23Z",
     "pubmed:37590357": "2026-11-30T00:10:23Z",
-    "pubmed:40745094": "2026-11-24T02:12:03Z",
-    "pubmed:39143214": "2026-11-24T02:12:03Z",
-    "pubmed:38187589": "2026-11-24T02:12:03Z",
+    "pubmed:40745094": "2026-12-01T16:01:46Z",
+    "pubmed:39143214": "2026-12-01T16:01:46Z",
+    "pubmed:38187589": "2026-12-01T16:01:46Z",
     "pubmed:39695145": "2026-11-25T08:29:05Z",
     "pubmed:39024436": "2026-11-25T08:29:05Z",
     "pubmed:38861993": "2026-11-25T08:29:05Z",
@@ -131,11 +131,11 @@
     "pubmed:40450691": "2026-11-27T01:43:27Z",
     "pubmed:40145385": "2026-11-27T01:43:27Z",
     "pubmed:34622888": "2026-11-29T07:23:15Z",
-    "pubmed:36397834": "2026-11-24T02:12:03Z",
+    "pubmed:36397834": "2026-12-01T16:01:46Z",
     "pubmed:36108048": "2026-11-25T08:29:05Z",
     "pubmed:42523218": "2026-11-28T07:44:55Z",
     "pubmed:40940539": "2026-11-28T07:44:55Z",
-    "biorxiv:10.64898/2026.10.02.756307": "2026-11-24T02:12:03Z",
+    "biorxiv:10.64898/2026.10.02.756307": "2026-12-01T16:01:46Z",
     "pubmed:41339547": "2026-11-25T08:29:05Z",
     "pubmed:40739343": "2026-11-25T08:29:05Z",
     "pubmed:39695226": "2026-11-25T08:29:05Z",
@@ -155,7 +155,7 @@
     "pubmed:42818144": "2026-11-27T01:43:27Z",
     "pubmed:40120690": "2026-11-27T01:43:27Z",
     "pubmed:37433327": "2026-11-29T07:23:15Z",
-    "biorxiv:10.64898/2026.10.19.760300": "2026-11-24T02:12:03Z",
+    "biorxiv:10.64898/2026.10.19.760300": "2026-12-01T16:01:46Z",
     "biorxiv:10.64898/2026.10.19.759896": "2026-11-25T08:29:05Z",
     "pubmed:38662830": "2026-11-26T03:32:33Z",
     "pubmed:24352111": "2026-11-26T03:32:33Z",
@@ -163,7 +163,7 @@
     "pubmed:38289949": "2026-11-28T07:44:55Z",
     "pubmed:37398067": "2026-11-28T07:44:55Z",
     "pubmed:42926493": "2026-11-29T07:23:15Z",
-    "pubmed:41332739": "2026-11-24T02:12:03Z",
+    "pubmed:41332739": "2026-12-01T16:01:46Z",
     "pubmed:40631088": "2026-11-27T01:43:27Z",
     "pubmed:37695922": "2026-11-27T01:43:27Z",
     "pubmed:37632837": "2026-11-27T01:43:27Z",
@@ -215,8 +215,8 @@
     "pubmed:26641932": "2026-11-30T00:10:23Z",
     "pubmed:26598135": "2026-11-30T00:10:23Z",
     "pubmed:25436519": "2026-11-30T00:10:23Z",
-    "pubmed:39714958": "2026-11-24T02:12:03Z",
-    "pubmed:36493355": "2026-11-24T02:12:03Z",
+    "pubmed:39714958": "2026-12-01T16:01:46Z",
+    "pubmed:36493355": "2026-12-01T16:01:46Z",
     "biorxiv:10.1101/2024.06.24.600095": "2026-11-27T01:43:27Z",
     "pubmed:42995993": "2026-11-29T07:23:15Z",
     "pubmed:42995956": "2026-11-29T07:23:15Z",
@@ -232,8 +232,8 @@
     "pubmed:26873166": "2026-11-30T00:10:23Z",
     "pubmed:26553805": "2026-11-30T00:10:23Z",
     "pubmed:25902402": "2026-11-30T00:10:23Z",
-    "pubmed:43003026": "2026-11-24T02:12:03Z",
-    "pubmed:43003839": "2026-11-24T02:12:03Z",
+    "pubmed:43003026": "2026-12-01T16:01:46Z",
+    "pubmed:43003839": "2026-12-01T16:01:46Z",
     "pubmed:40894640": "2026-11-26T03:32:33Z",
     "pubmed:42258711": "2026-11-27T01:43:27Z",
     "biorxiv:10.64898/2026.04.26.720818": "2026-11-27T01:43:27Z",
@@ -284,15 +284,18 @@
     "pubmed:41117072": "2026-11-29T07:23:15Z",
     "pubmed:40489013": "2026-11-29T07:23:15Z",
     "pubmed:41519898": "2026-11-30T00:10:23Z",
-    "pubmed:36305767": "2026-11-24T02:12:03Z",
-    "pubmed:37996753": "2026-11-24T23:52:47Z",
+    "pubmed:36305767": "2026-12-01T16:01:46Z",
+    "pubmed:37996753": "2026-12-01T16:01:46Z",
     "pubmed:40744494": "2026-11-25T19:14:19Z",
     "pubmed:39386640": "2026-11-25T19:14:19Z",
     "pubmed:43084643": "2026-11-26T03:32:33Z",
     "pubmed:43100275": "2026-11-27T12:14:26Z",
     "pubmed:43100765": "2026-11-27T21:18:33Z",
     "pubmed:38645026": "2026-11-30T00:10:23Z",
-    "biorxiv:10.64898/2025.12.30.696949": "2026-11-30T08:16:46Z"
+    "biorxiv:10.64898/2025.12.30.696949": "2026-11-30T08:16:46Z",
+    "pubmed:43060075": "2026-12-01T16:01:46Z",
+    "pubmed:38936360": "2026-12-01T16:01:46Z",
+    "pubmed:38452047": "2026-12-01T16:01:46Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -52002,6 +52005,546 @@
         }
       ],
       "published": "2026-11-16T00:00:00Z"
+    },
+    "urn:uuid:fa5104b2-335f-5589-8437-8248d0636961": {
+      "id": "urn:uuid:fa5104b2-335f-5589-8437-8248d0636961",
+      "first_seen": "2026-12-01T16:01:46Z",
+      "updated": "2026-12-01T16:01:46Z",
+      "records": {
+        "pubmed:38452047": {
+          "source": "pubmed",
+          "source_id": "38452047",
+          "title": "Generalized biomolecular modeling and design with RoseTTAFold All-Atom.",
+          "authors": [
+            {
+              "name": "Rohith Krishna",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0009-0003-6387-9622"
+            },
+            {
+              "name": "Jue Wang",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-1139-6640"
+            },
+            {
+              "name": "Woody Ahern",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Paul G. Allen School of Computer Science and Engineering, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0009-0006-1247-8847"
+            },
+            {
+              "name": "Pascal Sturmfels",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Paul G. Allen School of Computer Science and Engineering, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Preetham Venkatesh",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Graduate Program in Biological Physics, Structure and Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-0089-9365"
+            },
+            {
+              "name": "Indrek Kalvet",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-6610-2857"
+            },
+            {
+              "name": "Gyu Rie Lee",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-9119-5303"
+            },
+            {
+              "name": "Felix S Morey-Burrows",
+              "affiliations": [
+                "School of Biosciences, University of Sheffield, Sheffield S10 2TN, UK."
+              ],
+              "orcid": "0009-0005-2309-6062"
+            },
+            {
+              "name": "Ivan Anishchenko",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Ian R Humphreys",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-3058-6714"
+            },
+            {
+              "name": "Ryan McHugh",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Graduate Program in Biological Physics, Structure and Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Dionne Vafeados",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-2560-8907"
+            },
+            {
+              "name": "Xinting Li",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0001-5559-7578"
+            },
+            {
+              "name": "George A Sutherland",
+              "affiliations": [
+                "School of Biosciences, University of Sheffield, Sheffield S10 2TN, UK."
+              ],
+              "orcid": "0000-0002-6319-4637"
+            },
+            {
+              "name": "Andrew Hitchcock",
+              "affiliations": [
+                "School of Biosciences, University of Sheffield, Sheffield S10 2TN, UK."
+              ],
+              "orcid": "0000-0001-6572-434X"
+            },
+            {
+              "name": "C Neil Hunter",
+              "affiliations": [
+                "School of Biosciences, University of Sheffield, Sheffield S10 2TN, UK."
+              ],
+              "orcid": "0000-0003-2533-9783"
+            },
+            {
+              "name": "Alex Kang",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0001-5487-0499"
+            },
+            {
+              "name": "Evans Brackenbrough",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0009-0004-1476-0219"
+            },
+            {
+              "name": "Asim K Bera",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0001-9473-2912"
+            },
+            {
+              "name": "Minkyung Baek",
+              "affiliations": [
+                "School of Biological Sciences, Seoul National University, Seoul 08826, Republic of Korea."
+              ],
+              "orcid": "0000-0003-3414-9404"
+            },
+            {
+              "name": "Frank DiMaio",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0002-7524-8938"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA 98105, USA."
+              ],
+              "orcid": "0000-0001-7896-6217"
+            }
+          ],
+          "abstract": "Deep-learning methods have revolutionized protein structure prediction and design but are presently limited to protein-only systems. We describe RoseTTAFold All-Atom (RFAA), which combines a residue-based representation of amino acids and DNA bases with an atomic representation of all other groups to model assemblies that contain proteins, nucleic acids, small molecules, metals, and covalent modifications, given their sequences and chemical structures. By fine-tuning on denoising tasks, we developed RFdiffusion All-Atom (RFdiffusionAA), which builds protein structures around small molecules. Starting from random distributions of amino acid residues surrounding target small molecules, we designed and experimentally validated, through crystallography and binding measurements, proteins that bind the cardiac disease therapeutic digoxigenin, the enzymatic cofactor heme, and the light-harvesting molecule bilin.",
+          "date": "2024-04-19",
+          "url": "https://doi.org/10.1126/science.adl2528",
+          "doi": "10.1126/science.adl2528",
+          "status": "published",
+          "journal": "Science (New York, N.Y.)",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:38452047",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "orcid",
+                "orcid": "0000-0001-7896-6217"
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:38452047",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2024-04-19T00:00:00Z"
+    },
+    "urn:uuid:ca75994b-bc55-542d-a87f-bd297b8cba93": {
+      "id": "urn:uuid:ca75994b-bc55-542d-a87f-bd297b8cba93",
+      "first_seen": "2026-12-01T16:01:46Z",
+      "updated": "2026-12-01T16:01:46Z",
+      "records": {
+        "pubmed:38936360": {
+          "source": "pubmed",
+          "source_id": "38936360",
+          "title": "Preclinical proof of principle for orally delivered Th17 antagonist miniproteins.",
+          "authors": [
+            {
+              "name": "Stephanie Berger",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA. Electronic address: berger389@gmail.com."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Franziska Seeger",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Ta-Yi Yu",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA; Department of Bioengineering, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Merve Aydin",
+              "affiliations": [
+                "Department of General, Visceral and Transplantation Surgery, LMU University Hospital, LMU Munich, 81377 Munich, Germany."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Huilin Yang",
+              "affiliations": [
+                "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, MD 21218, USA; Translational Tissue Engineering Center, Johns Hopkins University, Baltimore, MD 21231, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Daniel Rosenblum",
+              "affiliations": [
+                "Department of Pathology, NYU Langone Health, New York, NY 10016, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Laure Guenin-Macé",
+              "affiliations": [
+                "Department of Pathology, NYU Langone Health, New York, NY 10016, USA; Immunobiology and Therapy Unit, INSERM U1224, Institut Pasteur, Paris 75015, France."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Caleb Glassman",
+              "affiliations": [
+                "Department of Molecular and Cellular Physiology, Stanford University School of Medicine, Stanford, CA 94304, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Lauren Arguinchona",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Catherine Sniezek",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Alyssa Blackstone",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Lauren Carter",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Rashmi Ravichandran",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Maggie Ahlrichs",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Michael Murphy",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Ingrid Swanson Pultz",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Alex Kang",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Asim K Bera",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Lance Stewart",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "K Christopher Garcia",
+              "affiliations": [
+                "Department of Molecular and Cellular Physiology, Stanford University School of Medicine, Stanford, CA 94304, USA; Department of Structural Biology, Stanford University School of Medicine, Stanford, CA 94304, USA; Howard Hughes Medical Institute, Stanford School of Medicine, Stanford, CA 94305, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Shruti Naik",
+              "affiliations": [
+                "Department of Pathology, NYU Langone Health, New York, NY 10016, USA; Department of Medicine, Ronald O. Perelman Department of Dermatology, Perlmutter Cancer Center, NYU Langone Health, New York, NY 10016, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Jamie B Spangler",
+              "affiliations": [
+                "Department of Chemical and Biomolecular Engineering, Johns Hopkins University, Baltimore, MD 21218, USA; Translational Tissue Engineering Center, Johns Hopkins University, Baltimore, MD 21231, USA; Department of Biomedical Engineering, Johns Hopkins University, Baltimore, MD 21218, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Florian Beigel",
+              "affiliations": [
+                "Department of Medicine II, LMU University Hospital, LMU Munich, 80336 Munich, Germany."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Matthias Siebeck",
+              "affiliations": [
+                "Department of General, Visceral and Transplantation Surgery, LMU University Hospital, LMU Munich, 81377 Munich, Germany."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Roswitha Gropp",
+              "affiliations": [
+                "Department of General, Visceral and Transplantation Surgery, LMU University Hospital, LMU Munich, 81377 Munich, Germany."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA; Howard Hughes Medical Institute, University of Washington, Seattle, WA 98195, USA. Electronic address: dabaker@uw.edu."
+              ],
+              "orcid": null
+            }
+          ],
+          "abstract": "Interleukin (IL)-23 and IL-17 are well-validated therapeutic targets in autoinflammatory diseases. Antibodies targeting IL-23 and IL-17 have shown clinical efficacy but are limited by high costs, safety risks, lack of sustained efficacy, and poor patient convenience as they require parenteral administration. Here, we present designed miniproteins inhibiting IL-23R and IL-17 with antibody-like, low picomolar affinities at a fraction of the molecular size. The minibinders potently block cell signaling in vitro and are extremely stable, enabling oral administration and low-cost manufacturing. The orally administered IL-23R minibinder shows efficacy better than a clinical anti-IL-23 antibody in mouse colitis and has a favorable pharmacokinetics (PK) and biodistribution profile in rats. This work demonstrates that orally administered de novo-designed minibinders can reach a therapeutic target past the gut epithelial barrier. With high potency, gut stability, and straightforward manufacturability, de novo-designed minibinders are a promising modality for oral biologics.",
+          "date": "2024-06-26",
+          "url": "https://doi.org/10.1016/j.cell.2024.05.052",
+          "doi": "10.1016/j.cell.2024.05.052",
+          "status": "published",
+          "journal": "Cell",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [
+            "pmc:PMC11316638"
+          ],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:38936360",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "name_and_affiliations",
+                "affiliations": [
+                  "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA; Institute for Protein Design, University of Washington, Seattle, WA 98195, USA; Howard Hughes Medical Institute, University of Washington, Seattle, WA 98195, USA. Electronic address: dabaker@uw.edu."
+                ],
+                "matched_affiliations": [
+                  "Institute for Protein Design",
+                  "University of Washington",
+                  "Department of Biochemistry"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:38936360",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2024-06-26T00:00:00Z"
+    },
+    "urn:uuid:f648394e-290d-500e-8f47-5baeb27194d1": {
+      "id": "urn:uuid:f648394e-290d-500e-8f47-5baeb27194d1",
+      "first_seen": "2026-12-01T16:01:46Z",
+      "updated": "2026-12-01T16:01:46Z",
+      "records": {
+        "pubmed:43060075": {
+          "source": "pubmed",
+          "source_id": "43060075",
+          "title": "Binding of a Macrocyclic Nonapeptide Inhibitor to Histone Deacetylase 6.",
+          "authors": [
+            {
+              "name": "Abraham Eafa",
+              "affiliations": [
+                "Roy and Diana Vagelos Laboratories, Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania, 19104-6323, United States."
+              ],
+              "orcid": "0009-0000-7581-0073"
+            },
+            {
+              "name": "Parisa Hosseinzadeh",
+              "affiliations": [
+                "Department of Bioengineering, Knight Campus, University of Oregon, Eugene, OR 97403 United States."
+              ],
+              "orcid": "0000-0002-3128-7433"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA 98195 United States."
+              ],
+              "orcid": "0000-0001-7896-6217"
+            },
+            {
+              "name": "David W Christianson",
+              "affiliations": [
+                "Roy and Diana Vagelos Laboratories, Department of Chemistry, University of Pennsylvania, Philadelphia, Pennsylvania, 19104-6323, United States."
+              ],
+              "orcid": "0000-0002-0194-5212"
+            }
+          ],
+          "abstract": "Histone deacetylase 6 (HDAC6) plays an essential role in the regulation of post-translational lysine acetylation. Myriad biological processes depend on the precise regulation of lysine acetylation-deacetylation cycles, and their dysregulation is linked to human pathologies such as cancer and neurodegeneration. Broad-specificity HDAC inhibitors are efficacious in treating disease, but the inhibitors currently approved for clinical use often cause deleterious side effects due to inhibition of multiple HDAC isozymes as well as other zinc enzymes. Cyclic peptides comprise novel platforms that, in principle, can be tailored for affinity and selectivity. A key advantage of cyclic peptide design is the ability to incorporate both canonical and noncanonical amino acids. As part of our program focusing on cyclic peptide HDAC inhibitors, we now report the 1.9-Å resolution crystal structure of HDAC6 CD2 complexed with macrocyclic nonapeptide 1. The structure reveals zinc coordination by a noncanonical thiolate-containing amino acid, plus direct and water-mediated enzyme-inhibitor hydrogen bonds that contribute to nanomolar inhibitory potency. Structural comparisons with previously reported HDAC6 CD2 complexes with tetrapeptide and octapeptide macrocycles reveal similar networks of direct and water-mediated interactions. Given the surge of interest in cyclic peptide inhibitors, fueled in part by advances in computational design approaches, the crystal structure of the HDAC6 CD2-1 complex sets an important foundation for further development of macrocyclic peptide inhibitors.",
+          "date": "2026-11-03",
+          "url": "https://doi.org/10.64898/2026.10.10.758213",
+          "doi": "10.64898/2026.10.10.758213",
+          "status": "preprint",
+          "journal": "bioRxiv : the preprint server for biology",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [
+            "pmc:PMC13780525"
+          ],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:43060075",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "orcid",
+                "orcid": "0000-0001-7896-6217"
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:43060075",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2026-11-03T00:00:00Z"
     }
   },
   "aliases": {
@@ -52009,6 +52552,199 @@
     "urn:uuid:f9f935fd-6d91-53b9-af07-683764a49ed9": "urn:uuid:d9c869ba-c709-5c1a-8aac-288b447ba30d"
   },
   "rejected": {
+    "biorxiv:10.64898/2026.11.29.770000": {
+      "first_seen": "2026-12-01T16:01:46Z",
+      "record": {
+        "source": "biorxiv",
+        "source_id": "10.64898/2026.11.29.770000",
+        "title": "Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity",
+        "authors": [
+          {
+            "name": "Zeng, B.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Yang, N.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Wang, S.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Choi, J. W.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Kim, D.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Liu, B.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Baker, D.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Yu, B.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Liu, R.",
+            "affiliations": [
+              "University of Southern California"
+            ],
+            "orcid": null
+          }
+        ],
+        "abstract": "Nearly every human cell displays short peptides on cell surface for T cell recognition by human leukocyte antigen class I (HLA-I), the most polymophic gene in human genome. Predicting which peptide are presented at proteome-scale across populational-wide HLA diversity remains challenging because existing models repeatedly evaluate peptide-HLA pairs and experimental data are limited for many alleles. Here we use encoders fine-tuned from ESM-2 protein language model to develop EPIC, a contrastive dual-encoder framework that learns reusable peptide and HLA representations and scores their compatibility through embedding similarity. EPIC achieves state-of-the-art accuracy while reducing large-scale screening times by 100-1000 fold. The learned HLA representation space recapitulated established supertypes, canonical binding motifs and cross-supertype relationships, enabling zero-shot generalization to unseen and rare HLA alleles. Across the HIV proteome and 795 HLA alleles that cover global population, EPIC identifies conserved epitopes with population-stratified coverage for equitable vaccine design. By scanning 3.5 million tumor somatic mutations, EPIC uncovers positional principles governing how point mutations reshape antigen presentation across distinct HLA alleles and stratifies patients who may benefit neoantigen vaccines by their HLA haplotype. By scanning the human proteome, EPIC nominates cross-reactive self-antigens for artificial intelligence (AI)-designed de novo pMHC binders that target tumor antigens WT1 and MART1. We experimentally validated them in a pooled T cell activity screen to uncover off-target self-antigens presented from vital healthy tissues. Together, EPIC establishes an ultrafast, scalable and interpretable foundation for proteome-wide and population-scale antigen-presentation analysis, facilitating vaccine design for cancer and infectious diseases, patient stratification and safety assessment of immunotherapy.",
+        "date": "2026-12-01",
+        "url": "https://doi.org/10.64898/2026.11.29.770000",
+        "doi": "10.64898/2026.11.29.770000",
+        "status": "preprint",
+        "journal": "",
+        "version": "1",
+        "publication_date": "",
+        "identifiers": [],
+        "relations": []
+      },
+      "identity": {
+        "david-baker": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": [
+            {
+              "author": "Baker, D.",
+              "method": "rejected",
+              "affiliations": [],
+              "matched_affiliations": [],
+              "reason": "insufficient author-scoped affiliation evidence"
+            }
+          ]
+        },
+        "daniel-herschlag": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": []
+        }
+      },
+      "deduplication": [],
+      "reason": "no strong identity evidence or link to an identified work"
+    },
+    "biorxiv:10.64898/2026.11.27.764410": {
+      "first_seen": "2026-12-01T16:01:46Z",
+      "record": {
+        "source": "biorxiv",
+        "source_id": "10.64898/2026.11.27.764410",
+        "title": "Programmable control of BMP signaling with de novo receptor-specific modules",
+        "authors": [
+          {
+            "name": "Lee, D.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Wang, X.",
+            "affiliations": [
+              "Department of Pharmaceutical and Biomedical Sciences, Boston, MA, USA; Center for Drug Discovery, Boston, MA, USA;Department of Biochemistry, University of Wash"
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Guillem-Marti, J.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Hinck, C. S.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Schwartze, T. A.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Morosky, S. A.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Kim, Y. H.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Yang, W.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Oh, S. P.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Roman, B. L.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Hinck, A. P.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Baker, D.",
+            "affiliations": [],
+            "orcid": null
+          }
+        ],
+        "abstract": "Bone morphogenetic protein (BMP) signaling controls the patterning of embryos, as well as the development, regeneration and homeostasis of the cardiovascular and musculoskeletal systems. Roughly 15 BMPs, and closely related growth and differentiation factors (GDFs), act promiscuously through only three type II and four type I BMP receptors. We explored a modular computational protein design based approach to selectively activate BMP receptor signaling in a cell-type selective manner. We designed high-affinity, receptor-specific, and monomeric binding proteins that function as antagonists when unlinked, but as selective tetravalent agonists that selectively recruit defined receptor complexes when tethered. As a proof of concept for cell-type-selective signaling, we focused on endothelial cells, which preferentially express the type I receptor ACVRL1 alongside multiple type II receptors. We engineered selective ACVRL1-type II agonists and systematically optimized receptor combinations and orientations to activate signaling activity in vitro. The optimized agonists induced ACVRL1-dependent BMP signaling selectively in endothelial cells, demonstrating that differential receptor expression, coupled with high de novo binding protein selectivity, can be exploited to achieve cell-type-selective signaling. In vivo, an optimized Fc-fused ACVRL1-ACVR2A agonist reduced the number of arteriovenous malformations in a hereditary hemorrhagic telangiectasia 1 (HHT1/ENG) mouse model. Together, these results establish a versatile platform for elucidating BMP receptor signaling mechanisms and developing cell-type-selective therapeutics.",
+        "date": "2026-11-30",
+        "url": "https://doi.org/10.64898/2026.11.27.764410",
+        "doi": "10.64898/2026.11.27.764410",
+        "status": "preprint",
+        "journal": "",
+        "version": "1",
+        "publication_date": "",
+        "identifiers": [],
+        "relations": []
+      },
+      "identity": {
+        "david-baker": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": [
+            {
+              "author": "Baker, D.",
+              "method": "rejected",
+              "affiliations": [],
+              "matched_affiliations": [],
+              "reason": "insufficient author-scoped affiliation evidence"
+            }
+          ]
+        },
+        "daniel-herschlag": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": []
+        }
+      },
+      "deduplication": [],
+      "reason": "no strong identity evidence or link to an identified work"
+    },
     "pubmed:43100255": {
       "first_seen": "2026-11-27T12:14:26Z",
       "record": {
@@ -52752,70 +53488,6 @@
         "publication_date": "",
         "identifiers": [
           "pmc:PMC13779230"
-        ],
-        "relations": []
-      },
-      "identity": {
-        "david-baker": {
-          "matched": false,
-          "reason": "identity not established",
-          "evidence": [
-            {
-              "author": "David Baker",
-              "method": "rejected",
-              "affiliations": [],
-              "matched_affiliations": [],
-              "reason": "insufficient author-scoped affiliation evidence"
-            }
-          ]
-        },
-        "daniel-herschlag": {
-          "matched": false,
-          "reason": "identity not established",
-          "evidence": []
-        }
-      },
-      "deduplication": [],
-      "reason": "no strong identity evidence or link to an identified work"
-    },
-    "pubmed:43060075": {
-      "first_seen": "2026-11-20T20:13:40Z",
-      "record": {
-        "source": "pubmed",
-        "source_id": "43060075",
-        "title": "Binding of a Macrocyclic Nonapeptide Inhibitor to Histone Deacetylase 6.",
-        "authors": [
-          {
-            "name": "Abraham Eafa",
-            "affiliations": [],
-            "orcid": "0009-0000-7581-0073"
-          },
-          {
-            "name": "Parisa Hosseinzadeh",
-            "affiliations": [],
-            "orcid": "0000-0002-3128-7433"
-          },
-          {
-            "name": "David Baker",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "David W Christianson",
-            "affiliations": [],
-            "orcid": "0000-0002-0194-5212"
-          }
-        ],
-        "abstract": "Histone deacetylase 6 (HDAC6) plays an essential role in the regulation of post-translational lysine acetylation. Myriad biological processes depend on the precise regulation of lysine acetylation-deacetylation cycles, and their dysregulation is linked to human pathologies such as cancer and neurodegeneration. Broad-specificity HDAC inhibitors are efficacious in treating disease, but the inhibitors currently approved for clinical use often cause deleterious side effects due to inhibition of multiple HDAC isozymes as well as other zinc enzymes. Cyclic peptides comprise novel platforms that, in principle, can be tailored for affinity and selectivity. A key advantage of cyclic peptide design is the ability to incorporate both canonical and noncanonical amino acids. As part of our program focusing on cyclic peptide HDAC inhibitors, we now report the 1.9-Å resolution crystal structure of HDAC6 CD2 complexed with macrocyclic nonapeptide 1 . The structure reveals zinc coordination by a noncanonical thiolate-containing amino acid, plus direct and water-mediated enzyme-inhibitor hydrogen bonds that contribute to nanomolar inhibitory potency. Structural comparisons with previously reported HDAC6 CD2 complexes with tetrapeptide and octapeptide macrocycles reveal similar networks of direct and water-mediated interactions. Given the surge of interest in cyclic peptide inhibitors, fueled in part by advances in computational design approaches, the crystal structure of the HDAC6 CD2- 1 complex sets an important foundation for further development of macrocyclic peptide inhibitors.",
-        "date": "2026-11-03",
-        "url": "https://doi.org/10.64898/2026.10.10.758213",
-        "doi": "10.64898/2026.10.10.758213",
-        "status": "preprint",
-        "journal": "bioRxiv : the preprint server for biology",
-        "version": "",
-        "publication_date": "",
-        "identifiers": [
-          "pmc:PMC13780525"
         ],
         "relations": []
       },
