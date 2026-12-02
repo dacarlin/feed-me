@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-01T16:01:46Z</updated>
+  <updated>2026-12-02T15:06:39Z</updated>
   <entry>
     <id>urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8</id>
     <title>Template-based RNA structure prediction advanced through a blind code competition</title>
@@ -690,6 +690,101 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.04.26.720818"&gt;biorxiv (preprint) — DOI: 10.64898/2026.04.26.720818&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.04.26.720818"&gt;pubmed (preprint) — DOI: 10.64898/2026.04.26.720818&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:16d30b92-c49d-55e1-b1bc-bb7c9f0949c5</id>
+    <title>Programmable amide bond formation using de novo ligases.</title>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-12-02T15:06:39Z</updated>
+    <link href="https://doi.org/10.64898/2026.11.08.765178" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Saman Salike</name>
+    </author>
+    <author>
+      <name>Timo Flügel</name>
+    </author>
+    <author>
+      <name>Maximilian Gantz</name>
+    </author>
+    <author>
+      <name>Stanislav S Moroz</name>
+    </author>
+    <author>
+      <name>Andrew C Hunt</name>
+    </author>
+    <author>
+      <name>Henry Jones</name>
+    </author>
+    <author>
+      <name>Abhishek Singh</name>
+    </author>
+    <author>
+      <name>Nathaniel Corley</name>
+    </author>
+    <author>
+      <name>Kieran Didi</name>
+    </author>
+    <author>
+      <name>Rafael I Brent</name>
+    </author>
+    <author>
+      <name>Maxwell W Kazman</name>
+    </author>
+    <author>
+      <name>Zefei Xu</name>
+    </author>
+    <author>
+      <name>Christina Savvides</name>
+    </author>
+    <author>
+      <name>Seth M Woodbury</name>
+    </author>
+    <author>
+      <name>Belen Sotomayor</name>
+    </author>
+    <author>
+      <name>Hannah Nguyen</name>
+    </author>
+    <author>
+      <name>Johnny Mendoza</name>
+    </author>
+    <author>
+      <name>Alex Kang</name>
+    </author>
+    <author>
+      <name>Asim K Bera</name>
+    </author>
+    <author>
+      <name>Xinting Li</name>
+    </author>
+    <author>
+      <name>Sambashiva Banala</name>
+    </author>
+    <author>
+      <name>Jasper Butcher</name>
+    </author>
+    <author>
+      <name>Luke D Lavis</name>
+    </author>
+    <author>
+      <name>Anthony P Green</name>
+    </author>
+    <author>
+      <name>Donald Hilvert</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Saman Salike; Timo Flügel; Maximilian Gantz; Stanislav S Moroz; Andrew C Hunt; Henry Jones; Abhishek Singh; Nathaniel Corley; Kieran Didi; Rafael I Brent; Maxwell W Kazman; Zefei Xu; Christina Savvides; Seth M Woodbury; Belen Sotomayor; Hannah Nguyen; Johnny Mendoza; Alex Kang; Asim K Bera; Xinting Li; Sambashiva Banala; Jasper Butcher; Luke D Lavis; Anthony P Green; Donald Hilvert; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-11-11&lt;/p&gt;
+&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
+&lt;p&gt;Amide bond formation is of central importance in the chemical industry, underpinning the synthesis of small bioactive molecules, macrocycles, peptides and their conjugates. Conventional methods of amide synthesis rely on stoichiometric coupling agents and costly protecting group manipulations. While biocatalysis can alleviate some of these challenges, enzymes typically operate across a narrow range of substrates and their adaptation to new coupling partners requires extensive engineering. Here we show that de novo amide ligases featuring a cysteine catalytic triad can be programmed computationally to operate across diverse substrate classes with high selectivity. We first designed complementary peptide ligases to selectively functionalise either the N-terminus or a single lysine residue of a polypeptide sequence containing 36 competing lysines. Crystal structures of both ligases show excellent agreement with the designs, with structural modelling suggesting that amidation outcompetes hydrolysis because the catalytically competent geometry forms only upon acceptor binding. We then extended our approach to the synthesis of small bioactive molecules by designing stereoselective ligases that mediate a key amide bonding forming step in the synthesis of the preventative HIV therapeutic lenacapavir. These results establish de novo enzyme design as a programmable platform for achieving selective amide bond formations across a wide range of molecular targets.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.11.08.765178"&gt;pubmed (preprint) — DOI: 10.64898/2026.11.08.765178&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -9704,7 +9799,7 @@
     <id>urn:uuid:fa5104b2-335f-5589-8437-8248d0636961</id>
     <title>Generalized biomolecular modeling and design with RoseTTAFold All-Atom.</title>
     <published>2024-04-19T00:00:00Z</published>
-    <updated>2026-12-01T16:01:46Z</updated>
+    <updated>2026-12-02T15:06:39Z</updated>
     <link href="https://doi.org/10.1126/science.adl2528" rel="alternate" />
     <category term="published" />
     <author>
@@ -10079,6 +10174,45 @@
 &lt;li&gt;&lt;a href="https://doi.org/10.1073/pnas.2309457121"&gt;pubmed (published) — DOI: 10.1073/pnas.2309457121&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1073/pnas.2309457121"&gt;Published version — DOI: 10.1073/pnas.2309457121&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/38289949/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6793421-d952-58bc-9d67-54df46abe427</id>
+    <title>Computationally designed sensors detect endogenous Ras activity and signaling effectors at subcellular resolution.</title>
+    <published>2024-01-25T00:00:00Z</published>
+    <updated>2026-12-02T15:06:39Z</updated>
+    <link href="https://doi.org/10.1038/s41587-023-02107-w" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Jason Z Zhang</name>
+    </author>
+    <author>
+      <name>William H Nguyen</name>
+    </author>
+    <author>
+      <name>Nathan Greenwood</name>
+    </author>
+    <author>
+      <name>John C Rose</name>
+    </author>
+    <author>
+      <name>Shao-En Ong</name>
+    </author>
+    <author>
+      <name>Dustin J Maly</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Jason Z Zhang; William H Nguyen; Nathan Greenwood; John C Rose; Shao-En Ong; Dustin J Maly; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2024-01-25&lt;/p&gt;
+&lt;p&gt;Journal: Nature biotechnology&lt;/p&gt;
+&lt;p&gt;The utility of genetically encoded biosensors for sensing the activity of signaling proteins has been hampered by a lack of strategies for matching sensor sensitivity to the physiological concentration range of the target. Here we used computational protein design to generate intracellular sensors of Ras activity (LOCKR-based Sensor for Ras activity (Ras-LOCKR-S)) and proximity labelers of the Ras signaling environment (LOCKR-based, Ras activity-dependent Proximity Labeler (Ras-LOCKR-PL)). These tools allow the detection of endogenous Ras activity and labeling of the surrounding environment at subcellular resolution. Using these sensors in human cancer cell lines, we identified Ras-interacting proteins in oncogenic EML4-Alk granules and found that Src-Associated in Mitosis 68-kDa (SAM68) protein specifically enhances Ras activity in the granules. The ability to subcellularly localize endogenous Ras activity should deepen our understanding of Ras function in health and disease and may suggest potential therapeutic strategies.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41587-023-02107-w"&gt;pubmed (published) — DOI: 10.1038/s41587-023-02107-w&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41587-023-02107-w"&gt;Published version — DOI: 10.1038/s41587-023-02107-w&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14440,117 +14574,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;pubmed (published) — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;Published version — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:913cd3bf-7985-517b-bc59-b24fe9e7192d</id>
-    <title>Controlling protein assembly on inorganic crystals through designed protein interfaces.</title>
-    <published>2019-07-10T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41586-019-1361-6" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Harley Pyles</name>
-    </author>
-    <author>
-      <name>Shuai Zhang</name>
-    </author>
-    <author>
-      <name>James J De Yoreo</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Harley Pyles; Shuai Zhang; James J De Yoreo; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-07-10&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;The ability of proteins and other macromolecules to interact with inorganic surfaces is essential to biological function. The proteins involved in these interactions are highly charged and often rich in carboxylic acid side chains1-5, but the structures of most protein-inorganic interfaces are unknown. We explored the possibility of systematically designing structured protein-mineral interfaces, guided by the example of ice-binding proteins, which present arrays of threonine residues (matched to the ice lattice) that order clathrate waters into an ice-like structure6. Here we design proteins displaying arrays of up to 54 carboxylate residues geometrically matched to the potassium ion (K+) sublattice on muscovite mica (001). At low K+ concentration, individual molecules bind independently to mica in the designed orientations, whereas at high K+ concentration, the designs form two-dimensional liquid-crystal phases, which accentuate the inherent structural bias in the muscovite lattice to produce protein arrays ordered over tens of millimetres. Incorporation of designed protein-protein interactions preserving the match between the proteins and the K+ lattice led to extended self-assembled structures on mica: designed end-to-end interactions produced micrometre-long single-protein-diameter wires and a designed trimeric interface yielded extensive honeycomb arrays. The nearest-neighbour distances in these hexagonal arrays could be set digitally between 7.5 and 15.9 nanometres with 2.1-nanometre selectivity by changing the number of repeat units in the monomer. These results demonstrate that protein-inorganic lattice interactions can be systematically programmed and set the stage for designing protein-inorganic hybrid materials.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1361-6"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1361-6&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1361-6"&gt;Published version — DOI: 10.1038/s41586-019-1361-6&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:eabad669-7248-579b-9bb9-ee2340ee92c5</id>
-    <title>De novo protein design by citizen scientists.</title>
-    <published>2019-06-05T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41586-019-1274-4" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Brian Koepnick</name>
-    </author>
-    <author>
-      <name>Jeff Flatten</name>
-    </author>
-    <author>
-      <name>Tamir Husain</name>
-    </author>
-    <author>
-      <name>Alex Ford</name>
-    </author>
-    <author>
-      <name>Daniel-Adriano Silva</name>
-    </author>
-    <author>
-      <name>Matthew J Bick</name>
-    </author>
-    <author>
-      <name>Aaron Bauer</name>
-    </author>
-    <author>
-      <name>Gaohua Liu</name>
-    </author>
-    <author>
-      <name>Yojiro Ishida</name>
-    </author>
-    <author>
-      <name>Alexander Boykov</name>
-    </author>
-    <author>
-      <name>Roger D Estep</name>
-    </author>
-    <author>
-      <name>Susan Kleinfelter</name>
-    </author>
-    <author>
-      <name>Toke Nørgård-Solano</name>
-    </author>
-    <author>
-      <name>Linda Wei</name>
-    </author>
-    <author>
-      <name>Foldit Players</name>
-    </author>
-    <author>
-      <name>Gaetano T Montelione</name>
-    </author>
-    <author>
-      <name>Frank DiMaio</name>
-    </author>
-    <author>
-      <name>Zoran Popović</name>
-    </author>
-    <author>
-      <name>Firas Khatib</name>
-    </author>
-    <author>
-      <name>Seth Cooper</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Brian Koepnick; Jeff Flatten; Tamir Husain; Alex Ford; Daniel-Adriano Silva; Matthew J Bick; Aaron Bauer; Gaohua Liu; Yojiro Ishida; Alexander Boykov; Roger D Estep; Susan Kleinfelter; Toke Nørgård-Solano; Linda Wei; Foldit Players; Gaetano T Montelione; Frank DiMaio; Zoran Popović; Firas Khatib; Seth Cooper; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-06-05&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;Online citizen science projects such as GalaxyZoo1, Eyewire2 and Phylo3 have proven very successful for data collection, annotation and processing, but for the most part have harnessed human pattern-recognition skills rather than human creativity. An exception is the game EteRNA4, in which game players learn to build new RNA structures by exploring the discrete two-dimensional space of Watson-Crick base pairing possibilities. Building new proteins, however, is a more challenging task to present in a game, as both the representation and evaluation of a protein structure are intrinsically three-dimensional. We posed the challenge of de novo protein design in the online protein-folding game Foldit5. Players were presented with a fully extended peptide chain and challenged to craft a folded protein structure and an amino acid sequence encoding that structure. After many iterations of player design, analysis of the top-scoring solutions and subsequent game improvement, Foldit players can now-starting from an extended polypeptide chain-generate a diversity of protein structures and sequences that encode them in silico. One hundred forty-six Foldit player designs with sequences unrelated to naturally occurring proteins were encoded in synthetic genes; 56 were found to be expressed and soluble in Escherichia coli, and to adopt stable monomeric folded structures in solution. The diversity of these structures is unprecedented in de novo protein design, representing 20 different folds-including a new fold not observed in natural proteins. High-resolution structures were determined for four of the designs, and are nearly identical to the player models. This work makes explicit the considerable implicit knowledge that contributes to success in de novo protein design, and shows that citizen scientists can discover creative new solutions to outstanding scientific challenges such as the protein design problem.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1274-4"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1274-4&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1274-4"&gt;Published version — DOI: 10.1038/s41586-019-1274-4&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

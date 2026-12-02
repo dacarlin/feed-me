@@ -2,19 +2,19 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-01T16:01:46Z",
+      "last_success": "2026-12-02T15:06:39Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-01T16:01:46Z",
+      "last_success": "2026-12-02T15:06:39Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
-      "last_success": "2026-12-01T16:01:46Z",
+      "last_success": "2026-12-02T15:06:39Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-01T16:01:46Z",
+      "last_success": "2026-12-02T15:06:39Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -80,10 +80,10 @@
     "pubmed:42526427": "2026-11-29T07:23:15Z",
     "pubmed:42523424": "2026-11-29T07:23:15Z",
     "pubmed:26727239": "2026-11-29T07:23:15Z",
-    "pubmed:39814879": "2026-11-25T08:29:05Z",
-    "pubmed:39322662": "2026-11-25T08:29:05Z",
-    "pubmed:39922190": "2026-11-25T08:29:05Z",
-    "pubmed:37781598": "2026-11-25T08:29:05Z",
+    "pubmed:39814879": "2026-12-02T15:06:39Z",
+    "pubmed:39322662": "2026-12-02T15:06:39Z",
+    "pubmed:39922190": "2026-12-02T15:06:39Z",
+    "pubmed:37781598": "2026-12-02T15:06:39Z",
     "pubmed:39868203": "2026-11-26T03:32:33Z",
     "pubmed:41193805": "2026-11-26T03:32:33Z",
     "pubmed:39375454": "2026-11-26T03:32:33Z",
@@ -118,9 +118,9 @@
     "pubmed:40745094": "2026-12-01T16:01:46Z",
     "pubmed:39143214": "2026-12-01T16:01:46Z",
     "pubmed:38187589": "2026-12-01T16:01:46Z",
-    "pubmed:39695145": "2026-11-25T08:29:05Z",
-    "pubmed:39024436": "2026-11-25T08:29:05Z",
-    "pubmed:38861993": "2026-11-25T08:29:05Z",
+    "pubmed:39695145": "2026-12-02T15:06:39Z",
+    "pubmed:39024436": "2026-12-02T15:06:39Z",
+    "pubmed:38861993": "2026-12-02T15:06:39Z",
     "pubmed:42777708": "2026-11-26T03:32:33Z",
     "pubmed:42779973": "2026-11-26T03:32:33Z",
     "pubmed:40489613": "2026-11-26T03:32:33Z",
@@ -132,13 +132,13 @@
     "pubmed:40145385": "2026-11-27T01:43:27Z",
     "pubmed:34622888": "2026-11-29T07:23:15Z",
     "pubmed:36397834": "2026-12-01T16:01:46Z",
-    "pubmed:36108048": "2026-11-25T08:29:05Z",
+    "pubmed:36108048": "2026-12-02T15:06:39Z",
     "pubmed:42523218": "2026-11-28T07:44:55Z",
     "pubmed:40940539": "2026-11-28T07:44:55Z",
     "biorxiv:10.64898/2026.10.02.756307": "2026-12-01T16:01:46Z",
-    "pubmed:41339547": "2026-11-25T08:29:05Z",
-    "pubmed:40739343": "2026-11-25T08:29:05Z",
-    "pubmed:39695226": "2026-11-25T08:29:05Z",
+    "pubmed:41339547": "2026-12-02T15:06:39Z",
+    "pubmed:40739343": "2026-12-02T15:06:39Z",
+    "pubmed:39695226": "2026-12-02T15:06:39Z",
     "pubmed:42845701": "2026-11-26T03:32:33Z",
     "biorxiv:10.1101/2025.08.03.668343": "2026-11-27T01:43:27Z",
     "pubmed:42856427": "2026-11-29T07:23:15Z",
@@ -156,7 +156,7 @@
     "pubmed:40120690": "2026-11-27T01:43:27Z",
     "pubmed:37433327": "2026-11-29T07:23:15Z",
     "biorxiv:10.64898/2026.10.19.760300": "2026-12-01T16:01:46Z",
-    "biorxiv:10.64898/2026.10.19.759896": "2026-11-25T08:29:05Z",
+    "biorxiv:10.64898/2026.10.19.759896": "2026-12-02T15:06:39Z",
     "pubmed:38662830": "2026-11-26T03:32:33Z",
     "pubmed:24352111": "2026-11-26T03:32:33Z",
     "pubmed:42906913": "2026-11-27T01:43:27Z",
@@ -238,7 +238,7 @@
     "pubmed:42258711": "2026-11-27T01:43:27Z",
     "biorxiv:10.64898/2026.04.26.720818": "2026-11-27T01:43:27Z",
     "pubmed:42995841": "2026-11-30T00:10:23Z",
-    "pubmed:37131615": "2026-11-25T08:29:05Z",
+    "pubmed:37131615": "2026-12-02T15:06:39Z",
     "biorxiv:10.64898/2026.11.17.767279": "2026-11-26T03:32:33Z",
     "pubmed:43053449": "2026-11-26T03:32:33Z",
     "pubmed:38605024": "2026-11-27T01:43:27Z",
@@ -286,8 +286,8 @@
     "pubmed:41519898": "2026-11-30T00:10:23Z",
     "pubmed:36305767": "2026-12-01T16:01:46Z",
     "pubmed:37996753": "2026-12-01T16:01:46Z",
-    "pubmed:40744494": "2026-11-25T19:14:19Z",
-    "pubmed:39386640": "2026-11-25T19:14:19Z",
+    "pubmed:40744494": "2026-12-02T15:06:39Z",
+    "pubmed:39386640": "2026-12-02T15:06:39Z",
     "pubmed:43084643": "2026-11-26T03:32:33Z",
     "pubmed:43100275": "2026-11-27T12:14:26Z",
     "pubmed:43100765": "2026-11-27T21:18:33Z",
@@ -295,7 +295,9 @@
     "biorxiv:10.64898/2025.12.30.696949": "2026-11-30T08:16:46Z",
     "pubmed:43060075": "2026-12-01T16:01:46Z",
     "pubmed:38936360": "2026-12-01T16:01:46Z",
-    "pubmed:38452047": "2026-12-01T16:01:46Z"
+    "pubmed:38452047": "2026-12-01T16:01:46Z",
+    "pubmed:43060090": "2026-12-02T15:06:39Z",
+    "pubmed:38273065": "2026-12-02T15:06:39Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -52009,7 +52011,7 @@
     "urn:uuid:fa5104b2-335f-5589-8437-8248d0636961": {
       "id": "urn:uuid:fa5104b2-335f-5589-8437-8248d0636961",
       "first_seen": "2026-12-01T16:01:46Z",
-      "updated": "2026-12-01T16:01:46Z",
+      "updated": "2026-12-02T15:06:39Z",
       "records": {
         "pubmed:38452047": {
           "source": "pubmed",
@@ -52200,7 +52202,9 @@
           "journal": "Science (New York, N.Y.)",
           "version": "",
           "publication_date": "",
-          "identifiers": [],
+          "identifiers": [
+            "pmc:PMC13819233"
+          ],
           "relations": []
         }
       },
@@ -52225,6 +52229,16 @@
           "record": "pubmed:38452047",
           "method": "new_work",
           "reason": "no existing work"
+        },
+        {
+          "record": "pubmed:38452047",
+          "rank": 3,
+          "method": "shared_identifier",
+          "identifiers": [
+            "doi:10.1126/science.adl2528",
+            "pubmed:38452047"
+          ],
+          "matched_record": "pubmed:38452047"
         }
       ],
       "published": "2024-04-19T00:00:00Z"
@@ -52545,6 +52559,385 @@
         }
       ],
       "published": "2026-11-03T00:00:00Z"
+    },
+    "urn:uuid:b6793421-d952-58bc-9d67-54df46abe427": {
+      "id": "urn:uuid:b6793421-d952-58bc-9d67-54df46abe427",
+      "first_seen": "2026-12-02T15:06:39Z",
+      "updated": "2026-12-02T15:06:39Z",
+      "records": {
+        "pubmed:38273065": {
+          "source": "pubmed",
+          "source_id": "38273065",
+          "title": "Computationally designed sensors detect endogenous Ras activity and signaling effectors at subcellular resolution.",
+          "authors": [
+            {
+              "name": "Jason Z Zhang",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA. jzz0428@uw.edu.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA. jzz0428@uw.edu.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. jzz0428@uw.edu."
+              ],
+              "orcid": "0000-0003-0091-6273"
+            },
+            {
+              "name": "William H Nguyen",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0003-6091-383X"
+            },
+            {
+              "name": "Nathan Greenwood",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "John C Rose",
+              "affiliations": [
+                "Department of Dermatology, Stanford University School of Medicine, Stanford, CA, USA."
+              ],
+              "orcid": "0000-0003-1810-4337"
+            },
+            {
+              "name": "Shao-En Ong",
+              "affiliations": [
+                "Department of Pharmacology, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Dustin J Maly",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA. djmaly@uw.edu.",
+                "Department of Chemistry, University of Washington, Seattle, WA, USA. djmaly@uw.edu."
+              ],
+              "orcid": "0000-0003-0094-0177"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA. dbaker@uw.edu.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA. dbaker@uw.edu.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA. dbaker@uw.edu."
+              ],
+              "orcid": "0000-0001-7896-6217"
+            }
+          ],
+          "abstract": "The utility of genetically encoded biosensors for sensing the activity of signaling proteins has been hampered by a lack of strategies for matching sensor sensitivity to the physiological concentration range of the target. Here we used computational protein design to generate intracellular sensors of Ras activity (LOCKR-based Sensor for Ras activity (Ras-LOCKR-S)) and proximity labelers of the Ras signaling environment (LOCKR-based, Ras activity-dependent Proximity Labeler (Ras-LOCKR-PL)). These tools allow the detection of endogenous Ras activity and labeling of the surrounding environment at subcellular resolution. Using these sensors in human cancer cell lines, we identified Ras-interacting proteins in oncogenic EML4-Alk granules and found that Src-Associated in Mitosis 68-kDa (SAM68) protein specifically enhances Ras activity in the granules. The ability to subcellularly localize endogenous Ras activity should deepen our understanding of Ras function in health and disease and may suggest potential therapeutic strategies.",
+          "date": "2024-01-25",
+          "url": "https://doi.org/10.1038/s41587-023-02107-w",
+          "doi": "10.1038/s41587-023-02107-w",
+          "status": "published",
+          "journal": "Nature biotechnology",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [
+            "pmc:PMC11631767"
+          ],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:38273065",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "orcid",
+                "orcid": "0000-0001-7896-6217"
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:38273065",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2024-01-25T00:00:00Z"
+    },
+    "urn:uuid:16d30b92-c49d-55e1-b1bc-bb7c9f0949c5": {
+      "id": "urn:uuid:16d30b92-c49d-55e1-b1bc-bb7c9f0949c5",
+      "first_seen": "2026-12-02T15:06:39Z",
+      "updated": "2026-12-02T15:06:39Z",
+      "records": {
+        "pubmed:43060090": {
+          "source": "pubmed",
+          "source_id": "43060090",
+          "title": "Programmable amide bond formation using de novo ligases.",
+          "authors": [
+            {
+              "name": "Saman Salike",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Department of Chemical Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0007-1060-0287"
+            },
+            {
+              "name": "Timo Flügel",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": "0000-0003-3502-1023"
+            },
+            {
+              "name": "Maximilian Gantz",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Max Planck Institute for Terrestrial Microbiology, Marburg, Germany."
+              ],
+              "orcid": "0000-0003-0061-9308"
+            },
+            {
+              "name": "Stanislav S Moroz",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Graduate Program in Biological Physics, Structure and Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0002-6209-421X"
+            },
+            {
+              "name": "Andrew C Hunt",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": "0000-0001-9620-593X"
+            },
+            {
+              "name": "Henry Jones",
+              "affiliations": [
+                "Manchester Institute of Biotechnology, The University of Manchester, Manchester, UK.",
+                "Department of Chemistry, The University of Manchester, Manchester, UK."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Abhishek Singh",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Nathaniel Corley",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Department of Bioengineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-6509-7144"
+            },
+            {
+              "name": "Kieran Didi",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "NVIDIA Corporation, Santa Clara, CA, USA.",
+                "Department of Computer Science, University of Oxford, Oxford, UK."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Rafael I Brent",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Graduate Program in Molecular Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Maxwell W Kazman",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Graduate Program in Biological Physics, Structure and Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Zefei Xu",
+              "affiliations": [
+                "Manchester Institute of Biotechnology, The University of Manchester, Manchester, UK.",
+                "Department of Chemistry, The University of Manchester, Manchester, UK."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Christina Savvides",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Seth M Woodbury",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Department of Bioengineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Belen Sotomayor",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Hannah Nguyen",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Johnny Mendoza",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Alex Kang",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Asim K Bera",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Xinting Li",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Sambashiva Banala",
+              "affiliations": [
+                "Janelia Research Campus, Howard Hughes Medical Institute, Ashburn, VA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Jasper Butcher",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Paul G. Allen School of Computer Science and Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Luke D Lavis",
+              "affiliations": [
+                "Janelia Research Campus, Howard Hughes Medical Institute, Ashburn, VA, USA."
+              ],
+              "orcid": "0000-0002-0789-6343"
+            },
+            {
+              "name": "Anthony P Green",
+              "affiliations": [
+                "Manchester Institute of Biotechnology, The University of Manchester, Manchester, UK.",
+                "Department of Chemistry, The University of Manchester, Manchester, UK."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Donald Hilvert",
+              "affiliations": [
+                "Laboratory of Organic Chemistry, Department of Chemistry and Applied Biosciences, ETH Zurich, Zurich, Switzerland."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            }
+          ],
+          "abstract": "Amide bond formation is of central importance in the chemical industry, underpinning the synthesis of small bioactive molecules, macrocycles, peptides and their conjugates. Conventional methods of amide synthesis rely on stoichiometric coupling agents and costly protecting group manipulations. While biocatalysis can alleviate some of these challenges, enzymes typically operate across a narrow range of substrates and their adaptation to new coupling partners requires extensive engineering. Here we show that de novo amide ligases featuring a cysteine catalytic triad can be programmed computationally to operate across diverse substrate classes with high selectivity. We first designed complementary peptide ligases to selectively functionalise either the N-terminus or a single lysine residue of a polypeptide sequence containing 36 competing lysines. Crystal structures of both ligases show excellent agreement with the designs, with structural modelling suggesting that amidation outcompetes hydrolysis because the catalytically competent geometry forms only upon acceptor binding. We then extended our approach to the synthesis of small bioactive molecules by designing stereoselective ligases that mediate a key amide bonding forming step in the synthesis of the preventative HIV therapeutic lenacapavir. These results establish de novo enzyme design as a programmable platform for achieving selective amide bond formations across a wide range of molecular targets.",
+          "date": "2026-11-11",
+          "url": "https://doi.org/10.64898/2026.11.08.765178",
+          "doi": "10.64898/2026.11.08.765178",
+          "status": "preprint",
+          "journal": "bioRxiv : the preprint server for biology",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [
+            "pmc:PMC13779230"
+          ],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:43060090",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "name_and_affiliations",
+                "affiliations": [
+                  "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                  "Department of Biochemistry, Institute for Protein Design, University of Washington, Seattle, WA, 98195, USA.",
+                  "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA."
+                ],
+                "matched_affiliations": [
+                  "Institute for Protein Design",
+                  "University of Washington",
+                  "Department of Biochemistry"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:43060090",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2026-11-11T00:00:00Z"
     }
   },
   "aliases": {
@@ -52552,6 +52945,108 @@
     "urn:uuid:f9f935fd-6d91-53b9-af07-683764a49ed9": "urn:uuid:d9c869ba-c709-5c1a-8aac-288b447ba30d"
   },
   "rejected": {
+    "biorxiv:10.64898/2026.11.23.768735": {
+      "first_seen": "2026-12-02T15:06:39Z",
+      "record": {
+        "source": "biorxiv",
+        "source_id": "10.64898/2026.11.23.768735",
+        "title": "Tie2 controls the dynamics of tight junction assembly",
+        "authors": [
+          {
+            "name": "Zhao, Y.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Ehnes, D.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Hayes, A.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Panfil, P.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Phal, A.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Zhu, S.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Hoffman, C.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Wang, X.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Morishita, A.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Baker, D.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Mathieu, J.",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Ruohola-Baker, H.",
+            "affiliations": [],
+            "orcid": null
+          }
+        ],
+        "abstract": "The Angiopoietin-Tie2 pathway is a master regulator of vascular homeostasis and stability. This study demonstrates Tie2 regulates tight junction formation at both transcriptional and molecular level. Tie2 receptor clusters trigger the formation of two classes of Tie2 complexes. The Tie2-5{beta}1 integrin complex activates pAKT/FOXO1 signaling that promotes the gene expression of tight junctions. Independent of 5{beta}1, Tie2 drives the direct recruitment and assembly of tight junctions--including ZO1, claudin-5, and occludin--to endothelial cell-cell junctions. In iPSC-derived endothelial cell differentiation, Tie2 activation upregulates tight junction ZO1 formation at the cell-cell junction, thereby promoting endothelial maturation. In a diabetic blood vessel organoid model, targeting the Tie2 pathway successfully rescues key pathological phenotypes by reducing collagen IV expression and restoring tight junction integrity. Our findings establish that Tie2 activation is a crucial driver of tight junction assembly in endothelial cells, offering a potent therapeutic strategy for treating diabetic vasculopathy and other conditions characterized by vascular instability. Significance statementWhile the angiopoietin-Tie2 pathway has long been recognized as one of the key regulators of vascular development during embryogenesis and postnatal vascular remodeling, the molecular basis of how Tie2 orchestrates this process remains unclear. By utilizing designed protein constructs, we dissected this process and demonstrated evidence showing that Tie2 clustering orchestrates vascular stability through two specialized signaling complexes. We show that Tie2 activation by high-valency ligands serves as a critical driver of tight junction assembly, directly recruiting essential proteins like ZO1, claudin-5, and occludin to endothelial junctions independent of 5{beta}1 integrin, which, to our knowledge has not been described before. While Tie2-5{beta}1 complex regulates pAKT/FOXO1 and promotes the gene expression of tight junctions. Our data illustrated a novel mechanism of how Tie2 directly regulates vascular stability and a new therapeutic target for vascular diseases.",
+        "date": "2026-12-01",
+        "url": "https://doi.org/10.64898/2026.11.23.768735",
+        "doi": "10.64898/2026.11.23.768735",
+        "status": "preprint",
+        "journal": "",
+        "version": "1",
+        "publication_date": "",
+        "identifiers": [],
+        "relations": []
+      },
+      "identity": {
+        "david-baker": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": [
+            {
+              "author": "Baker, D.",
+              "method": "rejected",
+              "affiliations": [],
+              "matched_affiliations": [],
+              "reason": "insufficient author-scoped affiliation evidence"
+            }
+          ]
+        },
+        "daniel-herschlag": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": []
+        }
+      },
+      "deduplication": [],
+      "reason": "no strong identity evidence or link to an identified work"
+    },
     "biorxiv:10.64898/2026.11.29.770000": {
       "first_seen": "2026-12-01T16:01:46Z",
       "record": {
@@ -52613,7 +53108,7 @@
         "doi": "10.64898/2026.11.29.770000",
         "status": "preprint",
         "journal": "",
-        "version": "1",
+        "version": "2",
         "publication_date": "",
         "identifiers": [],
         "relations": []
@@ -53314,180 +53809,6 @@
         "publication_date": "",
         "identifiers": [
           "pmc:PMC8262117"
-        ],
-        "relations": []
-      },
-      "identity": {
-        "david-baker": {
-          "matched": false,
-          "reason": "identity not established",
-          "evidence": [
-            {
-              "author": "David Baker",
-              "method": "rejected",
-              "affiliations": [],
-              "matched_affiliations": [],
-              "reason": "insufficient author-scoped affiliation evidence"
-            }
-          ]
-        },
-        "daniel-herschlag": {
-          "matched": false,
-          "reason": "identity not established",
-          "evidence": []
-        }
-      },
-      "deduplication": [],
-      "reason": "no strong identity evidence or link to an identified work"
-    },
-    "pubmed:43060090": {
-      "first_seen": "2026-11-20T20:13:40Z",
-      "record": {
-        "source": "pubmed",
-        "source_id": "43060090",
-        "title": "Programmable amide bond formation using de novo ligases.",
-        "authors": [
-          {
-            "name": "Saman Salike",
-            "affiliations": [],
-            "orcid": "0009-0007-1060-0287"
-          },
-          {
-            "name": "Timo Flügel",
-            "affiliations": [],
-            "orcid": "0000-0003-3502-1023"
-          },
-          {
-            "name": "Maximilian Gantz",
-            "affiliations": [],
-            "orcid": "0000-0003-0061-9308"
-          },
-          {
-            "name": "Stanislav S Moroz",
-            "affiliations": [],
-            "orcid": "0009-0002-6209-421X"
-          },
-          {
-            "name": "Andrew C Hunt",
-            "affiliations": [],
-            "orcid": "0000-0001-9620-593X"
-          },
-          {
-            "name": "Henry Jones",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Abhishek Singh",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Nathaniel Corley",
-            "affiliations": [],
-            "orcid": "0000-0002-6509-7144"
-          },
-          {
-            "name": "Kieran Didi",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Rafael I Brent",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Maxwell W Kazman",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Zefei Xu",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Christina Savvides",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Seth M Woodbury",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Belen Sotomayor",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Hannah Nguyen",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Johnny Mendoza",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Alex Kang",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Asim K Bera",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Xinting Li",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Sambashiva Banala",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Jasper Butcher",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Luke D Lavis",
-            "affiliations": [],
-            "orcid": "0000-0002-0789-6343"
-          },
-          {
-            "name": "Anthony P Green",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Donald Hilvert",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "David Baker",
-            "affiliations": [],
-            "orcid": null
-          }
-        ],
-        "abstract": "Amide bond formation is of central importance in the chemical industry, underpinning the synthesis of small bioactive molecules, macrocycles, peptides and their conjugates. Conventional methods of amide synthesis rely on stoichiometric coupling agents and costly protecting group manipulations. While biocatalysis can alleviate some of these challenges, enzymes typically operate across a narrow range of substrates and their adaptation to new coupling partners requires extensive engineering. Here we show that de novo amide ligases featuring a cysteine catalytic triad can be programmed computationally to operate across diverse substrate classes with high selectivity. We first designed complementary peptide ligases to selectively functionalise either the N-terminus or a single lysine residue of a polypeptide sequence containing 36 competing lysines. Crystal structures of both ligases show excellent agreement with the designs, with structural modelling suggesting that amidation outcompetes hydrolysis because the catalytically competent geometry forms only upon acceptor binding. We then extended our approach to the synthesis of small bioactive molecules by designing stereoselective ligases that mediate a key amide bonding forming step in the synthesis of the preventative HIV therapeutic lenacapavir. These results establish de novo enzyme design as a programmable platform for achieving selective amide bond formations across a wide range of molecular targets.",
-        "date": "2026-11-11",
-        "url": "https://doi.org/10.64898/2026.11.08.765178",
-        "doi": "10.64898/2026.11.08.765178",
-        "status": "preprint",
-        "journal": "bioRxiv : the preprint server for biology",
-        "version": "",
-        "publication_date": "",
-        "identifiers": [
-          "pmc:PMC13779230"
         ],
         "relations": []
       },

@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-01T16:01:46Z</updated>
+  <updated>2026-12-02T15:06:39Z</updated>
   <entry>
     <id>urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8</id>
     <title>Template-based RNA structure prediction advanced through a blind code competition</title>
@@ -690,6 +690,101 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.04.26.720818"&gt;biorxiv (preprint) — DOI: 10.64898/2026.04.26.720818&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.04.26.720818"&gt;pubmed (preprint) — DOI: 10.64898/2026.04.26.720818&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:16d30b92-c49d-55e1-b1bc-bb7c9f0949c5</id>
+    <title>Programmable amide bond formation using de novo ligases.</title>
+    <published>2026-11-11T00:00:00Z</published>
+    <updated>2026-12-02T15:06:39Z</updated>
+    <link href="https://doi.org/10.64898/2026.11.08.765178" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Saman Salike</name>
+    </author>
+    <author>
+      <name>Timo Flügel</name>
+    </author>
+    <author>
+      <name>Maximilian Gantz</name>
+    </author>
+    <author>
+      <name>Stanislav S Moroz</name>
+    </author>
+    <author>
+      <name>Andrew C Hunt</name>
+    </author>
+    <author>
+      <name>Henry Jones</name>
+    </author>
+    <author>
+      <name>Abhishek Singh</name>
+    </author>
+    <author>
+      <name>Nathaniel Corley</name>
+    </author>
+    <author>
+      <name>Kieran Didi</name>
+    </author>
+    <author>
+      <name>Rafael I Brent</name>
+    </author>
+    <author>
+      <name>Maxwell W Kazman</name>
+    </author>
+    <author>
+      <name>Zefei Xu</name>
+    </author>
+    <author>
+      <name>Christina Savvides</name>
+    </author>
+    <author>
+      <name>Seth M Woodbury</name>
+    </author>
+    <author>
+      <name>Belen Sotomayor</name>
+    </author>
+    <author>
+      <name>Hannah Nguyen</name>
+    </author>
+    <author>
+      <name>Johnny Mendoza</name>
+    </author>
+    <author>
+      <name>Alex Kang</name>
+    </author>
+    <author>
+      <name>Asim K Bera</name>
+    </author>
+    <author>
+      <name>Xinting Li</name>
+    </author>
+    <author>
+      <name>Sambashiva Banala</name>
+    </author>
+    <author>
+      <name>Jasper Butcher</name>
+    </author>
+    <author>
+      <name>Luke D Lavis</name>
+    </author>
+    <author>
+      <name>Anthony P Green</name>
+    </author>
+    <author>
+      <name>Donald Hilvert</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Saman Salike; Timo Flügel; Maximilian Gantz; Stanislav S Moroz; Andrew C Hunt; Henry Jones; Abhishek Singh; Nathaniel Corley; Kieran Didi; Rafael I Brent; Maxwell W Kazman; Zefei Xu; Christina Savvides; Seth M Woodbury; Belen Sotomayor; Hannah Nguyen; Johnny Mendoza; Alex Kang; Asim K Bera; Xinting Li; Sambashiva Banala; Jasper Butcher; Luke D Lavis; Anthony P Green; Donald Hilvert; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-11-11&lt;/p&gt;
+&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
+&lt;p&gt;Amide bond formation is of central importance in the chemical industry, underpinning the synthesis of small bioactive molecules, macrocycles, peptides and their conjugates. Conventional methods of amide synthesis rely on stoichiometric coupling agents and costly protecting group manipulations. While biocatalysis can alleviate some of these challenges, enzymes typically operate across a narrow range of substrates and their adaptation to new coupling partners requires extensive engineering. Here we show that de novo amide ligases featuring a cysteine catalytic triad can be programmed computationally to operate across diverse substrate classes with high selectivity. We first designed complementary peptide ligases to selectively functionalise either the N-terminus or a single lysine residue of a polypeptide sequence containing 36 competing lysines. Crystal structures of both ligases show excellent agreement with the designs, with structural modelling suggesting that amidation outcompetes hydrolysis because the catalytically competent geometry forms only upon acceptor binding. We then extended our approach to the synthesis of small bioactive molecules by designing stereoselective ligases that mediate a key amide bonding forming step in the synthesis of the preventative HIV therapeutic lenacapavir. These results establish de novo enzyme design as a programmable platform for achieving selective amide bond formations across a wide range of molecular targets.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.11.08.765178"&gt;pubmed (preprint) — DOI: 10.64898/2026.11.08.765178&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -9917,7 +10012,7 @@
     <id>urn:uuid:fa5104b2-335f-5589-8437-8248d0636961</id>
     <title>Generalized biomolecular modeling and design with RoseTTAFold All-Atom.</title>
     <published>2024-04-19T00:00:00Z</published>
-    <updated>2026-12-01T16:01:46Z</updated>
+    <updated>2026-12-02T15:06:39Z</updated>
     <link href="https://doi.org/10.1126/science.adl2528" rel="alternate" />
     <category term="published" />
     <author>
@@ -10292,6 +10387,45 @@
 &lt;li&gt;&lt;a href="https://doi.org/10.1073/pnas.2309457121"&gt;pubmed (published) — DOI: 10.1073/pnas.2309457121&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1073/pnas.2309457121"&gt;Published version — DOI: 10.1073/pnas.2309457121&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/38289949/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:b6793421-d952-58bc-9d67-54df46abe427</id>
+    <title>Computationally designed sensors detect endogenous Ras activity and signaling effectors at subcellular resolution.</title>
+    <published>2024-01-25T00:00:00Z</published>
+    <updated>2026-12-02T15:06:39Z</updated>
+    <link href="https://doi.org/10.1038/s41587-023-02107-w" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Jason Z Zhang</name>
+    </author>
+    <author>
+      <name>William H Nguyen</name>
+    </author>
+    <author>
+      <name>Nathan Greenwood</name>
+    </author>
+    <author>
+      <name>John C Rose</name>
+    </author>
+    <author>
+      <name>Shao-En Ong</name>
+    </author>
+    <author>
+      <name>Dustin J Maly</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Jason Z Zhang; William H Nguyen; Nathan Greenwood; John C Rose; Shao-En Ong; Dustin J Maly; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2024-01-25&lt;/p&gt;
+&lt;p&gt;Journal: Nature biotechnology&lt;/p&gt;
+&lt;p&gt;The utility of genetically encoded biosensors for sensing the activity of signaling proteins has been hampered by a lack of strategies for matching sensor sensitivity to the physiological concentration range of the target. Here we used computational protein design to generate intracellular sensors of Ras activity (LOCKR-based Sensor for Ras activity (Ras-LOCKR-S)) and proximity labelers of the Ras signaling environment (LOCKR-based, Ras activity-dependent Proximity Labeler (Ras-LOCKR-PL)). These tools allow the detection of endogenous Ras activity and labeling of the surrounding environment at subcellular resolution. Using these sensors in human cancer cell lines, we identified Ras-interacting proteins in oncogenic EML4-Alk granules and found that Src-Associated in Mitosis 68-kDa (SAM68) protein specifically enhances Ras activity in the granules. The ability to subcellularly localize endogenous Ras activity should deepen our understanding of Ras function in health and disease and may suggest potential therapeutic strategies.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41587-023-02107-w"&gt;pubmed (published) — DOI: 10.1038/s41587-023-02107-w&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41587-023-02107-w"&gt;Published version — DOI: 10.1038/s41587-023-02107-w&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14023,441 +14157,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.abd9909"&gt;pubmed (published) — DOI: 10.1126/science.abd9909&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.abd9909"&gt;Published version — DOI: 10.1126/science.abd9909&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:18265ef9-992d-52cf-badd-e73111148c02</id>
-    <title>Computational design of transmembrane pores.</title>
-    <published>2020-08-26T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41586-020-2646-5" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Chunfu Xu</name>
-    </author>
-    <author>
-      <name>Peilong Lu</name>
-    </author>
-    <author>
-      <name>Tamer M Gamal El-Din</name>
-    </author>
-    <author>
-      <name>Xue Y Pei</name>
-    </author>
-    <author>
-      <name>Matthew C Johnson</name>
-    </author>
-    <author>
-      <name>Atsuko Uyeda</name>
-    </author>
-    <author>
-      <name>Matthew J Bick</name>
-    </author>
-    <author>
-      <name>Qi Xu</name>
-    </author>
-    <author>
-      <name>Daohua Jiang</name>
-    </author>
-    <author>
-      <name>Hua Bai</name>
-    </author>
-    <author>
-      <name>Gabriella Reggiano</name>
-    </author>
-    <author>
-      <name>Yang Hsia</name>
-    </author>
-    <author>
-      <name>T J Brunette</name>
-    </author>
-    <author>
-      <name>Jiayi Dou</name>
-    </author>
-    <author>
-      <name>Dan Ma</name>
-    </author>
-    <author>
-      <name>Eric M Lynch</name>
-    </author>
-    <author>
-      <name>Scott E Boyken</name>
-    </author>
-    <author>
-      <name>Po-Ssu Huang</name>
-    </author>
-    <author>
-      <name>Lance Stewart</name>
-    </author>
-    <author>
-      <name>Frank DiMaio</name>
-    </author>
-    <author>
-      <name>Justin M Kollman</name>
-    </author>
-    <author>
-      <name>Ben F Luisi</name>
-    </author>
-    <author>
-      <name>Tomoaki Matsuura</name>
-    </author>
-    <author>
-      <name>William A Catterall</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Chunfu Xu; Peilong Lu; Tamer M Gamal El-Din; Xue Y Pei; Matthew C Johnson; Atsuko Uyeda; Matthew J Bick; Qi Xu; Daohua Jiang; Hua Bai; Gabriella Reggiano; Yang Hsia; T J Brunette; Jiayi Dou; Dan Ma; Eric M Lynch; Scott E Boyken; Po-Ssu Huang; Lance Stewart; Frank DiMaio; Justin M Kollman; Ben F Luisi; Tomoaki Matsuura; William A Catterall; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2020-08-26&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;Transmembrane channels and pores have key roles in fundamental biological processes1 and in biotechnological applications such as DNA nanopore sequencing2-4, resulting in considerable interest in the design of pore-containing proteins. Synthetic amphiphilic peptides have been found to form ion channels5,6, and there have been recent advances in de novo membrane protein design7,8 and in redesigning naturally occurring channel-containing proteins9,10. However, the de novo design of stable, well-defined transmembrane protein pores that are capable of conducting ions selectively or are large enough to enable the passage of small-molecule fluorophores remains an outstanding challenge11,12. Here we report the computational design of protein pores formed by two concentric rings of α-helices that are stable and monodisperse in both their water-soluble and their transmembrane forms. Crystal structures of the water-soluble forms of a 12-helical pore and a 16-helical pore closely match the computational design models. Patch-clamp electrophysiology experiments show that, when expressed in insect cells, the transmembrane form of the 12-helix pore enables the passage of ions across the membrane with high selectivity for potassium over sodium; ion passage is blocked by specific chemical modification at the pore entrance. When incorporated into liposomes using in vitro protein synthesis, the transmembrane form of the 16-helix pore-but not the 12-helix pore-enables the passage of biotinylated Alexa Fluor 488. A cryo-electron microscopy structure of the 16-helix transmembrane pore closely matches the design model. The ability to produce structurally and functionally well-defined transmembrane pores opens the door to the creation of designer channels and pores for a wide variety of applications.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-2646-5"&gt;pubmed (published) — DOI: 10.1038/s41586-020-2646-5&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-2646-5"&gt;Published version — DOI: 10.1038/s41586-020-2646-5&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:b43e4606-0dc4-58f8-beb2-3d6b835589d1</id>
-    <title>Macromolecular modeling and design in Rosetta: recent methods and frameworks.</title>
-    <published>2020-06-01T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41592-020-0848-2" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Julia Koehler Leman</name>
-    </author>
-    <author>
-      <name>Brian D Weitzner</name>
-    </author>
-    <author>
-      <name>Steven M Lewis</name>
-    </author>
-    <author>
-      <name>Jared Adolf-Bryfogle</name>
-    </author>
-    <author>
-      <name>Nawsad Alam</name>
-    </author>
-    <author>
-      <name>Rebecca F Alford</name>
-    </author>
-    <author>
-      <name>Melanie Aprahamian</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Kyle A Barlow</name>
-    </author>
-    <author>
-      <name>Patrick Barth</name>
-    </author>
-    <author>
-      <name>Benjamin Basanta</name>
-    </author>
-    <author>
-      <name>Brian J Bender</name>
-    </author>
-    <author>
-      <name>Kristin Blacklock</name>
-    </author>
-    <author>
-      <name>Jaume Bonet</name>
-    </author>
-    <author>
-      <name>Scott E Boyken</name>
-    </author>
-    <author>
-      <name>Phil Bradley</name>
-    </author>
-    <author>
-      <name>Chris Bystroff</name>
-    </author>
-    <author>
-      <name>Patrick Conway</name>
-    </author>
-    <author>
-      <name>Seth Cooper</name>
-    </author>
-    <author>
-      <name>Bruno E Correia</name>
-    </author>
-    <author>
-      <name>Brian Coventry</name>
-    </author>
-    <author>
-      <name>Rhiju Das</name>
-    </author>
-    <author>
-      <name>René M De Jong</name>
-    </author>
-    <author>
-      <name>Frank DiMaio</name>
-    </author>
-    <author>
-      <name>Lorna Dsilva</name>
-    </author>
-    <author>
-      <name>Roland Dunbrack</name>
-    </author>
-    <author>
-      <name>Alexander S Ford</name>
-    </author>
-    <author>
-      <name>Brandon Frenz</name>
-    </author>
-    <author>
-      <name>Darwin Y Fu</name>
-    </author>
-    <author>
-      <name>Caleb Geniesse</name>
-    </author>
-    <author>
-      <name>Lukasz Goldschmidt</name>
-    </author>
-    <author>
-      <name>Ragul Gowthaman</name>
-    </author>
-    <author>
-      <name>Jeffrey J Gray</name>
-    </author>
-    <author>
-      <name>Dominik Gront</name>
-    </author>
-    <author>
-      <name>Sharon Guffy</name>
-    </author>
-    <author>
-      <name>Scott Horowitz</name>
-    </author>
-    <author>
-      <name>Po-Ssu Huang</name>
-    </author>
-    <author>
-      <name>Thomas Huber</name>
-    </author>
-    <author>
-      <name>Tim M Jacobs</name>
-    </author>
-    <author>
-      <name>Jeliazko R Jeliazkov</name>
-    </author>
-    <author>
-      <name>David K Johnson</name>
-    </author>
-    <author>
-      <name>Kalli Kappel</name>
-    </author>
-    <author>
-      <name>John Karanicolas</name>
-    </author>
-    <author>
-      <name>Hamed Khakzad</name>
-    </author>
-    <author>
-      <name>Karen R Khar</name>
-    </author>
-    <author>
-      <name>Sagar D Khare</name>
-    </author>
-    <author>
-      <name>Firas Khatib</name>
-    </author>
-    <author>
-      <name>Alisa Khramushin</name>
-    </author>
-    <author>
-      <name>Indigo C King</name>
-    </author>
-    <author>
-      <name>Robert Kleffner</name>
-    </author>
-    <author>
-      <name>Brian Koepnick</name>
-    </author>
-    <author>
-      <name>Tanja Kortemme</name>
-    </author>
-    <author>
-      <name>Georg Kuenze</name>
-    </author>
-    <author>
-      <name>Brian Kuhlman</name>
-    </author>
-    <author>
-      <name>Daisuke Kuroda</name>
-    </author>
-    <author>
-      <name>Jason W Labonte</name>
-    </author>
-    <author>
-      <name>Jason K Lai</name>
-    </author>
-    <author>
-      <name>Gideon Lapidoth</name>
-    </author>
-    <author>
-      <name>Andrew Leaver-Fay</name>
-    </author>
-    <author>
-      <name>Steffen Lindert</name>
-    </author>
-    <author>
-      <name>Thomas Linsky</name>
-    </author>
-    <author>
-      <name>Nir London</name>
-    </author>
-    <author>
-      <name>Joseph H Lubin</name>
-    </author>
-    <author>
-      <name>Sergey Lyskov</name>
-    </author>
-    <author>
-      <name>Jack Maguire</name>
-    </author>
-    <author>
-      <name>Lars Malmström</name>
-    </author>
-    <author>
-      <name>Enrique Marcos</name>
-    </author>
-    <author>
-      <name>Orly Marcu</name>
-    </author>
-    <author>
-      <name>Nicholas A Marze</name>
-    </author>
-    <author>
-      <name>Jens Meiler</name>
-    </author>
-    <author>
-      <name>Rocco Moretti</name>
-    </author>
-    <author>
-      <name>Vikram Khipple Mulligan</name>
-    </author>
-    <author>
-      <name>Santrupti Nerli</name>
-    </author>
-    <author>
-      <name>Christoffer Norn</name>
-    </author>
-    <author>
-      <name>Shane Ó'Conchúir</name>
-    </author>
-    <author>
-      <name>Noah Ollikainen</name>
-    </author>
-    <author>
-      <name>Sergey Ovchinnikov</name>
-    </author>
-    <author>
-      <name>Michael S Pacella</name>
-    </author>
-    <author>
-      <name>Xingjie Pan</name>
-    </author>
-    <author>
-      <name>Hahnbeom Park</name>
-    </author>
-    <author>
-      <name>Ryan E Pavlovicz</name>
-    </author>
-    <author>
-      <name>Manasi Pethe</name>
-    </author>
-    <author>
-      <name>Brian G Pierce</name>
-    </author>
-    <author>
-      <name>Kala Bharath Pilla</name>
-    </author>
-    <author>
-      <name>Barak Raveh</name>
-    </author>
-    <author>
-      <name>P Douglas Renfrew</name>
-    </author>
-    <author>
-      <name>Shourya S Roy Burman</name>
-    </author>
-    <author>
-      <name>Aliza Rubenstein</name>
-    </author>
-    <author>
-      <name>Marion F Sauer</name>
-    </author>
-    <author>
-      <name>Andreas Scheck</name>
-    </author>
-    <author>
-      <name>William Schief</name>
-    </author>
-    <author>
-      <name>Ora Schueler-Furman</name>
-    </author>
-    <author>
-      <name>Yuval Sedan</name>
-    </author>
-    <author>
-      <name>Alexander M Sevy</name>
-    </author>
-    <author>
-      <name>Nikolaos G Sgourakis</name>
-    </author>
-    <author>
-      <name>Lei Shi</name>
-    </author>
-    <author>
-      <name>Justin B Siegel</name>
-    </author>
-    <author>
-      <name>Daniel-Adriano Silva</name>
-    </author>
-    <author>
-      <name>Shannon Smith</name>
-    </author>
-    <author>
-      <name>Yifan Song</name>
-    </author>
-    <author>
-      <name>Amelie Stein</name>
-    </author>
-    <author>
-      <name>Maria Szegedy</name>
-    </author>
-    <author>
-      <name>Frank D Teets</name>
-    </author>
-    <author>
-      <name>Summer B Thyme</name>
-    </author>
-    <author>
-      <name>Ray Yu-Ruei Wang</name>
-    </author>
-    <author>
-      <name>Andrew Watkins</name>
-    </author>
-    <author>
-      <name>Lior Zimmerman</name>
-    </author>
-    <author>
-      <name>Richard Bonneau</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Julia Koehler Leman; Brian D Weitzner; Steven M Lewis; Jared Adolf-Bryfogle; Nawsad Alam; Rebecca F Alford; Melanie Aprahamian; David Baker; Kyle A Barlow; Patrick Barth; Benjamin Basanta; Brian J Bender; Kristin Blacklock; Jaume Bonet; Scott E Boyken; Phil Bradley; Chris Bystroff; Patrick Conway; Seth Cooper; Bruno E Correia; Brian Coventry; Rhiju Das; René M De Jong; Frank DiMaio; Lorna Dsilva; Roland Dunbrack; Alexander S Ford; Brandon Frenz; Darwin Y Fu; Caleb Geniesse; Lukasz Goldschmidt; Ragul Gowthaman; Jeffrey J Gray; Dominik Gront; Sharon Guffy; Scott Horowitz; Po-Ssu Huang; Thomas Huber; Tim M Jacobs; Jeliazko R Jeliazkov; David K Johnson; Kalli Kappel; John Karanicolas; Hamed Khakzad; Karen R Khar; Sagar D Khare; Firas Khatib; Alisa Khramushin; Indigo C King; Robert Kleffner; Brian Koepnick; Tanja Kortemme; Georg Kuenze; Brian Kuhlman; Daisuke Kuroda; Jason W Labonte; Jason K Lai; Gideon Lapidoth; Andrew Leaver-Fay; Steffen Lindert; Thomas Linsky; Nir London; Joseph H Lubin; Sergey Lyskov; Jack Maguire; Lars Malmström; Enrique Marcos; Orly Marcu; Nicholas A Marze; Jens Meiler; Rocco Moretti; Vikram Khipple Mulligan; Santrupti Nerli; Christoffer Norn; Shane Ó&amp;#x27;Conchúir; Noah Ollikainen; Sergey Ovchinnikov; Michael S Pacella; Xingjie Pan; Hahnbeom Park; Ryan E Pavlovicz; Manasi Pethe; Brian G Pierce; Kala Bharath Pilla; Barak Raveh; P Douglas Renfrew; Shourya S Roy Burman; Aliza Rubenstein; Marion F Sauer; Andreas Scheck; William Schief; Ora Schueler-Furman; Yuval Sedan; Alexander M Sevy; Nikolaos G Sgourakis; Lei Shi; Justin B Siegel; Daniel-Adriano Silva; Shannon Smith; Yifan Song; Amelie Stein; Maria Szegedy; Frank D Teets; Summer B Thyme; Ray Yu-Ruei Wang; Andrew Watkins; Lior Zimmerman; Richard Bonneau&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2020-06-01&lt;/p&gt;
-&lt;p&gt;Journal: Nature methods&lt;/p&gt;
-&lt;p&gt;The Rosetta software for macromolecular modeling, docking and design is extensively used in laboratories worldwide. During two decades of development by a community of laboratories at more than 60 institutions, Rosetta has been continuously refactored and extended. Its advantages are its performance and interoperability between broad modeling capabilities. Here we review tools developed in the last 5 years, including over 80 methods. We discuss improvements to the score function, user interfaces and usability. Rosetta is available at http://www.rosettacommons.org.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-020-0848-2"&gt;pubmed (published) — DOI: 10.1038/s41592-020-0848-2&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-020-0848-2"&gt;Published version — DOI: 10.1038/s41592-020-0848-2&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>
