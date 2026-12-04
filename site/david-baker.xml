@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-04T09:39:47Z</updated>
+  <updated>2026-12-04T20:47:50Z</updated>
   <entry>
     <id>urn:uuid:e6d33c2e-29ab-5df6-ac26-9f89fd4c1048</id>
     <title>Computational design of pH-responsive binders</title>
@@ -361,11 +361,12 @@
 &lt;/ul&gt;</content>
   </entry>
   <entry>
-    <id>urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b</id>
+    <id>urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714</id>
     <title>Reprogramming insulin receptor activation with a de novo agonist to overcome severe preclinical insulin resistance.</title>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-26T03:32:33Z</updated>
+    <published>2026-05-07T00:00:00Z</published>
+    <updated>2026-12-04T20:47:50Z</updated>
     <link href="https://doi.org/10.1126/scitranslmed.aei0487" rel="alternate" />
+    <link href="https://doi.org/10.64898/2026.05.04.722722" rel="related" title="pubmed" />
     <category term="published" />
     <author>
       <name>Albert Hung</name>
@@ -425,8 +426,10 @@
 &lt;p&gt;Journal: Science translational medicine&lt;/p&gt;
 &lt;p&gt;Computational protein engineering provides a powerful approach to addressing longstanding clinical challenges. Severe insulin resistance syndromes caused by mutations in the insulin receptor (IR) are life-threatening disorders for which effective long-term therapies remain lacking. Here, we define the in vivo activity and therapeutic potential of RF-409, a de novo-designed IR agonist that activates the receptor through a mechanism distinct from insulin. In healthy mice, RF-409 exhibited prolonged circulation compared with insulin and sustained glucose-lowering activity during repeated dosing without detectable adverse effects on body composition or liver function. In streptozotocin-induced insulin-deficient mice, RF-409 reduced hyperglycemia across doses without progressive hypoglycemia. In a mouse model of severe insulin resistance, harboring the patient-derived IR D707A mutation, RF-409, but not insulin, activated the mutant receptor, restoring glucose regulation and ameliorating hyperglycemia, hyperinsulinemia, lipoatrophy, and pancreatic atrophy. Mechanistically, RF-409 engaged the IR through a noncanonical binding geometry and stabilized an active conformation resembling that induced by insulin. Phosphoproteomic profiling in C2C12 myoblasts expressing human IR showed that RF-409 elicited broadly insulin-like signaling with distinct temporal features in receptor-proximal regulation. Together, these findings establish a framework for restoring signaling through dysfunctional receptors using de novo agonists that engage alternative mechanisms of receptor activation.&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.05.04.722722"&gt;pubmed (preprint) — DOI: 10.64898/2026.05.04.722722&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/scitranslmed.aei0487"&gt;pubmed (published) — DOI: 10.1126/scitranslmed.aei0487&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/scitranslmed.aei0487"&gt;Published version — DOI: 10.1126/scitranslmed.aei0487&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43084643/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -3667,74 +3670,6 @@
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-026-71345-8"&gt;pubmed (published) — DOI: 10.1038/s41467-026-71345-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-026-71345-8"&gt;Published version — DOI: 10.1038/s41467-026-71345-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/42151133/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714</id>
-    <title>Reprogramming insulin receptor activation with a de novo agonist to overcome severe insulin resistance.</title>
-    <published>2026-05-07T00:00:00Z</published>
-    <updated>2026-09-11T17:54:26Z</updated>
-    <link href="https://doi.org/10.64898/2026.05.04.722722" rel="alternate" />
-    <category term="preprint" />
-    <author>
-      <name>Albert Hung</name>
-    </author>
-    <author>
-      <name>Xinru Wang</name>
-    </author>
-    <author>
-      <name>Michael Gao</name>
-    </author>
-    <author>
-      <name>Michelle Ng</name>
-    </author>
-    <author>
-      <name>Denys Oliinyk</name>
-    </author>
-    <author>
-      <name>Riley Weaver</name>
-    </author>
-    <author>
-      <name>Elisabeth Zollbrecht</name>
-    </author>
-    <author>
-      <name>Sarah Cardoso</name>
-    </author>
-    <author>
-      <name>Gregory Sebastien Ronel</name>
-    </author>
-    <author>
-      <name>Chloe Paolucci</name>
-    </author>
-    <author>
-      <name>Jianxiang Ye</name>
-    </author>
-    <author>
-      <name>Qing R Fan</name>
-    </author>
-    <author>
-      <name>Elizabeth Rhea</name>
-    </author>
-    <author>
-      <name>Matthias Mann</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Domenico Accili</name>
-    </author>
-    <author>
-      <name>Eunhee Choi</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Albert Hung; Xinru Wang; Michael Gao; Michelle Ng; Denys Oliinyk; Riley Weaver; Elisabeth Zollbrecht; Sarah Cardoso; Gregory Sebastien Ronel; Chloe Paolucci; Jianxiang Ye; Qing R Fan; Elizabeth Rhea; Matthias Mann; David Baker; Domenico Accili; Eunhee Choi&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2026-05-07&lt;/p&gt;
-&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
-&lt;p&gt;Computational protein engineering provides a powerful approach to address longstanding clinical challenges. Severe insulin resistance syndromes caused by mutations in the insulin receptor (IR) are life-threatening disorders for which effective long-term therapies remain lacking. Here, we define the in vivo activity and therapeutic potential of RF-409, a de novo-designed IR agonist that activates the receptor through a mechanism distinct from insulin. RF-409 exhibits markedly prolonged circulation compared to insulin and produces sustained improvements in glucose homeostasis without detectable adverse effects on body composition or liver function. In a patient-derived IR D707A mouse model of severe insulin resistance, RF-409-but not insulin-activates the mutant receptor, restoring glucose regulation and ameliorating hyperglycemia, hyperinsulinemia, lipoatrophy, and pancreatic atrophy. Mechanistically, RF-409 engages the IR through a noncanonical binding geometry while stabilizing an active conformation resembling that induced by insulin. Phosphoproteomic profiling shows that RF-409 elicits broadly insulin-like signaling with distinct temporal features in receptor-proximal regulation. Together, these findings establish a framework for reactivating dysfunctional receptors and suggest broader applications beyond rare receptoropathies, including diabetes and liver disease.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.05.04.722722"&gt;pubmed (preprint) — DOI: 10.64898/2026.05.04.722722&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14586,6 +14521,36 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;pubmed (published) — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;Published version — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:913cd3bf-7985-517b-bc59-b24fe9e7192d</id>
+    <title>Controlling protein assembly on inorganic crystals through designed protein interfaces.</title>
+    <published>2019-07-10T00:00:00Z</published>
+    <updated>2026-11-02T21:41:53Z</updated>
+    <link href="https://doi.org/10.1038/s41586-019-1361-6" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Harley Pyles</name>
+    </author>
+    <author>
+      <name>Shuai Zhang</name>
+    </author>
+    <author>
+      <name>James J De Yoreo</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Harley Pyles; Shuai Zhang; James J De Yoreo; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2019-07-10&lt;/p&gt;
+&lt;p&gt;Journal: Nature&lt;/p&gt;
+&lt;p&gt;The ability of proteins and other macromolecules to interact with inorganic surfaces is essential to biological function. The proteins involved in these interactions are highly charged and often rich in carboxylic acid side chains1-5, but the structures of most protein-inorganic interfaces are unknown. We explored the possibility of systematically designing structured protein-mineral interfaces, guided by the example of ice-binding proteins, which present arrays of threonine residues (matched to the ice lattice) that order clathrate waters into an ice-like structure6. Here we design proteins displaying arrays of up to 54 carboxylate residues geometrically matched to the potassium ion (K+) sublattice on muscovite mica (001). At low K+ concentration, individual molecules bind independently to mica in the designed orientations, whereas at high K+ concentration, the designs form two-dimensional liquid-crystal phases, which accentuate the inherent structural bias in the muscovite lattice to produce protein arrays ordered over tens of millimetres. Incorporation of designed protein-protein interactions preserving the match between the proteins and the K+ lattice led to extended self-assembled structures on mica: designed end-to-end interactions produced micrometre-long single-protein-diameter wires and a designed trimeric interface yielded extensive honeycomb arrays. The nearest-neighbour distances in these hexagonal arrays could be set digitally between 7.5 and 15.9 nanometres with 2.1-nanometre selectivity by changing the number of repeat units in the monomer. These results demonstrate that protein-inorganic lattice interactions can be systematically programmed and set the stage for designing protein-inorganic hybrid materials.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1361-6"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1361-6&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1361-6"&gt;Published version — DOI: 10.1038/s41586-019-1361-6&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

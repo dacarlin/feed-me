@@ -2,11 +2,11 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-04T09:39:47Z",
+      "last_success": "2026-12-04T20:47:50Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-04T09:39:47Z",
+      "last_success": "2026-12-04T20:47:50Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
@@ -14,7 +14,7 @@
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-04T09:39:47Z",
+      "last_success": "2026-12-04T20:47:50Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -9558,7 +9558,7 @@
     "urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714": {
       "id": "urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714",
       "first_seen": "2026-09-11T17:54:26Z",
-      "updated": "2026-09-11T17:54:26Z",
+      "updated": "2026-12-04T20:47:50Z",
       "records": {
         "pubmed:42146344": {
           "source": "pubmed",
@@ -9702,7 +9702,163 @@
           "identifiers": [
             "pmc:PMC13174351"
           ],
-          "relations": []
+          "relations": [
+            {
+              "kind": "is_preprint_of",
+              "target": "pubmed:43084643",
+              "evidence": "PubMed preprint UpdateIn"
+            }
+          ]
+        },
+        "pubmed:43084643": {
+          "source": "pubmed",
+          "source_id": "43084643",
+          "title": "Reprogramming insulin receptor activation with a de novo agonist to overcome severe preclinical insulin resistance.",
+          "authors": [
+            {
+              "name": "Albert Hung",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0003-1213-4543"
+            },
+            {
+              "name": "Xinru Wang",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA.",
+                "Center for Drug Discovery, Northeastern University, MA 02115, USA.",
+                "Department of Pharmaceutical and Biomedical Sciences, Northeastern University, MA 02115, USA."
+              ],
+              "orcid": "0000-0001-5994-707X"
+            },
+            {
+              "name": "Michael Gao",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0003-4513-0792"
+            },
+            {
+              "name": "Michelle Ng",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0002-0203-1092"
+            },
+            {
+              "name": "Denys Oliinyk",
+              "affiliations": [
+                "Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried 82152, Germany."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Riley Weaver",
+              "affiliations": [
+                "Geriatric Research Education and Clinical Center, Veterans Affairs Puget Sound Health Care System, Seattle, WA 98108, USA."
+              ],
+              "orcid": "0000-0002-2555-8065"
+            },
+            {
+              "name": "Elisabeth Zollbrecht",
+              "affiliations": [
+                "Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried 82152, Germany."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Sarah Cardoso",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0009-0006-1489-7017"
+            },
+            {
+              "name": "Gregory Sebastien Ronel",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0009-0000-8905-4459"
+            },
+            {
+              "name": "Chloe Paolucci",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0002-6979-2929"
+            },
+            {
+              "name": "Jianxiang Ye",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA.",
+                "Department of Molecular Pharmacology and Therapeutics, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0009-0004-2353-2162"
+            },
+            {
+              "name": "Qing R Fan",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA.",
+                "Department of Molecular Pharmacology and Therapeutics, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0002-9330-0963"
+            },
+            {
+              "name": "Elizabeth Rhea",
+              "affiliations": [
+                "Geriatric Research Education and Clinical Center, Veterans Affairs Puget Sound Health Care System, Seattle, WA 98108, USA.",
+                "Department of Medicine, Division of Gerontology and Geriatric Medicine, University of Washington, Seattle, WA 98104, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Matthias Mann",
+              "affiliations": [
+                "Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried 82152, Germany."
+              ],
+              "orcid": "0000-0003-1292-4799"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA 98195, USA."
+              ],
+              "orcid": "0000-0001-7896-6217"
+            },
+            {
+              "name": "Domenico Accili",
+              "affiliations": [
+                "Department of Medicine, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0002-6874-3949"
+            },
+            {
+              "name": "Eunhee Choi",
+              "affiliations": [
+                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
+              ],
+              "orcid": "0000-0003-3286-6477"
+            }
+          ],
+          "abstract": "Computational protein engineering provides a powerful approach to addressing longstanding clinical challenges. Severe insulin resistance syndromes caused by mutations in the insulin receptor (IR) are life-threatening disorders for which effective long-term therapies remain lacking. Here, we define the in vivo activity and therapeutic potential of RF-409, a de novo-designed IR agonist that activates the receptor through a mechanism distinct from insulin. In healthy mice, RF-409 exhibited prolonged circulation compared with insulin and sustained glucose-lowering activity during repeated dosing without detectable adverse effects on body composition or liver function. In streptozotocin-induced insulin-deficient mice, RF-409 reduced hyperglycemia across doses without progressive hypoglycemia. In a mouse model of severe insulin resistance, harboring the patient-derived IR D707A mutation, RF-409, but not insulin, activated the mutant receptor, restoring glucose regulation and ameliorating hyperglycemia, hyperinsulinemia, lipoatrophy, and pancreatic atrophy. Mechanistically, RF-409 engaged the IR through a noncanonical binding geometry and stabilized an active conformation resembling that induced by insulin. Phosphoproteomic profiling in C2C12 myoblasts expressing human IR showed that RF-409 elicited broadly insulin-like signaling with distinct temporal features in receptor-proximal regulation. Together, these findings establish a framework for restoring signaling through dysfunctional receptors using de novo agonists that engage alternative mechanisms of receptor activation.",
+          "date": "2026-11-25",
+          "url": "https://doi.org/10.1126/scitranslmed.aei0487",
+          "doi": "10.1126/scitranslmed.aei0487",
+          "status": "published",
+          "journal": "Science translational medicine",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": [
+            {
+              "kind": "update_of",
+              "target": "pubmed:42146344",
+              "evidence": "PubMed UpdateOf; target must be a preprint"
+            }
+          ]
         }
       },
       "matched_researchers": {
@@ -9727,6 +9883,18 @@
                 ]
               }
             ]
+          },
+          {
+            "record": "pubmed:43084643",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "orcid",
+                "orcid": "0000-0001-7896-6217"
+              }
+            ]
           }
         ]
       },
@@ -9735,6 +9903,54 @@
           "record": "pubmed:42146344",
           "method": "new_work",
           "reason": "no existing work"
+        },
+        {
+          "record": "pubmed:43084643",
+          "method": "new_work",
+          "reason": "no existing work"
+        },
+        {
+          "record": "pubmed:42146344",
+          "method": "merge_existing_works",
+          "retained_id": "urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714",
+          "retired_id": "urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b"
+        },
+        {
+          "record": "pubmed:42146344",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:43084643"
+          ],
+          "evidence": [
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:43084643"
+        },
+        {
+          "record": "pubmed:42146344",
+          "rank": 3,
+          "method": "shared_identifier",
+          "identifiers": [
+            "doi:10.64898/2026.05.04.722722",
+            "pmc:PMC13174351",
+            "pubmed:42146344"
+          ],
+          "matched_record": "pubmed:42146344"
+        },
+        {
+          "record": "pubmed:43084643",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:42146344",
+            "pubmed:43084643"
+          ],
+          "evidence": [
+            "PubMed UpdateOf; target must be a preprint",
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:42146344"
         }
       ],
       "published": "2026-05-07T00:00:00Z"
@@ -52032,181 +52248,6 @@
       ],
       "published": "2024-09-26T00:00:00Z"
     },
-    "urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b": {
-      "id": "urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b",
-      "first_seen": "2026-11-26T03:32:33Z",
-      "updated": "2026-11-26T03:32:33Z",
-      "records": {
-        "pubmed:43084643": {
-          "source": "pubmed",
-          "source_id": "43084643",
-          "title": "Reprogramming insulin receptor activation with a de novo agonist to overcome severe preclinical insulin resistance.",
-          "authors": [
-            {
-              "name": "Albert Hung",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0003-1213-4543"
-            },
-            {
-              "name": "Xinru Wang",
-              "affiliations": [
-                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA.",
-                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA.",
-                "Center for Drug Discovery, Northeastern University, MA 02115, USA.",
-                "Department of Pharmaceutical and Biomedical Sciences, Northeastern University, MA 02115, USA."
-              ],
-              "orcid": "0000-0001-5994-707X"
-            },
-            {
-              "name": "Michael Gao",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0003-4513-0792"
-            },
-            {
-              "name": "Michelle Ng",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0002-0203-1092"
-            },
-            {
-              "name": "Denys Oliinyk",
-              "affiliations": [
-                "Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried 82152, Germany."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Riley Weaver",
-              "affiliations": [
-                "Geriatric Research Education and Clinical Center, Veterans Affairs Puget Sound Health Care System, Seattle, WA 98108, USA."
-              ],
-              "orcid": "0000-0002-2555-8065"
-            },
-            {
-              "name": "Elisabeth Zollbrecht",
-              "affiliations": [
-                "Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried 82152, Germany."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Sarah Cardoso",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0009-0006-1489-7017"
-            },
-            {
-              "name": "Gregory Sebastien Ronel",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0009-0000-8905-4459"
-            },
-            {
-              "name": "Chloe Paolucci",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0002-6979-2929"
-            },
-            {
-              "name": "Jianxiang Ye",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA.",
-                "Department of Molecular Pharmacology and Therapeutics, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0009-0004-2353-2162"
-            },
-            {
-              "name": "Qing R Fan",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA.",
-                "Department of Molecular Pharmacology and Therapeutics, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0002-9330-0963"
-            },
-            {
-              "name": "Elizabeth Rhea",
-              "affiliations": [
-                "Geriatric Research Education and Clinical Center, Veterans Affairs Puget Sound Health Care System, Seattle, WA 98108, USA.",
-                "Department of Medicine, Division of Gerontology and Geriatric Medicine, University of Washington, Seattle, WA 98104, USA."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Matthias Mann",
-              "affiliations": [
-                "Department of Proteomics and Signal Transduction, Max Planck Institute of Biochemistry, Martinsried 82152, Germany."
-              ],
-              "orcid": "0000-0003-1292-4799"
-            },
-            {
-              "name": "David Baker",
-              "affiliations": [
-                "Department of Biochemistry, University of Washington, Seattle, WA 98195, USA.",
-                "Institute for Protein Design, University of Washington, Seattle, WA 98195, USA.",
-                "Howard Hughes Medical Institute, University of Washington, Seattle, WA 98195, USA."
-              ],
-              "orcid": "0000-0001-7896-6217"
-            },
-            {
-              "name": "Domenico Accili",
-              "affiliations": [
-                "Department of Medicine, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0002-6874-3949"
-            },
-            {
-              "name": "Eunhee Choi",
-              "affiliations": [
-                "Department of Pathology and Cell Biology, Vagelos College of Physicians and Surgeons, Columbia University, New York, NY 10032, USA."
-              ],
-              "orcid": "0000-0003-3286-6477"
-            }
-          ],
-          "abstract": "Computational protein engineering provides a powerful approach to addressing longstanding clinical challenges. Severe insulin resistance syndromes caused by mutations in the insulin receptor (IR) are life-threatening disorders for which effective long-term therapies remain lacking. Here, we define the in vivo activity and therapeutic potential of RF-409, a de novo-designed IR agonist that activates the receptor through a mechanism distinct from insulin. In healthy mice, RF-409 exhibited prolonged circulation compared with insulin and sustained glucose-lowering activity during repeated dosing without detectable adverse effects on body composition or liver function. In streptozotocin-induced insulin-deficient mice, RF-409 reduced hyperglycemia across doses without progressive hypoglycemia. In a mouse model of severe insulin resistance, harboring the patient-derived IR D707A mutation, RF-409, but not insulin, activated the mutant receptor, restoring glucose regulation and ameliorating hyperglycemia, hyperinsulinemia, lipoatrophy, and pancreatic atrophy. Mechanistically, RF-409 engaged the IR through a noncanonical binding geometry and stabilized an active conformation resembling that induced by insulin. Phosphoproteomic profiling in C2C12 myoblasts expressing human IR showed that RF-409 elicited broadly insulin-like signaling with distinct temporal features in receptor-proximal regulation. Together, these findings establish a framework for restoring signaling through dysfunctional receptors using de novo agonists that engage alternative mechanisms of receptor activation.",
-          "date": "2026-11-25",
-          "url": "https://doi.org/10.1126/scitranslmed.aei0487",
-          "doi": "10.1126/scitranslmed.aei0487",
-          "status": "published",
-          "journal": "Science translational medicine",
-          "version": "",
-          "publication_date": "",
-          "identifiers": [],
-          "relations": []
-        }
-      },
-      "matched_researchers": {
-        "david-baker": [
-          {
-            "record": "pubmed:43084643",
-            "matched": true,
-            "reason": "strong author identity",
-            "evidence": [
-              {
-                "author": "David Baker",
-                "method": "orcid",
-                "orcid": "0000-0001-7896-6217"
-              }
-            ]
-          }
-        ]
-      },
-      "deduplication": [
-        {
-          "record": "pubmed:43084643",
-          "method": "new_work",
-          "reason": "no existing work"
-        }
-      ],
-      "published": "2026-11-25T00:00:00Z"
-    },
     "urn:uuid:0d437358-ffe9-54eb-80c4-1f56748d64ec": {
       "id": "urn:uuid:0d437358-ffe9-54eb-80c4-1f56748d64ec",
       "first_seen": "2026-11-27T12:14:26Z",
@@ -53256,7 +53297,8 @@
   },
   "aliases": {
     "urn:uuid:4b3d262c-d759-5ebd-a82d-a7a91bd68fad": "urn:uuid:9e012682-4c6a-50a3-b187-e8ed207714b5",
-    "urn:uuid:f9f935fd-6d91-53b9-af07-683764a49ed9": "urn:uuid:d9c869ba-c709-5c1a-8aac-288b447ba30d"
+    "urn:uuid:f9f935fd-6d91-53b9-af07-683764a49ed9": "urn:uuid:d9c869ba-c709-5c1a-8aac-288b447ba30d",
+    "urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b": "urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714"
   },
   "rejected": {
     "biorxiv:10.64898/2026.01.14.699524": {
