@@ -7,7 +7,75 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-02T15:06:39Z</updated>
+  <updated>2026-12-04T09:39:47Z</updated>
+  <entry>
+    <id>urn:uuid:e6d33c2e-29ab-5df6-ac26-9f89fd4c1048</id>
+    <title>Computational design of pH-responsive binders</title>
+    <published>2025-09-29T00:00:00Z</published>
+    <updated>2026-12-04T09:39:47Z</updated>
+    <link href="https://doi.org/10.1101/2025.09.29.678932" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Ahn, G.</name>
+    </author>
+    <author>
+      <name>Coventry, B.</name>
+    </author>
+    <author>
+      <name>Sadre, S.</name>
+    </author>
+    <author>
+      <name>Haefner, E.</name>
+    </author>
+    <author>
+      <name>Hu, J.</name>
+    </author>
+    <author>
+      <name>Van, M.</name>
+    </author>
+    <author>
+      <name>Alattar, A.</name>
+    </author>
+    <author>
+      <name>Huang, B.</name>
+    </author>
+    <author>
+      <name>Sappington, I. W.</name>
+    </author>
+    <author>
+      <name>Broerman, A. J.</name>
+    </author>
+    <author>
+      <name>Lichtenstein, M.</name>
+    </author>
+    <author>
+      <name>Glögl, M.</name>
+    </author>
+    <author>
+      <name>Choi, H.</name>
+    </author>
+    <author>
+      <name>Kim, C. J.</name>
+    </author>
+    <author>
+      <name>Goreshnik, I.</name>
+    </author>
+    <author>
+      <name>Vafeados, D.</name>
+    </author>
+    <author>
+      <name>Baker, D.</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Ahn, G.; Coventry, B.; Sadre, S.; Haefner, E.; Hu, J.; Van, M.; Alattar, A.; Huang, B.; Sappington, I. W.; Broerman, A. J.; Lichtenstein, M.; Glögl, M.; Choi, H.; Kim, C. J.; Goreshnik, I.; Vafeados, D.; Baker, D.&lt;/p&gt;
+&lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-12-03&lt;/p&gt;
+&lt;p&gt;pH gradients are central to physiology, from vesicle acidification to the acidic tumor microenvironment. While therapeutics have been developed to exploit these pH changes to modulate activity across different physiological environments, current approaches for generating pH-dependent binders, such as combinatorial histidine scanning and display-based selections, are largely empirical and often labor-intensive. Here we describe two complementary principles and associated computational methods for designing pH-dependent binders: (i) introducing histidine residues adjacent to positively charged residues at interfaces to induce electrostatic repulsion and weaken binding at low pH, and (ii) introducing buried histidine-containing charged networks in the binder core such that the protein is destabilized under acidic conditions. Using these methods, we designed binders targeting disease-causing membrane and secreted proteins that dissociate at acidic pH. Fusions of the designs to pH-independent binders of lysosomal trafficking receptors enhanced degradation of target proteins. Our methods should be broadly useful for designing pH-responsive protein therapeutics.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.09.29.678932"&gt;biorxiv (preprint) — DOI: 10.1101/2025.09.29.678932&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.09.29.678932"&gt;pubmed (preprint) — DOI: 10.1101/2025.09.29.678932&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8</id>
     <title>Template-based RNA structure prediction advanced through a blind code competition</title>
@@ -6187,65 +6255,6 @@
 &lt;/ul&gt;</content>
   </entry>
   <entry>
-    <id>urn:uuid:e6d33c2e-29ab-5df6-ac26-9f89fd4c1048</id>
-    <title>Computational design of pH-sensitive binders.</title>
-    <published>2025-09-29T00:00:00Z</published>
-    <updated>2026-09-18T20:53:28Z</updated>
-    <link href="https://doi.org/10.1101/2025.09.29.678932" rel="alternate" />
-    <category term="preprint" />
-    <author>
-      <name>Green Ahn</name>
-    </author>
-    <author>
-      <name>Brian Coventry</name>
-    </author>
-    <author>
-      <name>Ella Haefner</name>
-    </author>
-    <author>
-      <name>Shayan Sadre</name>
-    </author>
-    <author>
-      <name>Jenny Hu</name>
-    </author>
-    <author>
-      <name>Mimosa Van</name>
-    </author>
-    <author>
-      <name>Buwei Huang</name>
-    </author>
-    <author>
-      <name>Isaac Sappington</name>
-    </author>
-    <author>
-      <name>Adam J Broerman</name>
-    </author>
-    <author>
-      <name>Mauriz A Lichtenstein</name>
-    </author>
-    <author>
-      <name>Matthias Glögl</name>
-    </author>
-    <author>
-      <name>Inna Goreshnik</name>
-    </author>
-    <author>
-      <name>Dionne Vafeados</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Green Ahn; Brian Coventry; Ella Haefner; Shayan Sadre; Jenny Hu; Mimosa Van; Buwei Huang; Isaac Sappington; Adam J Broerman; Mauriz A Lichtenstein; Matthias Glögl; Inna Goreshnik; Dionne Vafeados; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2025-09-29&lt;/p&gt;
-&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
-&lt;p&gt;pH gradients are central to physiology, from vesicle acidification to the acidic tumor microenvironment. While therapeutics have been developed to exploit these pH changes to modulate activity across different physiological environments, current approaches for generating pH-dependent binders, such as combinatorial histidine scanning and display-based selections, are largely empirical and often labor-intensive. Here we describe two complementary principles and associated computational methods for designing pH-dependent binders: (i) introducing histidine residues adjacent to positively charged residues at binder-target interfaces to induce electrostatic repulsion and weaken binding at low pH, and (ii) introducing buried histidine-containing charged hydrogen-bonding networks in the binder core such that the protein is destabilized under acidic conditions. Using these methods, we designed binders that dissociate at acidic pH against ephrin type-A receptor 2, tumor necrosis factor receptor 2, interleukin-6, proprotein convertase subtilisin/kexin type 9, and the interleukin-2 mimic Neo2. Fusions of the designs to pH-independent binders of lysosomal trafficking receptors function as catalytic degraders, inducing target degradation at substoichiometric levels. Our methods should be broadly useful for designing pH-sensitive protein therapeutics.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.09.29.678932"&gt;pubmed (preprint) — DOI: 10.1101/2025.09.29.678932&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <id>urn:uuid:e9f6721d-a871-5182-b523-c2b67112b06e</id>
     <title>Design of a potent interleukin-21 mimic for cancer immunotherapy.</title>
     <published>2025-09-26T00:00:00Z</published>
@@ -9727,8 +9736,9 @@
     <id>urn:uuid:6322300e-97da-5c99-914e-5412ef294adf</id>
     <title>De novo design of buttressed loops for sculpting protein functions.</title>
     <published>2024-05-30T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
+    <updated>2026-12-04T09:39:47Z</updated>
     <link href="https://doi.org/10.1038/s41589-024-01632-2" rel="alternate" />
+    <link href="https://doi.org/10.1101/2023.08.22.554384" rel="related" title="pubmed" />
     <category term="published" />
     <author>
       <name>Hanlun Jiang</name>
@@ -9785,8 +9795,10 @@
 &lt;p&gt;Journal: Nature chemical biology&lt;/p&gt;
 &lt;p&gt;In natural proteins, structured loops have central roles in molecular recognition, signal transduction and enzyme catalysis. However, because of the intrinsic flexibility and irregularity of loop regions, organizing multiple structured loops at protein functional sites has been very difficult to achieve by de novo protein design. Here we describe a solution to this problem that designs tandem repeat proteins with structured loops (9-14 residues) buttressed by extensive hydrogen bonding interactions. Experimental characterization shows that the designs are monodisperse, highly soluble, folded and thermally stable. Crystal structures are in close agreement with the design models, with the loops structured and buttressed as designed. We demonstrate the functionality afforded by loop buttressing by designing and characterizing binders for extended peptides in which the loops form one side of an extended binding pocket. The ability to design multiple structured loops should contribute generally to efforts to design new protein functions.&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2023.08.22.554384"&gt;pubmed (preprint) — DOI: 10.1101/2023.08.22.554384&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41589-024-01632-2"&gt;pubmed (published) — DOI: 10.1038/s41589-024-01632-2&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41589-024-01632-2"&gt;Published version — DOI: 10.1038/s41589-024-01632-2&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/38816644/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
