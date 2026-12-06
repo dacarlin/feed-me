@@ -2,11 +2,11 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-06T02:19:03Z",
+      "last_success": "2026-12-06T11:50:49Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-06T02:19:03Z",
+      "last_success": "2026-12-06T11:50:49Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
@@ -14,7 +14,7 @@
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-06T02:19:03Z",
+      "last_success": "2026-12-06T11:50:49Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -44477,7 +44477,7 @@
     "urn:uuid:a2b00ede-fba9-563b-895c-d09849d5fb39": {
       "id": "urn:uuid:a2b00ede-fba9-563b-895c-d09849d5fb39",
       "first_seen": "2026-11-19T11:36:31Z",
-      "updated": "2026-11-27T21:18:33Z",
+      "updated": "2026-12-06T11:50:49Z",
       "records": {
         "biorxiv:10.64898/2026.11.17.767279": {
           "source": "biorxiv",
@@ -44540,41 +44540,64 @@
           "authors": [
             {
               "name": "Seth M Woodbury",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Graduate Program in Bioengineering, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0003-0510-8240"
             },
             {
               "name": "Donghyo Kim",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0002-8097-3675"
             },
             {
               "name": "Johnny Mendoza",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0003-1573-4202"
             },
             {
               "name": "Alex Kang",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0001-5487-0499"
             },
             {
               "name": "Hannah Nguyen",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0001-9696-4004"
             },
             {
               "name": "Asim K Bera",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0001-9473-2912"
             },
             {
               "name": "David Baker",
-              "affiliations": [],
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA 98105, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA 98105, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA 98105, USA."
+              ],
               "orcid": "0000-0001-7896-6217"
             }
           ],
-          "abstract": "Designing a de novo phosphotriesterase requires scaffolding a dinuclear metal center bound by six catalytic residues, including a post-translationally carbamylated lysine, in a pocket that must also bind a small, flexible organophosphate and orient it for hydrolysis. We recently met this challenge using RFdiffusion3 to design the first de novo phosphotriesterases, and biochemically characterized our first hit, ZAPP-1 [1]. Here we report two crystal structures of ZAPP-1 at 1.42 and 2.28 Å resolution. The crystal structures are nearly identical to the design model scaffold (C α RMSD = 0.69, 0.71, and 0.99 Å for three copies across two independent crystals), and the higher-resolution crystal assembles the dinuclear Zn(II) site in the designed pocket with carbamylated K16. The catalytic residues are near the designed geometry but demonstrate flexibility across the structures, albeit mostly rotameric (C β RMSD ≤ 0.8 Å for both copies in form 1). AlphaFold3 predicts the designed catalytic conformation with substrate bound and the observed crystallographic deviations without it, suggesting an induced-fit mechanism upon substrate binding. Together with prior biochemical characterization, there is strong evidence that ZAPP-1 functions as designed, validating the high precision achievable with our RFdiffusion3 design pipeline, but the structures suggest that future design should better preorganize the active site. The ability to design experimentally accurate and increasingly sophisticated enzymes directly from the computer should enable a new future of programmable catalysis and chemistry.",
+          "abstract": "Designing a de novo phosphotriesterase requires scaffolding a dinuclear metal center bound by six catalytic residues, including a post-translationally carbamylated lysine, in a pocket that must also bind a small, flexible organophosphate and orient it for hydrolysis. We recently met this challenge using RFdiffusion3 to design the first de novo phosphotriesterases, and biochemically characterized our first hit, ZAPP-1 [1]. Here we report two crystal structures of ZAPP-1 at 1.42 and 2.28 Å resolution. The crystal structures are nearly identical to the design model scaffold (Cα RMSD = 0.69, 0.71, and 0.99 Å for three copies across two independent crystals), and the higher-resolution crystal assembles the dinuclear Zn(II) site in the designed pocket with carbamylated K16. The catalytic residues are near the designed geometry but demonstrate flexibility across the structures, albeit mostly rotameric (Cβ RMSD ≤ 0.8 Å for both copies in form 1). AlphaFold3 predicts the designed catalytic conformation with substrate bound and the observed crystallographic deviations without it, suggesting an induced-fit mechanism upon substrate binding. Together with prior biochemical characterization, there is strong evidence that ZAPP-1 functions as designed, validating the high precision achievable with our RFdiffusion3 design pipeline, but the structures suggest that future design should better preorganize the active site. The ability to design experimentally accurate and increasingly sophisticated enzymes directly from the computer should enable a new future of programmable catalysis and chemistry.",
           "date": "2026-11-18",
           "url": "https://doi.org/10.64898/2026.11.17.767279",
           "doi": "10.64898/2026.11.17.767279",
