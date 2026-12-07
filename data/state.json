@@ -2,11 +2,11 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-07T02:31:58Z",
+      "last_success": "2026-12-07T13:18:47Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-07T02:31:58Z",
+      "last_success": "2026-12-07T13:18:47Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
@@ -14,7 +14,7 @@
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-07T02:31:58Z",
+      "last_success": "2026-12-07T13:18:47Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -53324,6 +53324,98 @@
     "urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b": "urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714"
   },
   "rejected": {
+    "pubmed:43145285": {
+      "first_seen": "2026-12-07T13:18:47Z",
+      "record": {
+        "source": "pubmed",
+        "source_id": "43145285",
+        "title": "A Simple and Rapid PRE-NMR Protocol for Determining ssDNA-Binding Polarity Confirms 'Standard' DNA Orientation in hSSB1 and hSSB2.",
+        "authors": [
+          {
+            "name": "Rowan Heggen",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia."
+            ],
+            "orcid": "0009-0008-7280-7125"
+          },
+          {
+            "name": "David Baker",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia."
+            ],
+            "orcid": "0009-0000-6477-0598"
+          },
+          {
+            "name": "Shradha Ajith",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia."
+            ],
+            "orcid": "0009-0007-1801-6990"
+          },
+          {
+            "name": "Gayathri Mani",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Serene El-Kamand",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia."
+            ],
+            "orcid": "0000-0002-6072-4102"
+          },
+          {
+            "name": "Liza Cubeddu",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia.",
+              "School of Life and Environmental Sciences, University of Sydney, Sydney, New South Wales, Australia."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Roland Gamsjaeger",
+            "affiliations": [
+              "Faculty of Engineering, Computing and Science, School of Science, Western Sydney University, Penrith, New South Wales, Australia.",
+              "School of Life and Environmental Sciences, University of Sydney, Sydney, New South Wales, Australia."
+            ],
+            "orcid": "0000-0003-1095-2569"
+          }
+        ],
+        "abstract": "Recognition of single-stranded DNA (ssDNA) binding polarity is fundamental to DNA replication and repair, yet the orientation of ssDNA binding remains uncertain for many single-stranded DNA-binding proteins (SSBs). Here, we present a simple and reproducible semi-quantitative NMR-based protocol that determines ssDNA binding orientation using paramagnetic relaxation enhancement (PRE). By relying on HSQC signal intensity ratios rather than time-intensive PRE rate measurements or more complicated modeling approaches, this method provides a rapid and experimentally accessible strategy for defining the binary orientation of protein-DNA complexes. We first validate our protocol using Sulfolobus solfataricus SSB and human YB-1, confirming previously determined binding polarities from existing structural data. We then apply the method to the human SSB proteins hSSB1 and hSSB2, whose published structural models suggest a 'standard' ssDNA-binding orientation but for which direct experimental validation of binding polarity has been lacking. Application of this approach demonstrates that both proteins bind ssDNA in the orientation observed in their previously published structural models. Overall, these findings establish both a broadly applicable method for determining ssDNA-binding polarity and new experimental insight into DNA recognition by hSSB1 and hSSB2.",
+        "date": "2026-12-06",
+        "url": "https://doi.org/10.1002/prot.70200",
+        "doi": "10.1002/prot.70200",
+        "status": "published",
+        "journal": "Proteins",
+        "version": "",
+        "publication_date": "",
+        "identifiers": [],
+        "relations": []
+      },
+      "identity": {
+        "david-baker": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": [
+            {
+              "author": "David Baker",
+              "method": "rejected",
+              "reason": "conflicting ORCID",
+              "orcid": "0009-0000-6477-0598"
+            }
+          ]
+        },
+        "daniel-herschlag": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": []
+        }
+      },
+      "deduplication": [],
+      "reason": "no strong identity evidence or link to an identified work"
+    },
     "biorxiv:10.64898/2026.01.14.699524": {
       "first_seen": "2026-12-04T09:39:47Z",
       "record": {
