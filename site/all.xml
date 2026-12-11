@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-08T18:19:44Z</updated>
+  <updated>2026-12-11T23:25:29Z</updated>
   <entry>
     <id>urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0</id>
     <title>Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.</title>
@@ -3882,6 +3882,80 @@
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-026-71345-8"&gt;pubmed (published) — DOI: 10.1038/s41467-026-71345-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-026-71345-8"&gt;Published version — DOI: 10.1038/s41467-026-71345-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/42151133/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:0dcd48b1-95e6-5787-b337-e0eaf93994a0</id>
+    <title>Integrin-independent Tie2 activation using de novo designed proteins.</title>
+    <published>2026-05-02T00:00:00Z</published>
+    <updated>2026-12-11T23:25:29Z</updated>
+    <link href="https://doi.org/10.64898/2026.05.01.718274" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Clara McCurdy</name>
+    </author>
+    <author>
+      <name>Yan Ting Zhao</name>
+    </author>
+    <author>
+      <name>Saurav Kumar</name>
+    </author>
+    <author>
+      <name>Brian Coventry</name>
+    </author>
+    <author>
+      <name>Anne Pink</name>
+    </author>
+    <author>
+      <name>Yaoyao Fu</name>
+    </author>
+    <author>
+      <name>Phil Bohn</name>
+    </author>
+    <author>
+      <name>Siyu Zhu</name>
+    </author>
+    <author>
+      <name>Inna Goreshnik</name>
+    </author>
+    <author>
+      <name>Xinru Wang</name>
+    </author>
+    <author>
+      <name>Garrett Ruth</name>
+    </author>
+    <author>
+      <name>Rashmi Ravichandran</name>
+    </author>
+    <author>
+      <name>Julie Mathieu</name>
+    </author>
+    <author>
+      <name>Jonathan A Cooper</name>
+    </author>
+    <author>
+      <name>Deborah H Fuller</name>
+    </author>
+    <author>
+      <name>Ho Min Kim</name>
+    </author>
+    <author>
+      <name>Pipsa Saharinen</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Hannele Ruohola-Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Clara McCurdy; Yan Ting Zhao; Saurav Kumar; Brian Coventry; Anne Pink; Yaoyao Fu; Phil Bohn; Siyu Zhu; Inna Goreshnik; Xinru Wang; Garrett Ruth; Rashmi Ravichandran; Julie Mathieu; Jonathan A Cooper; Deborah H Fuller; Ho Min Kim; Pipsa Saharinen; David Baker; Hannele Ruohola-Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-05-02&lt;/p&gt;
+&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
+&lt;p&gt;The Angiopoietin-Tie2 pathway is a key regulator of vascular stability, but therapeutic exploitation has been limited by the poor developability of Angiopoietin-1 (Ang1), and there are key unresolved mechanistic questions. Ang1 binds both Tie2 and α5β1 integrin, and the role of the α5β1 interaction in signaling has been unclear. We used RFdiffusion to design a stable, high-affinity Tie2 minibinder that has no affinity for α5β1. The binder is a selective antagonist in monomeric form, and a potent agonist when assembled into an octavalent architecture (H8mb) which drives Tie2 clustering. H8mb signals as potently as Ang1, indicating that integrin engagement is not required for Tie2 activation. However, the duration of signaling is reduced, and internalization of H8mb-Tie2 complexes is more rapid, suggesting that integrin may function as a co-receptor for Ang1 that prolongs signaling by extending the lifetime of the receptor ligand complex on the cell surface. In a mouse model of acute respiratory distress syndrome (ARDS), H8mb markedly improved survival. These results demonstrate that de novo designed receptor binders can enable dissection of co-receptor control of signaling dynamics, and the more stable and manufacturable H8mb provides routes to more developable therapeutic candidates.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.05.01.718274"&gt;pubmed (preprint) — DOI: 10.64898/2026.05.01.718274&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14053,117 +14127,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;pubmed (published) — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;Published version — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:a55f42f0-0482-54b5-a38a-f7f573335ac3</id>
-    <title>A Potent Anti-Malarial Human Monoclonal Antibody Targets Circumsporozoite Protein Minor Repeats and Neutralizes Sporozoites in the Liver.</title>
-    <published>2020-09-17T00:00:00Z</published>
-    <updated>2026-11-21T10:58:20Z</updated>
-    <link href="https://doi.org/10.1016/j.immuni.2020.08.014" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Lawrence T Wang</name>
-    </author>
-    <author>
-      <name>Lais S Pereira</name>
-    </author>
-    <author>
-      <name>Yevel Flores-Garcia</name>
-    </author>
-    <author>
-      <name>James O'Connor</name>
-    </author>
-    <author>
-      <name>Barbara J Flynn</name>
-    </author>
-    <author>
-      <name>Arne Schön</name>
-    </author>
-    <author>
-      <name>Nicholas K Hurlburt</name>
-    </author>
-    <author>
-      <name>Marlon Dillon</name>
-    </author>
-    <author>
-      <name>Annie S P Yang</name>
-    </author>
-    <author>
-      <name>Amanda Fabra-García</name>
-    </author>
-    <author>
-      <name>Azza H Idris</name>
-    </author>
-    <author>
-      <name>Bryan T Mayer</name>
-    </author>
-    <author>
-      <name>Monica W Gerber</name>
-    </author>
-    <author>
-      <name>Raphael Gottardo</name>
-    </author>
-    <author>
-      <name>Rosemarie D Mason</name>
-    </author>
-    <author>
-      <name>Nicole Cavett</name>
-    </author>
-    <author>
-      <name>Reid B Ballard</name>
-    </author>
-    <author>
-      <name>Neville K Kisalu</name>
-    </author>
-    <author>
-      <name>Alvaro Molina-Cruz</name>
-    </author>
-    <author>
-      <name>Jorgen Nelson</name>
-    </author>
-    <author>
-      <name>Rachel Vistein</name>
-    </author>
-    <author>
-      <name>Carolina Barillas-Mury</name>
-    </author>
-    <author>
-      <name>Rogerio Amino</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Neil P King</name>
-    </author>
-    <author>
-      <name>Robert W Sauerwein</name>
-    </author>
-    <author>
-      <name>Marie Pancera</name>
-    </author>
-    <author>
-      <name>Ian A Cockburn</name>
-    </author>
-    <author>
-      <name>Fidel Zavala</name>
-    </author>
-    <author>
-      <name>Joseph R Francica</name>
-    </author>
-    <author>
-      <name>Robert A Seder</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Lawrence T Wang; Lais S Pereira; Yevel Flores-Garcia; James O&amp;#x27;Connor; Barbara J Flynn; Arne Schön; Nicholas K Hurlburt; Marlon Dillon; Annie S P Yang; Amanda Fabra-García; Azza H Idris; Bryan T Mayer; Monica W Gerber; Raphael Gottardo; Rosemarie D Mason; Nicole Cavett; Reid B Ballard; Neville K Kisalu; Alvaro Molina-Cruz; Jorgen Nelson; Rachel Vistein; Carolina Barillas-Mury; Rogerio Amino; David Baker; Neil P King; Robert W Sauerwein; Marie Pancera; Ian A Cockburn; Fidel Zavala; Joseph R Francica; Robert A Seder&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2020-09-17&lt;/p&gt;
-&lt;p&gt;Journal: Immunity&lt;/p&gt;
-&lt;p&gt;Discovering potent human monoclonal antibodies (mAbs) targeting the Plasmodium falciparum circumsporozoite protein (PfCSP) on sporozoites (SPZ) and elucidating their mechanisms of neutralization will facilitate translation for passive prophylaxis and aid next-generation vaccine development. Here, we isolated a neutralizing human mAb, L9 that preferentially bound NVDP minor repeats of PfCSP with high affinity while cross-reacting with NANP major repeats. L9 was more potent than six published neutralizing human PfCSP mAbs at mediating protection against mosquito bite challenge in mice. Isothermal titration calorimetry and multiphoton microscopy showed that L9 and the other most protective mAbs bound PfCSP with two binding events and mediated protection by killing SPZ in the liver and by preventing their egress from sinusoids and traversal of hepatocytes. This study defines the subdominant PfCSP minor repeats as neutralizing epitopes, identifies an in vitro biophysical correlate of SPZ neutralization, and demonstrates that the liver is an important site for antibodies to prevent malaria.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.immuni.2020.08.014"&gt;pubmed (published) — DOI: 10.1016/j.immuni.2020.08.014&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.immuni.2020.08.014"&gt;Published version — DOI: 10.1016/j.immuni.2020.08.014&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

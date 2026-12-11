@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-08T18:19:44Z</updated>
+  <updated>2026-12-11T23:25:29Z</updated>
   <entry>
     <id>urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0</id>
     <title>Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.</title>
@@ -3793,6 +3793,80 @@
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-026-71345-8"&gt;pubmed (published) — DOI: 10.1038/s41467-026-71345-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-026-71345-8"&gt;Published version — DOI: 10.1038/s41467-026-71345-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/42151133/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:0dcd48b1-95e6-5787-b337-e0eaf93994a0</id>
+    <title>Integrin-independent Tie2 activation using de novo designed proteins.</title>
+    <published>2026-05-02T00:00:00Z</published>
+    <updated>2026-12-11T23:25:29Z</updated>
+    <link href="https://doi.org/10.64898/2026.05.01.718274" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Clara McCurdy</name>
+    </author>
+    <author>
+      <name>Yan Ting Zhao</name>
+    </author>
+    <author>
+      <name>Saurav Kumar</name>
+    </author>
+    <author>
+      <name>Brian Coventry</name>
+    </author>
+    <author>
+      <name>Anne Pink</name>
+    </author>
+    <author>
+      <name>Yaoyao Fu</name>
+    </author>
+    <author>
+      <name>Phil Bohn</name>
+    </author>
+    <author>
+      <name>Siyu Zhu</name>
+    </author>
+    <author>
+      <name>Inna Goreshnik</name>
+    </author>
+    <author>
+      <name>Xinru Wang</name>
+    </author>
+    <author>
+      <name>Garrett Ruth</name>
+    </author>
+    <author>
+      <name>Rashmi Ravichandran</name>
+    </author>
+    <author>
+      <name>Julie Mathieu</name>
+    </author>
+    <author>
+      <name>Jonathan A Cooper</name>
+    </author>
+    <author>
+      <name>Deborah H Fuller</name>
+    </author>
+    <author>
+      <name>Ho Min Kim</name>
+    </author>
+    <author>
+      <name>Pipsa Saharinen</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Hannele Ruohola-Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Clara McCurdy; Yan Ting Zhao; Saurav Kumar; Brian Coventry; Anne Pink; Yaoyao Fu; Phil Bohn; Siyu Zhu; Inna Goreshnik; Xinru Wang; Garrett Ruth; Rashmi Ravichandran; Julie Mathieu; Jonathan A Cooper; Deborah H Fuller; Ho Min Kim; Pipsa Saharinen; David Baker; Hannele Ruohola-Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-05-02&lt;/p&gt;
+&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
+&lt;p&gt;The Angiopoietin-Tie2 pathway is a key regulator of vascular stability, but therapeutic exploitation has been limited by the poor developability of Angiopoietin-1 (Ang1), and there are key unresolved mechanistic questions. Ang1 binds both Tie2 and α5β1 integrin, and the role of the α5β1 interaction in signaling has been unclear. We used RFdiffusion to design a stable, high-affinity Tie2 minibinder that has no affinity for α5β1. The binder is a selective antagonist in monomeric form, and a potent agonist when assembled into an octavalent architecture (H8mb) which drives Tie2 clustering. H8mb signals as potently as Ang1, indicating that integrin engagement is not required for Tie2 activation. However, the duration of signaling is reduced, and internalization of H8mb-Tie2 complexes is more rapid, suggesting that integrin may function as a co-receptor for Ang1 that prolongs signaling by extending the lifetime of the receptor ligand complex on the cell surface. In a mouse model of acute respiratory distress syndrome (ARDS), H8mb markedly improved survival. These results demonstrate that de novo designed receptor binders can enable dissection of co-receptor control of signaling dynamics, and the more stable and manufacturable H8mb provides routes to more developable therapeutic candidates.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.05.01.718274"&gt;pubmed (preprint) — DOI: 10.64898/2026.05.01.718274&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14563,57 +14637,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1432-8"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1432-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1432-8"&gt;Published version — DOI: 10.1038/s41586-019-1432-8&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:bcc7240e-3551-5c76-bb2b-b962b0cdb020</id>
-    <title>Modular and tunable biological feedback control using a de novo protein switch.</title>
-    <published>2019-07-24T00:00:00Z</published>
-    <updated>2026-10-11T12:47:23Z</updated>
-    <link href="https://doi.org/10.1038/s41586-019-1425-7" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Andrew H Ng</name>
-    </author>
-    <author>
-      <name>Taylor H Nguyen</name>
-    </author>
-    <author>
-      <name>Mariana Gómez-Schiavon</name>
-    </author>
-    <author>
-      <name>Galen Dods</name>
-    </author>
-    <author>
-      <name>Robert A Langan</name>
-    </author>
-    <author>
-      <name>Scott E Boyken</name>
-    </author>
-    <author>
-      <name>Jennifer A Samson</name>
-    </author>
-    <author>
-      <name>Lucas M Waldburger</name>
-    </author>
-    <author>
-      <name>John E Dueber</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Hana El-Samad</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Andrew H Ng; Taylor H Nguyen; Mariana Gómez-Schiavon; Galen Dods; Robert A Langan; Scott E Boyken; Jennifer A Samson; Lucas M Waldburger; John E Dueber; David Baker; Hana El-Samad&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-07-24&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;De novo-designed proteins1-3 hold great promise as building blocks for synthetic circuits, and can complement the use of engineered variants of natural proteins4-7. One such designer protein-degronLOCKR, which is based on &amp;#x27;latching orthogonal cage-key proteins&amp;#x27; (LOCKR) technology8-is a switch that degrades a protein of interest in vivo upon induction by a genetically encoded small peptide. Here we leverage the plug-and-play nature of degronLOCKR to implement feedback control of endogenous signalling pathways and synthetic gene circuits. We first generate synthetic negative and positive feedback in the yeast mating pathway by fusing degronLOCKR to endogenous signalling molecules, illustrating the ease with which this strategy can be used to rewire complex endogenous pathways. We next evaluate feedback control mediated by degronLOCKR on a synthetic gene circuit9, to quantify the feedback capabilities and operational range of the feedback control circuit. The designed nature of degronLOCKR proteins enables simple and rational modifications to tune feedback behaviour in both the synthetic circuit and the mating pathway. The ability to engineer feedback control into living cells represents an important milestone in achieving the full potential of synthetic biology10,11,12. More broadly, this work demonstrates the large and untapped potential of de novo design of proteins for generating tools that implement complex synthetic functionalities in cells for biotechnological and therapeutic applications.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;Published version — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

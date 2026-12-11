@@ -2,11 +2,11 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-11T05:50:59Z",
+      "last_success": "2026-12-11T23:25:29Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-11T05:50:59Z",
+      "last_success": "2026-12-11T23:25:29Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
@@ -14,7 +14,7 @@
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-11T05:50:59Z",
+      "last_success": "2026-12-11T23:25:29Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -301,7 +301,8 @@
     "biorxiv:10.1101/2025.09.29.678932": "2026-12-11T05:50:59Z",
     "pubmed:37662224": "2026-12-11T05:50:59Z",
     "pubmed:43149755": "2026-12-08T18:19:44Z",
-    "pubmed:43149754": "2026-12-08T18:19:44Z"
+    "pubmed:43149754": "2026-12-08T18:19:44Z",
+    "pubmed:43100255": "2026-12-11T23:25:29Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -53658,6 +53659,215 @@
         }
       ],
       "published": "2026-12-07T00:00:00Z"
+    },
+    "urn:uuid:0dcd48b1-95e6-5787-b337-e0eaf93994a0": {
+      "id": "urn:uuid:0dcd48b1-95e6-5787-b337-e0eaf93994a0",
+      "first_seen": "2026-12-11T23:25:29Z",
+      "updated": "2026-12-11T23:25:29Z",
+      "records": {
+        "pubmed:43100255": {
+          "source": "pubmed",
+          "source_id": "43100255",
+          "title": "Integrin-independent Tie2 activation using de novo designed proteins.",
+          "authors": [
+            {
+              "name": "Clara McCurdy",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington; Seattle, WA, USA.",
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington; Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA.",
+                "Graduate Program in Biophysics, Structure, and Design, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0009-0008-8120-9776"
+            },
+            {
+              "name": "Yan Ting Zhao",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington; Seattle, WA, USA.",
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington; Seattle, WA, USA.",
+                "Oral Health Sciences, School of Dentistry, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-9230-7066"
+            },
+            {
+              "name": "Saurav Kumar",
+              "affiliations": [
+                "Fred Hutchinson Cancer Center; Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Brian Coventry",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-6910-6255"
+            },
+            {
+              "name": "Anne Pink",
+              "affiliations": [
+                "Translational Cancer Medicine Program, Research Programs Unit, University of Helsinki; Helsinki, Finland."
+              ],
+              "orcid": "0000-0001-8292-8854"
+            },
+            {
+              "name": "Yaoyao Fu",
+              "affiliations": [
+                "Center for Biomolecular & Cellular Structure, Institute for Basic Science; Daejeon 34126, Republic of Korea."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Phil Bohn",
+              "affiliations": [
+                "Department of Microbiology, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Siyu Zhu",
+              "affiliations": [
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Inna Goreshnik",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Xinru Wang",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington; Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-5994-707X"
+            },
+            {
+              "name": "Garrett Ruth",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0009-0004-4974-0410"
+            },
+            {
+              "name": "Rashmi Ravichandran",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-2630-7487"
+            },
+            {
+              "name": "Julie Mathieu",
+              "affiliations": [
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington; Seattle, WA, USA.",
+                "Department of Comparative Medicine, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-3826-3549"
+            },
+            {
+              "name": "Jonathan A Cooper",
+              "affiliations": [
+                "Fred Hutchinson Cancer Center; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-8626-7827"
+            },
+            {
+              "name": "Deborah H Fuller",
+              "affiliations": [
+                "Department of Microbiology, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Ho Min Kim",
+              "affiliations": [
+                "Department of Biological Sciences, Korea Advanced Institute of Science and Technology; Daejeon 34141, Republic of Korea.",
+                "InnoCORE AI-CRED Institute, Korea Advanced Institute of Science and Technology; Daejeon 34141, Republic of Korea."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Pipsa Saharinen",
+              "affiliations": [
+                "Department of Biochemistry and Developmental Biology, University of Helsinki; Helsinki, Finland.",
+                "Wihuri Research Institute; Helsinki, Finland."
+              ],
+              "orcid": "0000-0003-2652-0584"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington; Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington; Seattle, WA, USA.",
+                "Department of Bioengineering, University of Washington; Seattle, WA, USA.",
+                "Howard Hughes Medical Institute, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Hannele Ruohola-Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington; Seattle, WA, USA.",
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington; Seattle, WA, USA.",
+                "Oral Health Sciences, School of Dentistry, University of Washington; Seattle, WA, USA.",
+                "Department of Bioengineering, University of Washington; Seattle, WA, USA.",
+                "Department of Biology, University of Washington; Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-5588-4531"
+            }
+          ],
+          "abstract": "The Angiopoietin-Tie2 pathway is a key regulator of vascular stability, but therapeutic exploitation has been limited by the poor developability of Angiopoietin-1 (Ang1), and there are key unresolved mechanistic questions. Ang1 binds both Tie2 and α5β1 integrin, and the role of the α5β1 interaction in signaling has been unclear. We used RFdiffusion to design a stable, high-affinity Tie2 minibinder that has no affinity for α5β1. The binder is a selective antagonist in monomeric form, and a potent agonist when assembled into an octavalent architecture (H8mb) which drives Tie2 clustering. H8mb signals as potently as Ang1, indicating that integrin engagement is not required for Tie2 activation. However, the duration of signaling is reduced, and internalization of H8mb-Tie2 complexes is more rapid, suggesting that integrin may function as a co-receptor for Ang1 that prolongs signaling by extending the lifetime of the receptor ligand complex on the cell surface. In a mouse model of acute respiratory distress syndrome (ARDS), H8mb markedly improved survival. These results demonstrate that de novo designed receptor binders can enable dissection of co-receptor control of signaling dynamics, and the more stable and manufacturable H8mb provides routes to more developable therapeutic candidates.",
+          "date": "2026-05-02",
+          "url": "https://doi.org/10.64898/2026.05.01.718274",
+          "doi": "10.64898/2026.05.01.718274",
+          "status": "preprint",
+          "journal": "bioRxiv : the preprint server for biology",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [
+            "pmc:PMC13798222"
+          ],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:43100255",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "name_and_affiliations",
+                "affiliations": [
+                  "Department of Biochemistry, University of Washington; Seattle, WA, USA.",
+                  "Institute for Protein Design, University of Washington; Seattle, WA, USA.",
+                  "Department of Bioengineering, University of Washington; Seattle, WA, USA.",
+                  "Howard Hughes Medical Institute, University of Washington; Seattle, WA, USA."
+                ],
+                "matched_affiliations": [
+                  "Institute for Protein Design",
+                  "University of Washington",
+                  "Department of Biochemistry"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:43100255",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2026-05-02T00:00:00Z"
     }
   },
   "aliases": {
@@ -54170,145 +54380,6 @@
           "evidence": [
             {
               "author": "Baker, D.",
-              "method": "rejected",
-              "affiliations": [],
-              "matched_affiliations": [],
-              "reason": "insufficient author-scoped affiliation evidence"
-            }
-          ]
-        },
-        "daniel-herschlag": {
-          "matched": false,
-          "reason": "identity not established",
-          "evidence": []
-        }
-      },
-      "deduplication": [],
-      "reason": "no strong identity evidence or link to an identified work"
-    },
-    "pubmed:43100255": {
-      "first_seen": "2026-11-27T12:14:26Z",
-      "record": {
-        "source": "pubmed",
-        "source_id": "43100255",
-        "title": "Integrin-independent Tie2 activation using de novo designed proteins.",
-        "authors": [
-          {
-            "name": "Clara McCurdy",
-            "affiliations": [],
-            "orcid": "0009-0008-8120-9776"
-          },
-          {
-            "name": "Yan Ting Zhao",
-            "affiliations": [],
-            "orcid": "0000-0001-9230-7066"
-          },
-          {
-            "name": "Saurav Kumar",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Brian Coventry",
-            "affiliations": [],
-            "orcid": "0000-0002-6910-6255"
-          },
-          {
-            "name": "Anne Pink",
-            "affiliations": [],
-            "orcid": "0000-0001-8292-8854"
-          },
-          {
-            "name": "Yaoyao Fu",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Phil Bohn",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Siyu Zhu",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Inna Goreshnik",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Xinru Wang",
-            "affiliations": [],
-            "orcid": "0000-0001-5994-707X"
-          },
-          {
-            "name": "Garrett Ruth",
-            "affiliations": [],
-            "orcid": "0009-0004-4974-0410"
-          },
-          {
-            "name": "Rashmi Ravichandran",
-            "affiliations": [],
-            "orcid": "0000-0002-2630-7487"
-          },
-          {
-            "name": "Julie Mathieu",
-            "affiliations": [],
-            "orcid": "0000-0002-3826-3549"
-          },
-          {
-            "name": "Jonathan A Cooper",
-            "affiliations": [],
-            "orcid": "0000-0002-8626-7827"
-          },
-          {
-            "name": "Deborah H Fuller",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Ho Min Kim",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Pipsa Saharinen",
-            "affiliations": [],
-            "orcid": "0000-0003-2652-0584"
-          },
-          {
-            "name": "David Baker",
-            "affiliations": [],
-            "orcid": null
-          },
-          {
-            "name": "Hannele Ruohola-Baker",
-            "affiliations": [],
-            "orcid": "0000-0002-5588-4531"
-          }
-        ],
-        "abstract": "The Angiopoietin-Tie2 pathway is a key regulator of vascular stability, but therapeutic exploitation has been limited by the poor developability of Angiopoietin-1 (Ang1), and there are key unresolved mechanistic questions. Ang1 binds both Tie2 and α5β1 integrin, and the role of the α5β1 interaction in signaling has been unclear. We used RFdiffusion to design a stable, high-affinity Tie2 minibinder that has no affinity for α5β1. The binder is a selective antagonist in monomeric form, and a potent agonist when assembled into an octavalent architecture (H8mb) which drives Tie2 clustering. H8mb signals as potently as Ang1, indicating that integrin engagement is not required for Tie2 activation. However, the duration of signaling is reduced, and internalization of H8mb-Tie2 complexes is more rapid, suggesting that integrin may function as a co-receptor for Ang1 that prolongs signaling by extending the lifetime of the receptor ligand complex on the cell surface. In a mouse model of acute respiratory distress syndrome (ARDS), H8mb markedly improved survival. These results demonstrate that de novo designed receptor binders can enable dissection of co-receptor control of signaling dynamics, and the more stable and manufacturable H8mb provides routes to more developable therapeutic candidates.",
-        "date": "2026-05-02",
-        "url": "https://doi.org/10.64898/2026.05.01.718274",
-        "doi": "10.64898/2026.05.01.718274",
-        "status": "preprint",
-        "journal": "bioRxiv : the preprint server for biology",
-        "version": "",
-        "publication_date": "",
-        "identifiers": [
-          "pmc:PMC13798222"
-        ],
-        "relations": []
-      },
-      "identity": {
-        "david-baker": {
-          "matched": false,
-          "reason": "identity not established",
-          "evidence": [
-            {
-              "author": "David Baker",
               "method": "rejected",
               "affiliations": [],
               "matched_affiliations": [],
