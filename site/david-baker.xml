@@ -7,13 +7,14 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-11T23:25:29Z</updated>
+  <updated>2026-12-12T14:45:53Z</updated>
   <entry>
-    <id>urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0</id>
+    <id>urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f</id>
     <title>Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.</title>
-    <published>2026-12-07T00:00:00Z</published>
-    <updated>2026-12-08T18:19:44Z</updated>
+    <published>2025-10-08T00:00:00Z</published>
+    <updated>2026-12-12T14:45:53Z</updated>
     <link href="https://doi.org/10.1038/s41592-026-03313-5" rel="alternate" />
+    <link href="https://doi.org/10.1101/2025.10.03.679414" rel="related" title="pubmed" />
     <category term="published" />
     <author>
       <name>Andrew Kubaney</name>
@@ -46,16 +47,19 @@
 &lt;p&gt;Journal: Nature methods&lt;/p&gt;
 &lt;p&gt;Nucleic acid sequence design and protein-DNA binding specificity prediction can both be framed as inverse-folding problems: finding the most likely nucleic acid sequences given a fixed three-dimensional structure of a nucleic acid or nucleic acid-protein complex. While task-specific tools have been developed, no unified deep learning model for nucleic acid inverse folding has been described; a single model would have larger and more diverse datasets available for training and a considerably greater range of applicability. Here we introduce Nucleic Acid MPNN (NA-MPNN), a message-passing neural network that represents proteins, DNA and RNA within a shared geometric graph framework. NA-MPNN outperforms previous methods on RNA pseudoknot sequence design and fixed-dock protein-DNA specificity prediction from predicted geometries, while enabling sequence design of DNA and protein-bound nucleic acids, and should be useful for de novo design of nucleic acids and structure-based assessment of DNA-binding specificity.&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.03.679414"&gt;pubmed (preprint) — DOI: 10.1101/2025.10.03.679414&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03313-5"&gt;pubmed (published) — DOI: 10.1038/s41592-026-03313-5&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03313-5"&gt;Published version — DOI: 10.1038/s41592-026-03313-5&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43149755/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
-    <id>urn:uuid:8d4d0d55-819e-5f56-ae34-a71bae63d702</id>
+    <id>urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8</id>
     <title>De novo design of RNA and nucleoprotein complexes.</title>
-    <published>2026-12-07T00:00:00Z</published>
-    <updated>2026-12-08T18:19:44Z</updated>
+    <published>2025-10-02T00:00:00Z</published>
+    <updated>2026-12-12T14:45:53Z</updated>
     <link href="https://doi.org/10.1038/s41592-026-03340-2" rel="alternate" />
+    <link href="https://doi.org/10.1101/2025.10.01.679929" rel="related" title="pubmed" />
     <category term="published" />
     <author>
       <name>Andrew Favor</name>
@@ -127,8 +131,10 @@
 &lt;p&gt;Journal: Nature methods&lt;/p&gt;
 &lt;p&gt;Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.01.679929"&gt;pubmed (preprint) — DOI: 10.1101/2025.10.01.679929&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03340-2"&gt;pubmed (published) — DOI: 10.1038/s41592-026-03340-2&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03340-2"&gt;Published version — DOI: 10.1038/s41592-026-03340-2&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43149754/"&gt;Published version&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -642,7 +648,7 @@
     <id>urn:uuid:0d437358-ffe9-54eb-80c4-1f56748d64ec</id>
     <title>De Novo Design of C-H Hydroxylation Enzymes with Programmed Selectivities.</title>
     <published>2026-11-16T00:00:00Z</published>
-    <updated>2026-11-27T12:14:26Z</updated>
+    <updated>2026-12-12T14:45:53Z</updated>
     <link href="https://doi.org/10.64898/2026.11.12.766315" rel="alternate" />
     <category term="preprint" />
     <author>
@@ -689,7 +695,7 @@
 &lt;p&gt;Sources: pubmed&lt;/p&gt;
 &lt;p&gt;Preprint date: 2026-11-16&lt;/p&gt;
 &lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
-&lt;p&gt;The ability to precisely functionalize individual C-H bonds in complex organic molecules would transform synthetic strategies to produce essential chemicals. In nature, C-H oxidations are commonly achieved using metalloenzymes such as cytochrome P450s, however adapting these systems to achieve selective conversions of complex substrates requires extensive enzyme discovery and engineering campaigns. Here we show that selective C-H oxidation biocatalysts can be programmed computationally from minimal structural inputs comprising a Cys-ligated heme cofactor, catalytic side chains required for H 2 O 2 activation and heterolysis, and the target substrate precisely positioned adjacent to the resulting ferryl intermediate (Compound I). We designed heme hydroxylases for increasingly complex substrates, progressing from aromatic and aliphatic oxidations of fluorogenic model compounds to regiodivergent oxidation of estradiol at either the benzylic C6 (93% d.e.) or unactivated C16 (99% d.e.) positions. Crystal structures across all campaigns confirm the accuracy of the design pipeline. Together, these results establish a general framework for constructing selective heme hydroxylases around predefined substrates and reaction geometries, providing a path toward custom biocatalysts for site-selective C-H functionalizations.&lt;/p&gt;
+&lt;p&gt;The ability to precisely functionalize individual C-H bonds in complex organic molecules would transform synthetic strategies to produce essential chemicals. In nature, C-H oxidations are commonly achieved using metalloenzymes such as cytochrome P450s, however adapting these systems to achieve selective conversions of complex substrates requires extensive enzyme discovery and engineering campaigns. Here we show that selective C-H oxidation biocatalysts can be programmed computationally from minimal structural inputs comprising a Cys-ligated heme cofactor, catalytic side chains required for H2O2 activation and heterolysis, and the target substrate precisely positioned adjacent to the resulting ferryl intermediate (Compound I). We designed heme hydroxylases for increasingly complex substrates, progressing from aromatic and aliphatic oxidations of fluorogenic model compounds to regiodivergent oxidation of estradiol at either the benzylic C6 (93% d.e.) or unactivated C16 (99% d.e.) positions. Crystal structures across all campaigns confirm the accuracy of the design pipeline. Together, these results establish a general framework for constructing selective heme hydroxylases around predefined substrates and reaction geometries, providing a path toward custom biocatalysts for site-selective C-H functionalizations.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.64898/2026.11.12.766315"&gt;pubmed (preprint) — DOI: 10.64898/2026.11.12.766315&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
@@ -5988,127 +5994,6 @@
 &lt;p&gt;Cytokines signal by bringing receptor subunits together, but the role of receptor geometry in shaping signaling remains unclear because natural ligands enforce fixed assemblies. Here, we present a de novo protein design platform that rigidly scaffolds receptor-binding domains into defined spatial arrangements. Applying this across IL-7, type I and III interferons, IL-10, gp130, β common, and synthetic receptor pairs, we show that by varying geometry, we can bias pSTAT pathway usage and tune functional outcomes. Geometric control allowed us to decouple pSTAT1 from pSTAT5 in IL-7, separate antigen presentation (MHC-I) from checkpoint induction (PD-L1) in type I interferons, and suppress pro-inflammatory IFNγ secretion while retaining anti-inflammatory activity in IL-10. We further created minimal IL-6 and IL-3 agonists and strengthened synthetic receptor pairings inaccessible with present cytokines. These results establish receptor geometry as a central determinant of cytokine activity and provide a platform for programmable immune modulation.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.12.681819"&gt;pubmed (preprint) — DOI: 10.1101/2025.10.12.681819&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f</id>
-    <title>RNA sequence design and protein-DNA specificity prediction with NA-MPNN.</title>
-    <published>2025-10-08T00:00:00Z</published>
-    <updated>2026-09-18T20:53:28Z</updated>
-    <link href="https://doi.org/10.1101/2025.10.03.679414" rel="alternate" />
-    <category term="preprint" />
-    <author>
-      <name>Andrew Kubaney</name>
-    </author>
-    <author>
-      <name>Andrew Favor</name>
-    </author>
-    <author>
-      <name>Lilian McHugh</name>
-    </author>
-    <author>
-      <name>Raktim Mitra</name>
-    </author>
-    <author>
-      <name>Robert Pecoraro</name>
-    </author>
-    <author>
-      <name>Justas Dauparas</name>
-    </author>
-    <author>
-      <name>Cameron Glasscock</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Andrew Kubaney; Andrew Favor; Lilian McHugh; Raktim Mitra; Robert Pecoraro; Justas Dauparas; Cameron Glasscock; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2025-10-08&lt;/p&gt;
-&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
-&lt;p&gt;RNA sequence design and protein-DNA binding specificity prediction can both be framed as nucleic acid inverse-folding problems: finding the most likely nucleic acid sequences given a fixed three-dimensional structure of a nucleic acid or nucleic acid-protein complex. While task-specific tools have been developed, no unified deep learning model for nucleic acid inverse folding has been described; a single model would have larger and more diverse datasets available for training and a considerably greater range of applicability. Here we introduce Nucleic Acid MPNN (NA-MPNN), a message-passing neural network that treats proteins, DNA, and RNA within a unified biopolymer graph representation. NA-MPNN outperforms previous methods on RNA sequence design and fixed-dock protein-DNA specificity prediction, and should be broadly useful for de novo RNA structure design and prediction of DNA-binding specificity.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.03.679414"&gt;pubmed (preprint) — DOI: 10.1101/2025.10.03.679414&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8</id>
-    <title>De novo design of RNA and nucleoprotein complexes.</title>
-    <published>2025-10-02T00:00:00Z</published>
-    <updated>2026-09-18T20:53:28Z</updated>
-    <link href="https://doi.org/10.1101/2025.10.01.679929" rel="alternate" />
-    <category term="preprint" />
-    <author>
-      <name>Andrew Favor</name>
-    </author>
-    <author>
-      <name>Riley Quijano</name>
-    </author>
-    <author>
-      <name>Elizaveta Chernova</name>
-    </author>
-    <author>
-      <name>Andrew Kubaney</name>
-    </author>
-    <author>
-      <name>Connor Weidle</name>
-    </author>
-    <author>
-      <name>Morgan A Esler</name>
-    </author>
-    <author>
-      <name>Lilian McHugh</name>
-    </author>
-    <author>
-      <name>Ann Carr</name>
-    </author>
-    <author>
-      <name>Yang Hsia</name>
-    </author>
-    <author>
-      <name>David Juergens</name>
-    </author>
-    <author>
-      <name>Kenneth D Carr</name>
-    </author>
-    <author>
-      <name>Paul T Kim</name>
-    </author>
-    <author>
-      <name>Yuliya Politanska</name>
-    </author>
-    <author>
-      <name>Enisha Sehgal</name>
-    </author>
-    <author>
-      <name>Paul S Kwon</name>
-    </author>
-    <author>
-      <name>Robert J Pecoraro</name>
-    </author>
-    <author>
-      <name>Cameron Glasscock</name>
-    </author>
-    <author>
-      <name>Andrew J Borst</name>
-    </author>
-    <author>
-      <name>Frank DiMaio</name>
-    </author>
-    <author>
-      <name>Barry L Stoddard</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Andrew Favor; Riley Quijano; Elizaveta Chernova; Andrew Kubaney; Connor Weidle; Morgan A Esler; Lilian McHugh; Ann Carr; Yang Hsia; David Juergens; Kenneth D Carr; Paul T Kim; Yuliya Politanska; Enisha Sehgal; Paul S Kwon; Robert J Pecoraro; Cameron Glasscock; Andrew J Borst; Frank DiMaio; Barry L Stoddard; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2025-10-02&lt;/p&gt;
-&lt;p&gt;Journal: bioRxiv : the preprint server for biology&lt;/p&gt;
-&lt;p&gt;Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, while considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here, we describe a generative diffusion framework, RFDpoly, for generalized de novo biopolymer (RNA, DNA and protein) design, and use it to create diverse and designable RNA structures. We design RNA structures with novel folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that the principles of structure-based de novo protein design can be extended to nucleic acids, opening the door to creating a wide range of new RNA structures and protein-nucleic acid complexes.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.01.679929"&gt;pubmed (preprint) — DOI: 10.1101/2025.10.01.679929&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -14637,6 +14522,87 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1432-8"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1432-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1432-8"&gt;Published version — DOI: 10.1038/s41586-019-1432-8&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:bcc7240e-3551-5c76-bb2b-b962b0cdb020</id>
+    <title>Modular and tunable biological feedback control using a de novo protein switch.</title>
+    <published>2019-07-24T00:00:00Z</published>
+    <updated>2026-10-11T12:47:23Z</updated>
+    <link href="https://doi.org/10.1038/s41586-019-1425-7" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Andrew H Ng</name>
+    </author>
+    <author>
+      <name>Taylor H Nguyen</name>
+    </author>
+    <author>
+      <name>Mariana Gómez-Schiavon</name>
+    </author>
+    <author>
+      <name>Galen Dods</name>
+    </author>
+    <author>
+      <name>Robert A Langan</name>
+    </author>
+    <author>
+      <name>Scott E Boyken</name>
+    </author>
+    <author>
+      <name>Jennifer A Samson</name>
+    </author>
+    <author>
+      <name>Lucas M Waldburger</name>
+    </author>
+    <author>
+      <name>John E Dueber</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Hana El-Samad</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Andrew H Ng; Taylor H Nguyen; Mariana Gómez-Schiavon; Galen Dods; Robert A Langan; Scott E Boyken; Jennifer A Samson; Lucas M Waldburger; John E Dueber; David Baker; Hana El-Samad&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2019-07-24&lt;/p&gt;
+&lt;p&gt;Journal: Nature&lt;/p&gt;
+&lt;p&gt;De novo-designed proteins1-3 hold great promise as building blocks for synthetic circuits, and can complement the use of engineered variants of natural proteins4-7. One such designer protein-degronLOCKR, which is based on &amp;#x27;latching orthogonal cage-key proteins&amp;#x27; (LOCKR) technology8-is a switch that degrades a protein of interest in vivo upon induction by a genetically encoded small peptide. Here we leverage the plug-and-play nature of degronLOCKR to implement feedback control of endogenous signalling pathways and synthetic gene circuits. We first generate synthetic negative and positive feedback in the yeast mating pathway by fusing degronLOCKR to endogenous signalling molecules, illustrating the ease with which this strategy can be used to rewire complex endogenous pathways. We next evaluate feedback control mediated by degronLOCKR on a synthetic gene circuit9, to quantify the feedback capabilities and operational range of the feedback control circuit. The designed nature of degronLOCKR proteins enables simple and rational modifications to tune feedback behaviour in both the synthetic circuit and the mating pathway. The ability to engineer feedback control into living cells represents an important milestone in achieving the full potential of synthetic biology10,11,12. More broadly, this work demonstrates the large and untapped potential of de novo design of proteins for generating tools that implement complex synthetic functionalities in cells for biotechnological and therapeutic applications.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;Published version — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:ced84b16-17bf-5798-8221-00344ecc4988</id>
+    <title>Protein interaction networks revealed by proteome coevolution.</title>
+    <published>2019-07-11T00:00:00Z</published>
+    <updated>2026-11-22T11:19:48Z</updated>
+    <link href="https://doi.org/10.1126/science.aaw6718" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Qian Cong</name>
+    </author>
+    <author>
+      <name>Ivan Anishchenko</name>
+    </author>
+    <author>
+      <name>Sergey Ovchinnikov</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Qian Cong; Ivan Anishchenko; Sergey Ovchinnikov; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2019-07-11&lt;/p&gt;
+&lt;p&gt;Journal: Science (New York, N.Y.)&lt;/p&gt;
+&lt;p&gt;Residue-residue coevolution has been observed across a number of protein-protein interfaces, but the extent of residue coevolution between protein families on the whole-proteome scale has not been systematically studied. We investigate coevolution between 5.4 million pairs of proteins in Escherichia coli and between 3.9 millions pairs in Mycobacterium tuberculosis We find strong coevolution for binary complexes involved in metabolism and weaker coevolution for larger complexes playing roles in genetic information processing. We take advantage of this coevolution, in combination with structure modeling, to predict protein-protein interactions (PPIs) with an accuracy that benchmark studies suggest is considerably higher than that of proteome-wide two-hybrid and mass spectrometry screens. We identify hundreds of previously uncharacterized PPIs in E. coli and M. tuberculosis that both add components to known protein complexes and networks and establish the existence of new ones.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;pubmed (published) — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;Published version — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>
