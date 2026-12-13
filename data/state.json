@@ -2,11 +2,11 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-13T05:56:59Z",
+      "last_success": "2026-12-13T21:29:50Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-13T05:56:59Z",
+      "last_success": "2026-12-13T21:29:50Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
@@ -14,7 +14,7 @@
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-13T05:56:59Z",
+      "last_success": "2026-12-13T21:29:50Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -54009,6 +54009,162 @@
     "urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0": "urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f"
   },
   "rejected": {
+    "pubmed:39428028": {
+      "first_seen": "2026-12-13T21:29:50Z",
+      "record": {
+        "source": "pubmed",
+        "source_id": "39428028",
+        "title": "Cladribine tablets in relapsing-remitting multiple sclerosis preferentially target B-cells.",
+        "authors": [
+          {
+            "name": "Francesca Ammoscato",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK. Electronic address: f.ammoscato@qmul.ac.uk."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Mohammad Wafa",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK; The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Justyna Skonieczna",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Jonathan Bestwick",
+            "affiliations": [
+              "Preventive Neurology Unit, Wolfson Institute of Population Health, Queen Mary University of London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Rosemary Monero",
+            "affiliations": [
+              "Department of Neuroimmunology, Institute of Neurology, Queen Square, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Michael Andrews",
+            "affiliations": [
+              "The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Stefania De Trane",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "David Holden",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Ashok Adams",
+            "affiliations": [
+              "The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Lucia Bianchi",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Ben Turner",
+            "affiliations": [
+              "The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Monica Marta",
+            "affiliations": [
+              "The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Klaus Schmierer",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK; The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "David Baker",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Gavin Giovannoni",
+            "affiliations": [
+              "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK; The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          },
+          {
+            "name": "Sharmilee Gnanapavan",
+            "affiliations": [
+              "The Royal London Hospital, Barts Health NHS Trust, London, UK."
+            ],
+            "orcid": null
+          }
+        ],
+        "abstract": "Recent studies demonstrate the efficacy of B cell-targeting therapies in managing multiple sclerosis (MS) activity, emphasizing the critical role of B cells in MS pathogenesis. CladB study aimed to quantify the temporal changes in peripheral immune cells and their activity over 96 weeks of Cladribine tablets (CladT) treatment in relapsing-remitting MS (RRMS). Ten participants (3 males, 7 females) had blood samples collected at multiple intervals (Day 0, 1, 5, then weekly for 8 weeks, biweekly for up to 24 weeks, and monthly for up to 96 weeks) for immune cell analysis, compared to a historical alemtuzumab-treated cohort. Paired cerebrospinal fluid (CSF) was also taken for various analyses, alongside clinical and brain imaging assessments. CladT depleted memory B cells, while alemtuzumab rapidly depleted T and B cells. The кFLC index decreased from 164.5 ± 227.1 to 71.3 ± 84.7 at 48 weeks (p = 0.002) and to 64.4 ± 67.3 at 96 weeks (p = 0.01). The IgG index dropped from 1.1 ± 0.5 at baseline to 0.8 ± 0.4 at 48 weeks (p = 0.014) and to 0.8 ± 0.3 at 96 weeks (p = 0.02). CSF CXCL-13 decreased from 88.6 ± 68.4 pg/mL to 39.4 ± 35.2 pg/mL at 48 weeks (p = 0.037) and 19.1 ± 11.7 pg/mL at 96 weeks (p = 0.027). CSF NfL levels were reduced at 48 weeks (p = 0.01). CladT primarily depletes memory B cells and antibody-secreting cell precursors in RRMS, leading to sustained effects on intrathecal antibody production and total IgG, and a reduction in CSF CXCL-13.",
+        "date": "2024-10-18",
+        "url": "https://doi.org/10.1016/j.clim.2024.110380",
+        "doi": "10.1016/j.clim.2024.110380",
+        "status": "published",
+        "journal": "Clinical immunology (Orlando, Fla.)",
+        "version": "",
+        "publication_date": "",
+        "identifiers": [],
+        "relations": []
+      },
+      "identity": {
+        "david-baker": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": [
+            {
+              "author": "David Baker",
+              "method": "rejected",
+              "affiliations": [
+                "Blizard Institute, Barts and The London School of Medicine and Dentistry, Queen Mary University of London, London, UK."
+              ],
+              "matched_affiliations": [],
+              "reason": "insufficient author-scoped affiliation evidence"
+            }
+          ]
+        },
+        "daniel-herschlag": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": []
+        }
+      },
+      "deduplication": [],
+      "reason": "no strong identity evidence or link to an identified work"
+    },
     "pubmed:43145285": {
       "first_seen": "2026-12-07T13:18:47Z",
       "record": {
