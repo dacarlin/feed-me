@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-12T14:45:53Z</updated>
+  <updated>2026-12-18T17:42:25Z</updated>
   <entry>
     <id>urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f</id>
     <title>Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.</title>
@@ -57,8 +57,9 @@
     <id>urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8</id>
     <title>De novo design of RNA and nucleoprotein complexes.</title>
     <published>2025-10-02T00:00:00Z</published>
-    <updated>2026-12-12T14:45:53Z</updated>
+    <updated>2026-12-18T17:42:25Z</updated>
     <link href="https://doi.org/10.1038/s41592-026-03340-2" rel="alternate" />
+    <link href="https://doi.org/10.1101/2025.10.01.679929" rel="related" title="biorxiv" />
     <link href="https://doi.org/10.1101/2025.10.01.679929" rel="related" title="pubmed" />
     <category term="published" />
     <author>
@@ -126,11 +127,13 @@
     </author>
     <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Authors: Andrew Favor; Riley Quijano; Elizaveta Chernova; Andrew Kubaney; Connor Weidle; Morgan A Esler; Lilian McHugh; Ann Carr; Yang Hsia; David Juergens; Kenneth D Carr; Paul T Kim; Yuliya Politanska; Enisha Sehgal; Paul S Kwon; Robert J Pecoraro; Cameron Glasscock; Andrew J Borst; Frank DiMaio; Barry L Stoddard; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
 &lt;p&gt;Publication date: 2026-12-07&lt;/p&gt;
+&lt;p&gt;Linked publication date: 2026-12-07&lt;/p&gt;
 &lt;p&gt;Journal: Nature methods&lt;/p&gt;
 &lt;p&gt;Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.01.679929"&gt;biorxiv (preprint) — DOI: 10.1101/2025.10.01.679929&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.10.01.679929"&gt;pubmed (preprint) — DOI: 10.1101/2025.10.01.679929&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03340-2"&gt;pubmed (published) — DOI: 10.1038/s41592-026-03340-2&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03340-2"&gt;Published version — DOI: 10.1038/s41592-026-03340-2&lt;/a&gt;&lt;/li&gt;
