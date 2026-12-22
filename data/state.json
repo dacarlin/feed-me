@@ -2,19 +2,19 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-21T22:37:46Z",
+      "last_success": "2026-12-22T06:41:37Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-21T22:37:46Z",
+      "last_success": "2026-12-22T06:41:37Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
-      "last_success": "2026-12-21T05:36:16Z",
+      "last_success": "2026-12-22T06:41:37Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-21T22:37:46Z",
+      "last_success": "2026-12-22T06:41:37Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -115,9 +115,9 @@
     "pubmed:41959461": "2026-12-21T05:36:16Z",
     "pubmed:38097544": "2026-12-21T05:36:16Z",
     "pubmed:37590357": "2026-12-21T05:36:16Z",
-    "pubmed:40745094": "2026-12-15T11:59:34Z",
-    "pubmed:39143214": "2026-12-15T11:59:34Z",
-    "pubmed:38187589": "2026-12-15T11:59:34Z",
+    "pubmed:40745094": "2026-12-22T06:41:37Z",
+    "pubmed:39143214": "2026-12-22T06:41:37Z",
+    "pubmed:38187589": "2026-12-22T06:41:37Z",
     "pubmed:39695145": "2026-12-16T05:55:36Z",
     "pubmed:39024436": "2026-12-16T05:55:36Z",
     "pubmed:38861993": "2026-12-16T05:55:36Z",
@@ -131,11 +131,11 @@
     "pubmed:40450691": "2026-12-18T00:31:36Z",
     "pubmed:40145385": "2026-12-18T00:31:36Z",
     "pubmed:34622888": "2026-12-20T04:56:26Z",
-    "pubmed:36397834": "2026-12-15T11:59:34Z",
+    "pubmed:36397834": "2026-12-22T06:41:37Z",
     "pubmed:36108048": "2026-12-16T05:55:36Z",
     "pubmed:42523218": "2026-12-19T05:07:41Z",
     "pubmed:40940539": "2026-12-19T05:07:41Z",
-    "biorxiv:10.64898/2026.10.02.756307": "2026-12-15T11:59:34Z",
+    "biorxiv:10.64898/2026.10.02.756307": "2026-12-22T06:41:37Z",
     "pubmed:41339547": "2026-12-16T05:55:36Z",
     "pubmed:40739343": "2026-12-16T05:55:36Z",
     "pubmed:39695226": "2026-12-16T05:55:36Z",
@@ -155,7 +155,7 @@
     "pubmed:42818144": "2026-12-18T00:31:36Z",
     "pubmed:40120690": "2026-12-18T00:31:36Z",
     "pubmed:37433327": "2026-12-20T04:56:26Z",
-    "biorxiv:10.64898/2026.10.19.760300": "2026-12-15T11:59:34Z",
+    "biorxiv:10.64898/2026.10.19.760300": "2026-12-22T06:41:37Z",
     "biorxiv:10.64898/2026.10.19.759896": "2026-12-16T05:55:36Z",
     "pubmed:38662830": "2026-12-18T00:31:36Z",
     "pubmed:24352111": "2026-12-18T00:31:36Z",
@@ -163,7 +163,7 @@
     "pubmed:38289949": "2026-12-19T05:07:41Z",
     "pubmed:37398067": "2026-12-19T05:07:41Z",
     "pubmed:42926493": "2026-12-20T04:56:26Z",
-    "pubmed:41332739": "2026-12-15T11:59:34Z",
+    "pubmed:41332739": "2026-12-22T06:41:37Z",
     "pubmed:40631088": "2026-12-18T00:31:36Z",
     "pubmed:37695922": "2026-12-18T00:31:36Z",
     "pubmed:37632837": "2026-12-18T00:31:36Z",
@@ -215,8 +215,8 @@
     "pubmed:26641932": "2026-12-21T05:36:16Z",
     "pubmed:26598135": "2026-12-21T05:36:16Z",
     "pubmed:25436519": "2026-12-21T05:36:16Z",
-    "pubmed:39714958": "2026-12-15T11:59:34Z",
-    "pubmed:36493355": "2026-12-15T11:59:34Z",
+    "pubmed:39714958": "2026-12-22T06:41:37Z",
+    "pubmed:36493355": "2026-12-22T06:41:37Z",
     "biorxiv:10.1101/2024.06.24.600095": "2026-12-18T00:31:36Z",
     "pubmed:42995993": "2026-12-20T04:56:26Z",
     "pubmed:42995956": "2026-12-20T04:56:26Z",
@@ -232,8 +232,8 @@
     "pubmed:26873166": "2026-12-21T05:36:16Z",
     "pubmed:26553805": "2026-12-21T05:36:16Z",
     "pubmed:25902402": "2026-12-21T05:36:16Z",
-    "pubmed:43003026": "2026-12-15T11:59:34Z",
-    "pubmed:43003839": "2026-12-15T11:59:34Z",
+    "pubmed:43003026": "2026-12-22T06:41:37Z",
+    "pubmed:43003839": "2026-12-22T06:41:37Z",
     "pubmed:40894640": "2026-12-18T00:31:36Z",
     "pubmed:42258711": "2026-12-18T00:31:36Z",
     "biorxiv:10.64898/2026.04.26.720818": "2026-12-18T00:31:36Z",
@@ -284,8 +284,8 @@
     "pubmed:41117072": "2026-12-20T04:56:26Z",
     "pubmed:40489013": "2026-12-20T04:56:26Z",
     "pubmed:41519898": "2026-12-21T05:36:16Z",
-    "pubmed:36305767": "2026-12-15T11:59:34Z",
-    "pubmed:37996753": "2026-12-15T11:59:34Z",
+    "pubmed:36305767": "2026-12-22T06:41:37Z",
+    "pubmed:37996753": "2026-12-22T06:41:37Z",
     "pubmed:40744494": "2026-12-16T05:55:36Z",
     "pubmed:39386640": "2026-12-16T05:55:36Z",
     "pubmed:43084643": "2026-12-18T00:31:36Z",
@@ -293,17 +293,18 @@
     "pubmed:43100765": "2026-12-18T00:31:36Z",
     "pubmed:38645026": "2026-12-21T05:36:16Z",
     "biorxiv:10.64898/2025.12.30.696949": "2026-12-21T05:36:16Z",
-    "pubmed:43060075": "2026-12-15T11:59:34Z",
-    "pubmed:38936360": "2026-12-15T11:59:34Z",
-    "pubmed:38452047": "2026-12-15T11:59:34Z",
+    "pubmed:43060075": "2026-12-22T06:41:37Z",
+    "pubmed:38936360": "2026-12-22T06:41:37Z",
+    "pubmed:38452047": "2026-12-22T06:41:37Z",
     "pubmed:43060090": "2026-12-16T05:55:36Z",
     "pubmed:38273065": "2026-12-16T05:55:36Z",
     "biorxiv:10.1101/2025.09.29.678932": "2026-12-18T00:31:36Z",
     "pubmed:37662224": "2026-12-18T00:31:36Z",
-    "pubmed:43149755": "2026-12-15T11:59:34Z",
-    "pubmed:43149754": "2026-12-15T11:59:34Z",
+    "pubmed:43149755": "2026-12-22T06:41:37Z",
+    "pubmed:43149754": "2026-12-22T06:41:37Z",
     "pubmed:43100255": "2026-12-18T00:31:36Z",
-    "biorxiv:10.1101/2025.10.01.679929": "2026-12-18T17:42:25Z"
+    "biorxiv:10.1101/2025.10.01.679929": "2026-12-18T17:42:25Z",
+    "pubmed:43222641": "2026-12-22T06:41:37Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -54152,6 +54153,119 @@
         }
       ],
       "published": "2026-05-02T00:00:00Z"
+    },
+    "urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1": {
+      "id": "urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1",
+      "first_seen": "2026-12-22T06:41:37Z",
+      "updated": "2026-12-22T06:41:37Z",
+      "records": {
+        "pubmed:43222641": {
+          "source": "pubmed",
+          "source_id": "43222641",
+          "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.",
+          "authors": [
+            {
+              "name": "Priyanka Mishra",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States.",
+                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Adam Chazin-Gray",
+              "affiliations": [
+                "Department of Molecular Engineering, University of Washington, Seattle, Washington98195, United States.",
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Gaëlle Lamon",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Kathryn Tao",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States.",
+                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "David Kim",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": "0000-0002-0023-956X"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Nathaniel J Traaseth",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States.",
+                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
+              ],
+              "orcid": "0000-0002-1185-6088"
+            }
+          ],
+          "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
+          "date": "2026-12-21",
+          "url": "https://doi.org/10.1021/jacs.6c04842",
+          "doi": "10.1021/jacs.6c04842",
+          "status": "published",
+          "journal": "Journal of the American Chemical Society",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:43222641",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "name_and_affiliations",
+                "affiliations": [
+                  "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                  "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                  "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
+                ],
+                "matched_affiliations": [
+                  "Institute for Protein Design",
+                  "University of Washington",
+                  "Department of Biochemistry"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:43222641",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2026-12-21T00:00:00Z"
     }
   },
   "aliases": {
@@ -54162,6 +54276,98 @@
     "urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0": "urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f"
   },
   "rejected": {
+    "arxiv:2612.33788": {
+      "first_seen": "2026-12-22T06:41:37Z",
+      "record": {
+        "source": "arxiv",
+        "source_id": "2612.33788",
+        "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+        "authors": [
+          {
+            "name": "Yanjing Li",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Shayaan Uddin",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Kieran Didi",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Maxwell W. Kazman",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Nathaniel Corley",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Rafael I. Brent",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Rohith Krishna",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Fanglei Xue",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "Hanqi Feng",
+            "affiliations": [],
+            "orcid": null
+          },
+          {
+            "name": "David Baker",
+            "affiliations": [],
+            "orcid": null
+          }
+        ],
+        "abstract": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+        "date": "2026-12-21",
+        "url": "https://arxiv.org/abs/2612.33788",
+        "doi": null,
+        "status": "preprint",
+        "journal": "",
+        "version": "1",
+        "publication_date": "",
+        "identifiers": [],
+        "relations": []
+      },
+      "identity": {
+        "david-baker": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": [
+            {
+              "author": "David Baker",
+              "method": "rejected",
+              "affiliations": [],
+              "matched_affiliations": [],
+              "reason": "insufficient author-scoped affiliation evidence"
+            }
+          ]
+        },
+        "daniel-herschlag": {
+          "matched": false,
+          "reason": "identity not established",
+          "evidence": []
+        }
+      },
+      "deduplication": [],
+      "reason": "no strong identity evidence or link to an identified work"
+    },
     "arxiv:2612.25538": {
       "first_seen": "2026-12-18T00:31:36Z",
       "record": {

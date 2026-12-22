@@ -7,7 +7,46 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-19T12:00:06Z</updated>
+  <updated>2026-12-22T06:41:37Z</updated>
+  <entry>
+    <id>urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1</id>
+    <title>Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.</title>
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-22T06:41:37Z</updated>
+    <link href="https://doi.org/10.1021/jacs.6c04842" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Priyanka Mishra</name>
+    </author>
+    <author>
+      <name>Adam Chazin-Gray</name>
+    </author>
+    <author>
+      <name>Gaëlle Lamon</name>
+    </author>
+    <author>
+      <name>Kathryn Tao</name>
+    </author>
+    <author>
+      <name>David Kim</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Nathaniel J Traaseth</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Priyanka Mishra; Adam Chazin-Gray; Gaëlle Lamon; Kathryn Tao; David Kim; David Baker; Nathaniel J Traaseth&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2026-12-21&lt;/p&gt;
+&lt;p&gt;Journal: Journal of the American Chemical Society&lt;/p&gt;
+&lt;p&gt;Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1021/jacs.6c04842"&gt;pubmed (published) — DOI: 10.1021/jacs.6c04842&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1021/jacs.6c04842"&gt;Published version — DOI: 10.1021/jacs.6c04842&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f</id>
     <title>Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.</title>
@@ -14576,36 +14615,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;Published version — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:ced84b16-17bf-5798-8221-00344ecc4988</id>
-    <title>Protein interaction networks revealed by proteome coevolution.</title>
-    <published>2019-07-11T00:00:00Z</published>
-    <updated>2026-11-22T11:19:48Z</updated>
-    <link href="https://doi.org/10.1126/science.aaw6718" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Qian Cong</name>
-    </author>
-    <author>
-      <name>Ivan Anishchenko</name>
-    </author>
-    <author>
-      <name>Sergey Ovchinnikov</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Qian Cong; Ivan Anishchenko; Sergey Ovchinnikov; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-07-11&lt;/p&gt;
-&lt;p&gt;Journal: Science (New York, N.Y.)&lt;/p&gt;
-&lt;p&gt;Residue-residue coevolution has been observed across a number of protein-protein interfaces, but the extent of residue coevolution between protein families on the whole-proteome scale has not been systematically studied. We investigate coevolution between 5.4 million pairs of proteins in Escherichia coli and between 3.9 millions pairs in Mycobacterium tuberculosis We find strong coevolution for binary complexes involved in metabolism and weaker coevolution for larger complexes playing roles in genetic information processing. We take advantage of this coevolution, in combination with structure modeling, to predict protein-protein interactions (PPIs) with an accuracy that benchmark studies suggest is considerably higher than that of proteome-wide two-hybrid and mass spectrometry screens. We identify hundreds of previously uncharacterized PPIs in E. coli and M. tuberculosis that both add components to known protein complexes and networks and establish the existence of new ones.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;pubmed (published) — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aaw6718"&gt;Published version — DOI: 10.1126/science.aaw6718&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>
