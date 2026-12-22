@@ -7,7 +7,96 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-22T06:41:37Z</updated>
+  <updated>2026-12-22T16:44:03Z</updated>
+  <entry>
+    <id>urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f</id>
+    <title>Programmed mineralization of metal-oxides by de novo designed protein templates</title>
+    <published>2025-11-01T00:00:00Z</published>
+    <updated>2026-12-22T16:44:03Z</updated>
+    <link href="https://doi.org/10.1101/2024.06.24.600095" rel="alternate" />
+    <category term="preprint" />
+    <author>
+      <name>Saragovi, A.</name>
+    </author>
+    <author>
+      <name>Pyles, H.</name>
+    </author>
+    <author>
+      <name>Huddy, E. B.</name>
+    </author>
+    <author>
+      <name>Borst, A. J.</name>
+    </author>
+    <author>
+      <name>Hanikel, N.</name>
+    </author>
+    <author>
+      <name>Kwon, P.</name>
+    </author>
+    <author>
+      <name>Davila-Hernandez, F. A.</name>
+    </author>
+    <author>
+      <name>Li, X.</name>
+    </author>
+    <author>
+      <name>Courbet, A.</name>
+    </author>
+    <author>
+      <name>Kibler, R. D.</name>
+    </author>
+    <author>
+      <name>Dai, W.</name>
+    </author>
+    <author>
+      <name>Goldschmidt, L.</name>
+    </author>
+    <author>
+      <name>Vafeados, D. K.</name>
+    </author>
+    <author>
+      <name>Allen, A.</name>
+    </author>
+    <author>
+      <name>Carr, K. D.</name>
+    </author>
+    <author>
+      <name>Bera, A.</name>
+    </author>
+    <author>
+      <name>Kang, A.</name>
+    </author>
+    <author>
+      <name>Brackenbrough, E.</name>
+    </author>
+    <author>
+      <name>Schmid, S.</name>
+    </author>
+    <author>
+      <name>Bae, Y.</name>
+    </author>
+    <author>
+      <name>Stewart, L.</name>
+    </author>
+    <author>
+      <name>Zhang, S.</name>
+    </author>
+    <author>
+      <name>De Yoreo, J.</name>
+    </author>
+    <author>
+      <name>Baker, D.</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Saragovi, A.; Pyles, H.; Huddy, E. B.; Borst, A. J.; Hanikel, N.; Kwon, P.; Davila-Hernandez, F. A.; Li, X.; Courbet, A.; Kibler, R. D.; Dai, W.; Goldschmidt, L.; Vafeados, D. K.; Allen, A.; Carr, K. D.; Bera, A.; Kang, A.; Brackenbrough, E.; Schmid, S.; Bae, Y.; Stewart, L.; Zhang, S.; De Yoreo, J.; Baker, D.&lt;/p&gt;
+&lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
+&lt;p&gt;Preprint date: 2026-12-22&lt;/p&gt;
+&lt;p&gt;We describe a coupled de novo design and screening approach to identify protein interfaces which guide the mineralization of specific metal-oxides, including technologically relevant materials that are not found in biological systems. We identify two interfaces promoting hematite growth in conditions typically yielding magnetite, and three interfaces promoting heterogeneous ZnO nucleation under conditions where traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal-oxide hybrid materials with tunable structure and function.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;biorxiv (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;pubmed (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1</id>
     <title>Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.</title>
@@ -45,6 +134,205 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1021/jacs.6c04842"&gt;pubmed (published) — DOI: 10.1021/jacs.6c04842&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1021/jacs.6c04842"&gt;Published version — DOI: 10.1021/jacs.6c04842&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8</id>
+    <title>Template-based RNA structure prediction advanced through a blind code competition.</title>
+    <published>2025-12-30T00:00:00Z</published>
+    <updated>2026-12-22T16:44:03Z</updated>
+    <link href="https://doi.org/10.1038/s41592-026-03293-6" rel="alternate" />
+    <link href="https://doi.org/10.64898/2025.12.30.696949" rel="related" title="biorxiv" />
+    <link href="https://doi.org/10.64898/2025.12.30.696949" rel="related" title="pubmed" />
+    <category term="published" />
+    <author>
+      <name>Youhan Lee</name>
+    </author>
+    <author>
+      <name>Shujun He</name>
+    </author>
+    <author>
+      <name>Rachael C Kretsch</name>
+    </author>
+    <author>
+      <name>Toshiyuki Oda</name>
+    </author>
+    <author>
+      <name>G John Rao</name>
+    </author>
+    <author>
+      <name>Yehyun Kim</name>
+    </author>
+    <author>
+      <name>Raehyun Kim</name>
+    </author>
+    <author>
+      <name>Hyunjin Kim</name>
+    </author>
+    <author>
+      <name>Cher Keng Heng</name>
+    </author>
+    <author>
+      <name>Danny Kowerko</name>
+    </author>
+    <author>
+      <name>Haowei Li</name>
+    </author>
+    <author>
+      <name>Hoa Nguyen</name>
+    </author>
+    <author>
+      <name>Arunodhayan Sampathkumar</name>
+    </author>
+    <author>
+      <name>Raúl Enrique Gómez</name>
+    </author>
+    <author>
+      <name>Meng Chen</name>
+    </author>
+    <author>
+      <name>Atsushi Yoshizawa</name>
+    </author>
+    <author>
+      <name>Shun Kuraishi</name>
+    </author>
+    <author>
+      <name>Kenji Ogawa</name>
+    </author>
+    <author>
+      <name>Shuxian Zou</name>
+    </author>
+    <author>
+      <name>Alejo Paullier</name>
+    </author>
+    <author>
+      <name>Bingkang Zhao</name>
+    </author>
+    <author>
+      <name>Huey-Long Chen</name>
+    </author>
+    <author>
+      <name>Tsu-An Hsu</name>
+    </author>
+    <author>
+      <name>Tatsuya Hirano</name>
+    </author>
+    <author>
+      <name>Wah Chiu</name>
+    </author>
+    <author>
+      <name>Jeanine G Gezelle</name>
+    </author>
+    <author>
+      <name>Daniel Haack</name>
+    </author>
+    <author>
+      <name>Yibao Hong</name>
+    </author>
+    <author>
+      <name>Shekhar Jadhav</name>
+    </author>
+    <author>
+      <name>Deepak Koirala</name>
+    </author>
+    <author>
+      <name>Anna Lewicka</name>
+    </author>
+    <author>
+      <name>Shanshan Li</name>
+    </author>
+    <author>
+      <name>Marco Marcia</name>
+    </author>
+    <author>
+      <name>Joseph Piccirilli</name>
+    </author>
+    <author>
+      <name>Boris Rudolfs</name>
+    </author>
+    <author>
+      <name>Yoshita Srivastava</name>
+    </author>
+    <author>
+      <name>Anna-Lena Steckelberg</name>
+    </author>
+    <author>
+      <name>Zhaoming Su</name>
+    </author>
+    <author>
+      <name>Navtej Toor</name>
+    </author>
+    <author>
+      <name>Liu Wang</name>
+    </author>
+    <author>
+      <name>Zi Yang</name>
+    </author>
+    <author>
+      <name>Kaiming Zhang</name>
+    </author>
+    <author>
+      <name>Jian Zou</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Shi-Jie Chen</name>
+    </author>
+    <author>
+      <name>Maggie Demkin</name>
+    </author>
+    <author>
+      <name>Andrew Favor</name>
+    </author>
+    <author>
+      <name>Alissa M Hummer</name>
+    </author>
+    <author>
+      <name>Chaitanya K Joshi</name>
+    </author>
+    <author>
+      <name>Andriy Kryshtafovych</name>
+    </author>
+    <author>
+      <name>Emine Küçükbenli</name>
+    </author>
+    <author>
+      <name>Zhichao Miao</name>
+    </author>
+    <author>
+      <name>John Moult</name>
+    </author>
+    <author>
+      <name>Christian Munley</name>
+    </author>
+    <author>
+      <name>Walter Reade</name>
+    </author>
+    <author>
+      <name>Theo Viel</name>
+    </author>
+    <author>
+      <name>Eric Westhof</name>
+    </author>
+    <author>
+      <name>Sicheng Zhang</name>
+    </author>
+    <author>
+      <name>Rhiju Das</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Youhan Lee; Shujun He; Rachael C Kretsch; Toshiyuki Oda; G John Rao; Yehyun Kim; Raehyun Kim; Hyunjin Kim; Cher Keng Heng; Danny Kowerko; Haowei Li; Hoa Nguyen; Arunodhayan Sampathkumar; Raúl Enrique Gómez; Meng Chen; Atsushi Yoshizawa; Shun Kuraishi; Kenji Ogawa; Shuxian Zou; Alejo Paullier; Bingkang Zhao; Huey-Long Chen; Tsu-An Hsu; Tatsuya Hirano; Wah Chiu; Jeanine G Gezelle; Daniel Haack; Yibao Hong; Shekhar Jadhav; Deepak Koirala; Anna Lewicka; Shanshan Li; Marco Marcia; Joseph Piccirilli; Boris Rudolfs; Yoshita Srivastava; Anna-Lena Steckelberg; Zhaoming Su; Navtej Toor; Liu Wang; Zi Yang; Kaiming Zhang; Jian Zou; David Baker; Shi-Jie Chen; Maggie Demkin; Andrew Favor; Alissa M Hummer; Chaitanya K Joshi; Andriy Kryshtafovych; Emine Küçükbenli; Zhichao Miao; John Moult; Christian Munley; Walter Reade; Theo Viel; Eric Westhof; Sicheng Zhang; Rhiju Das&lt;/p&gt;
+&lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2026-12-21&lt;/p&gt;
+&lt;p&gt;Journal: Nature methods&lt;/p&gt;
+&lt;p&gt;Automatically predicting RNA three-dimensional (3D) structure from sequence remains an unsolved challenge in biology and biotechnology. Here we describe a Kaggle code competition engaging over 1,700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical error of the winners of the recent CASP16 (16th Critical Assessment of Structure Prediction) competition. Unexpectedly, the top Kaggle strategy involved a pipeline for discovering 3D templates, without the use of deep learning. We integrated this template-modeling pipeline and other Kaggle strategies to develop a single model, RNAPro, that retrospectively outperformed individual Kaggle models on the same test set. These results suggest a growing importance of template-based modeling in RNA structure prediction.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2025.12.30.696949"&gt;biorxiv (preprint) — DOI: 10.64898/2025.12.30.696949&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.64898/2025.12.30.696949"&gt;pubmed (preprint) — DOI: 10.64898/2025.12.30.696949&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03293-6"&gt;pubmed (published) — DOI: 10.1038/s41592-026-03293-6&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41592-026-03293-6"&gt;Published version — DOI: 10.1038/s41592-026-03293-6&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -245,173 +533,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.09.29.678932"&gt;biorxiv (preprint) — DOI: 10.1101/2025.09.29.678932&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2025.09.29.678932"&gt;pubmed (preprint) — DOI: 10.1101/2025.09.29.678932&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8</id>
-    <title>Template-based RNA structure prediction advanced through a blind code competition</title>
-    <published>2025-12-30T00:00:00Z</published>
-    <updated>2026-11-30T08:16:46Z</updated>
-    <link href="https://doi.org/10.64898/2025.12.30.696949" rel="alternate" />
-    <category term="preprint" />
-    <author>
-      <name>Lee, Y.</name>
-    </author>
-    <author>
-      <name>He, S.</name>
-    </author>
-    <author>
-      <name>Oda, T.</name>
-    </author>
-    <author>
-      <name>Rao, G. J.</name>
-    </author>
-    <author>
-      <name>Kim, Y.</name>
-    </author>
-    <author>
-      <name>Kim, R.</name>
-    </author>
-    <author>
-      <name>Kim, H.</name>
-    </author>
-    <author>
-      <name>Heng, C. K.</name>
-    </author>
-    <author>
-      <name>Kowerko, D.</name>
-    </author>
-    <author>
-      <name>Li, H.</name>
-    </author>
-    <author>
-      <name>Nguyen, H.</name>
-    </author>
-    <author>
-      <name>Sampathkumar, A.</name>
-    </author>
-    <author>
-      <name>Enrique Gomez, R.</name>
-    </author>
-    <author>
-      <name>Chen, M.</name>
-    </author>
-    <author>
-      <name>Yoshizawa, A.</name>
-    </author>
-    <author>
-      <name>Kuraishi, S.</name>
-    </author>
-    <author>
-      <name>Ogawa, K.</name>
-    </author>
-    <author>
-      <name>Zou, S.</name>
-    </author>
-    <author>
-      <name>Paullier, A.</name>
-    </author>
-    <author>
-      <name>Zhao, B.</name>
-    </author>
-    <author>
-      <name>Chen, H.-L.</name>
-    </author>
-    <author>
-      <name>Hsu, T.-A.</name>
-    </author>
-    <author>
-      <name>Hirano, T.</name>
-    </author>
-    <author>
-      <name>Gezelle, J. G.</name>
-    </author>
-    <author>
-      <name>Haack, D.</name>
-    </author>
-    <author>
-      <name>Hong, Y.</name>
-    </author>
-    <author>
-      <name>Jadhav, S.</name>
-    </author>
-    <author>
-      <name>Koirala, D.</name>
-    </author>
-    <author>
-      <name>Kretsch, R. C.</name>
-    </author>
-    <author>
-      <name>Lewicka, A.</name>
-    </author>
-    <author>
-      <name>Li, S.</name>
-    </author>
-    <author>
-      <name>Marcia, M.</name>
-    </author>
-    <author>
-      <name>Piccirilli, J.</name>
-    </author>
-    <author>
-      <name>Rudolfs, B.</name>
-    </author>
-    <author>
-      <name>Srivastava, Y.</name>
-    </author>
-    <author>
-      <name>Steckelberg, A.-L.</name>
-    </author>
-    <author>
-      <name>Su, Z.</name>
-    </author>
-    <author>
-      <name>Toor, N.</name>
-    </author>
-    <author>
-      <name>Wang, L.</name>
-    </author>
-    <author>
-      <name>Yang, Z.</name>
-    </author>
-    <author>
-      <name>Zhang, K.</name>
-    </author>
-    <author>
-      <name>Zou, J.</name>
-    </author>
-    <author>
-      <name>Baker, D.</name>
-    </author>
-    <author>
-      <name>Chen, S.-J.</name>
-    </author>
-    <author>
-      <name>Chiu, W.</name>
-    </author>
-    <author>
-      <name>Demkin, M.</name>
-    </author>
-    <author>
-      <name>Favor, A.</name>
-    </author>
-    <author>
-      <name>Hummer, A. M.</name>
-    </author>
-    <author>
-      <name>Joshi, C. K.</name>
-    </author>
-    <author>
-      <name>Kryshtafovyc</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Lee, Y.; He, S.; Oda, T.; Rao, G. J.; Kim, Y.; Kim, R.; Kim, H.; Heng, C. K.; Kowerko, D.; Li, H.; Nguyen, H.; Sampathkumar, A.; Enrique Gomez, R.; Chen, M.; Yoshizawa, A.; Kuraishi, S.; Ogawa, K.; Zou, S.; Paullier, A.; Zhao, B.; Chen, H.-L.; Hsu, T.-A.; Hirano, T.; Gezelle, J. G.; Haack, D.; Hong, Y.; Jadhav, S.; Koirala, D.; Kretsch, R. C.; Lewicka, A.; Li, S.; Marcia, M.; Piccirilli, J.; Rudolfs, B.; Srivastava, Y.; Steckelberg, A.-L.; Su, Z.; Toor, N.; Wang, L.; Yang, Z.; Zhang, K.; Zou, J.; Baker, D.; Chen, S.-J.; Chiu, W.; Demkin, M.; Favor, A.; Hummer, A. M.; Joshi, C. K.; Kryshtafovyc&lt;/p&gt;
-&lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2026-11-29&lt;/p&gt;
-&lt;p&gt;Automatically predicting RNA 3D structure from sequence remains an unsolved challenge in biology and biotechnology. Here, we describe a Kaggle code competition engaging over 1700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical error of the winners of the recent CASP16 competition. Unexpectedly, the top Kaggle strategy involved a pipeline for discovering 3D templates, without the use of deep learning. We integrated this template-modeling pipeline and other Kaggle strategies to develop a single model RNAPro that retrospectively outperformed individual Kaggle models on the same test set. These results suggest a growing importance of template-based modeling in RNA structure prediction.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.64898/2025.12.30.696949"&gt;biorxiv (preprint) — DOI: 10.64898/2025.12.30.696949&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.64898/2025.12.30.696949"&gt;pubmed (preprint) — DOI: 10.64898/2025.12.30.696949&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -1072,95 +1193,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1016/j.foodchem.2026.151969"&gt;pubmed (published) — DOI: 10.1016/j.foodchem.2026.151969&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1016/j.foodchem.2026.151969"&gt;Published version — DOI: 10.1016/j.foodchem.2026.151969&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f</id>
-    <title>Programmed mineralization of metal-oxides by de novo designed protein templates</title>
-    <published>2025-11-01T00:00:00Z</published>
-    <updated>2026-11-06T16:45:18Z</updated>
-    <link href="https://doi.org/10.1101/2024.06.24.600095" rel="alternate" />
-    <category term="preprint" />
-    <author>
-      <name>Saragovi, A.</name>
-    </author>
-    <author>
-      <name>Pyles, H.</name>
-    </author>
-    <author>
-      <name>Huddy, E. B.</name>
-    </author>
-    <author>
-      <name>Borst, A. J.</name>
-    </author>
-    <author>
-      <name>Hanikel, N.</name>
-    </author>
-    <author>
-      <name>Kwon, P.</name>
-    </author>
-    <author>
-      <name>Davila-Hernandez, F. A.</name>
-    </author>
-    <author>
-      <name>Li, X.</name>
-    </author>
-    <author>
-      <name>Courbet, A.</name>
-    </author>
-    <author>
-      <name>Kibler, R. D.</name>
-    </author>
-    <author>
-      <name>Dai, W.</name>
-    </author>
-    <author>
-      <name>Goldschmidt, L.</name>
-    </author>
-    <author>
-      <name>Vafeados, D. K.</name>
-    </author>
-    <author>
-      <name>Allen, A.</name>
-    </author>
-    <author>
-      <name>Carr, K. D.</name>
-    </author>
-    <author>
-      <name>Bera, A.</name>
-    </author>
-    <author>
-      <name>Kang, A.</name>
-    </author>
-    <author>
-      <name>Brackenbrough, E.</name>
-    </author>
-    <author>
-      <name>Schmid, S.</name>
-    </author>
-    <author>
-      <name>Bae, Y.</name>
-    </author>
-    <author>
-      <name>Stewart, L.</name>
-    </author>
-    <author>
-      <name>Zhang, S.</name>
-    </author>
-    <author>
-      <name>De Yoreo, J.</name>
-    </author>
-    <author>
-      <name>Baker, D.</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Saragovi, A.; Pyles, H.; Huddy, E. B.; Borst, A. J.; Hanikel, N.; Kwon, P.; Davila-Hernandez, F. A.; Li, X.; Courbet, A.; Kibler, R. D.; Dai, W.; Goldschmidt, L.; Vafeados, D. K.; Allen, A.; Carr, K. D.; Bera, A.; Kang, A.; Brackenbrough, E.; Schmid, S.; Bae, Y.; Stewart, L.; Zhang, S.; De Yoreo, J.; Baker, D.&lt;/p&gt;
-&lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2026-11-05&lt;/p&gt;
-&lt;p&gt;We describe a coupled de novo design and screening approach to identify protein interfaces which guide the mineralization of specific metal-oxides, including technologically relevant materials that are not found in biological systems. We identify two interfaces promoting hematite growth in conditions typically yielding magnetite, and three interfaces promoting heterogeneous ZnO nucleation under conditions where traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal-oxide hybrid materials with tunable structure and function.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;biorxiv (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;pubmed (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
