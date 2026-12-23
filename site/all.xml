@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-22T16:44:03Z</updated>
+  <updated>2026-12-23T13:44:58Z</updated>
   <entry>
     <id>urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f</id>
     <title>Programmed mineralization of metal-oxides by de novo designed protein templates</title>
@@ -12224,6 +12224,48 @@
 &lt;/ul&gt;</content>
   </entry>
   <entry>
+    <id>urn:uuid:6cfb52db-860a-5ed1-aa4a-ee8716f6f0a0</id>
+    <title>Randomized gates eliminate bias in sort-seq assays.</title>
+    <published>2022-09-01T00:00:00Z</published>
+    <updated>2026-12-23T13:44:58Z</updated>
+    <link href="https://doi.org/10.1002/pro.4401" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Brian L Trippe</name>
+    </author>
+    <author>
+      <name>Buwei Huang</name>
+    </author>
+    <author>
+      <name>Erika A DeBenedictis</name>
+    </author>
+    <author>
+      <name>Brian Coventry</name>
+    </author>
+    <author>
+      <name>Nicholas Bhattacharya</name>
+    </author>
+    <author>
+      <name>Kevin K Yang</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Lorin Crawford</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Brian L Trippe; Buwei Huang; Erika A DeBenedictis; Brian Coventry; Nicholas Bhattacharya; Kevin K Yang; David Baker; Lorin Crawford&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2022-09&lt;/p&gt;
+&lt;p&gt;Journal: Protein science : a publication of the Protein Society&lt;/p&gt;
+&lt;p&gt;Sort-seq assays are a staple of the biological engineering toolkit, allowing researchers to profile many groups of cells based on any characteristic that can be tied to fluorescence. However, current approaches, which segregate cells into bins deterministically based on their measured fluorescence, introduce systematic bias. We describe a surprising result: one can obtain unbiased estimates by incorporating randomness into sorting. We validate this approach in simulation and experimentally, and describe extensions for both estimating group level variances and for using multi-bin sorters.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1002/pro.4401"&gt;pubmed (published) — DOI: 10.1002/pro.4401&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1002/pro.4401"&gt;Published version — DOI: 10.1002/pro.4401&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>urn:uuid:dc3ba6e7-2628-50e9-b05d-ef8eddec94d8</id>
     <title>De novo design of protein homodimers containing tunable symmetric protein pockets.</title>
     <published>2022-07-21T00:00:00Z</published>
@@ -14086,117 +14128,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;pubmed (published) — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;Published version — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:a55f42f0-0482-54b5-a38a-f7f573335ac3</id>
-    <title>A Potent Anti-Malarial Human Monoclonal Antibody Targets Circumsporozoite Protein Minor Repeats and Neutralizes Sporozoites in the Liver.</title>
-    <published>2020-09-17T00:00:00Z</published>
-    <updated>2026-11-21T10:58:20Z</updated>
-    <link href="https://doi.org/10.1016/j.immuni.2020.08.014" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Lawrence T Wang</name>
-    </author>
-    <author>
-      <name>Lais S Pereira</name>
-    </author>
-    <author>
-      <name>Yevel Flores-Garcia</name>
-    </author>
-    <author>
-      <name>James O'Connor</name>
-    </author>
-    <author>
-      <name>Barbara J Flynn</name>
-    </author>
-    <author>
-      <name>Arne Schön</name>
-    </author>
-    <author>
-      <name>Nicholas K Hurlburt</name>
-    </author>
-    <author>
-      <name>Marlon Dillon</name>
-    </author>
-    <author>
-      <name>Annie S P Yang</name>
-    </author>
-    <author>
-      <name>Amanda Fabra-García</name>
-    </author>
-    <author>
-      <name>Azza H Idris</name>
-    </author>
-    <author>
-      <name>Bryan T Mayer</name>
-    </author>
-    <author>
-      <name>Monica W Gerber</name>
-    </author>
-    <author>
-      <name>Raphael Gottardo</name>
-    </author>
-    <author>
-      <name>Rosemarie D Mason</name>
-    </author>
-    <author>
-      <name>Nicole Cavett</name>
-    </author>
-    <author>
-      <name>Reid B Ballard</name>
-    </author>
-    <author>
-      <name>Neville K Kisalu</name>
-    </author>
-    <author>
-      <name>Alvaro Molina-Cruz</name>
-    </author>
-    <author>
-      <name>Jorgen Nelson</name>
-    </author>
-    <author>
-      <name>Rachel Vistein</name>
-    </author>
-    <author>
-      <name>Carolina Barillas-Mury</name>
-    </author>
-    <author>
-      <name>Rogerio Amino</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Neil P King</name>
-    </author>
-    <author>
-      <name>Robert W Sauerwein</name>
-    </author>
-    <author>
-      <name>Marie Pancera</name>
-    </author>
-    <author>
-      <name>Ian A Cockburn</name>
-    </author>
-    <author>
-      <name>Fidel Zavala</name>
-    </author>
-    <author>
-      <name>Joseph R Francica</name>
-    </author>
-    <author>
-      <name>Robert A Seder</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Lawrence T Wang; Lais S Pereira; Yevel Flores-Garcia; James O&amp;#x27;Connor; Barbara J Flynn; Arne Schön; Nicholas K Hurlburt; Marlon Dillon; Annie S P Yang; Amanda Fabra-García; Azza H Idris; Bryan T Mayer; Monica W Gerber; Raphael Gottardo; Rosemarie D Mason; Nicole Cavett; Reid B Ballard; Neville K Kisalu; Alvaro Molina-Cruz; Jorgen Nelson; Rachel Vistein; Carolina Barillas-Mury; Rogerio Amino; David Baker; Neil P King; Robert W Sauerwein; Marie Pancera; Ian A Cockburn; Fidel Zavala; Joseph R Francica; Robert A Seder&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2020-09-17&lt;/p&gt;
-&lt;p&gt;Journal: Immunity&lt;/p&gt;
-&lt;p&gt;Discovering potent human monoclonal antibodies (mAbs) targeting the Plasmodium falciparum circumsporozoite protein (PfCSP) on sporozoites (SPZ) and elucidating their mechanisms of neutralization will facilitate translation for passive prophylaxis and aid next-generation vaccine development. Here, we isolated a neutralizing human mAb, L9 that preferentially bound NVDP minor repeats of PfCSP with high affinity while cross-reacting with NANP major repeats. L9 was more potent than six published neutralizing human PfCSP mAbs at mediating protection against mosquito bite challenge in mice. Isothermal titration calorimetry and multiphoton microscopy showed that L9 and the other most protective mAbs bound PfCSP with two binding events and mediated protection by killing SPZ in the liver and by preventing their egress from sinusoids and traversal of hepatocytes. This study defines the subdominant PfCSP minor repeats as neutralizing epitopes, identifies an in vitro biophysical correlate of SPZ neutralization, and demonstrates that the liver is an important site for antibodies to prevent malaria.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.immuni.2020.08.014"&gt;pubmed (published) — DOI: 10.1016/j.immuni.2020.08.014&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.immuni.2020.08.014"&gt;Published version — DOI: 10.1016/j.immuni.2020.08.014&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

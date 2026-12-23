@@ -7,7 +7,7 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-22T16:44:03Z</updated>
+  <updated>2026-12-23T13:44:58Z</updated>
   <entry>
     <id>urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f</id>
     <title>Programmed mineralization of metal-oxides by de novo designed protein templates</title>
@@ -12011,6 +12011,48 @@
 &lt;/ul&gt;</content>
   </entry>
   <entry>
+    <id>urn:uuid:6cfb52db-860a-5ed1-aa4a-ee8716f6f0a0</id>
+    <title>Randomized gates eliminate bias in sort-seq assays.</title>
+    <published>2022-09-01T00:00:00Z</published>
+    <updated>2026-12-23T13:44:58Z</updated>
+    <link href="https://doi.org/10.1002/pro.4401" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Brian L Trippe</name>
+    </author>
+    <author>
+      <name>Buwei Huang</name>
+    </author>
+    <author>
+      <name>Erika A DeBenedictis</name>
+    </author>
+    <author>
+      <name>Brian Coventry</name>
+    </author>
+    <author>
+      <name>Nicholas Bhattacharya</name>
+    </author>
+    <author>
+      <name>Kevin K Yang</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Lorin Crawford</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Brian L Trippe; Buwei Huang; Erika A DeBenedictis; Brian Coventry; Nicholas Bhattacharya; Kevin K Yang; David Baker; Lorin Crawford&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2022-09&lt;/p&gt;
+&lt;p&gt;Journal: Protein science : a publication of the Protein Society&lt;/p&gt;
+&lt;p&gt;Sort-seq assays are a staple of the biological engineering toolkit, allowing researchers to profile many groups of cells based on any characteristic that can be tied to fluorescence. However, current approaches, which segregate cells into bins deterministically based on their measured fluorescence, introduce systematic bias. We describe a surprising result: one can obtain unbiased estimates by incorporating randomness into sorting. We validate this approach in simulation and experimentally, and describe extensions for both estimating group level variances and for using multi-bin sorters.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1002/pro.4401"&gt;pubmed (published) — DOI: 10.1002/pro.4401&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1002/pro.4401"&gt;Published version — DOI: 10.1002/pro.4401&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>urn:uuid:dc3ba6e7-2628-50e9-b05d-ef8eddec94d8</id>
     <title>De novo design of protein homodimers containing tunable symmetric protein pockets.</title>
     <published>2022-07-21T00:00:00Z</published>
@@ -14596,57 +14638,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1432-8"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1432-8&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1432-8"&gt;Published version — DOI: 10.1038/s41586-019-1432-8&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:bcc7240e-3551-5c76-bb2b-b962b0cdb020</id>
-    <title>Modular and tunable biological feedback control using a de novo protein switch.</title>
-    <published>2019-07-24T00:00:00Z</published>
-    <updated>2026-10-11T12:47:23Z</updated>
-    <link href="https://doi.org/10.1038/s41586-019-1425-7" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Andrew H Ng</name>
-    </author>
-    <author>
-      <name>Taylor H Nguyen</name>
-    </author>
-    <author>
-      <name>Mariana Gómez-Schiavon</name>
-    </author>
-    <author>
-      <name>Galen Dods</name>
-    </author>
-    <author>
-      <name>Robert A Langan</name>
-    </author>
-    <author>
-      <name>Scott E Boyken</name>
-    </author>
-    <author>
-      <name>Jennifer A Samson</name>
-    </author>
-    <author>
-      <name>Lucas M Waldburger</name>
-    </author>
-    <author>
-      <name>John E Dueber</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <author>
-      <name>Hana El-Samad</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Andrew H Ng; Taylor H Nguyen; Mariana Gómez-Schiavon; Galen Dods; Robert A Langan; Scott E Boyken; Jennifer A Samson; Lucas M Waldburger; John E Dueber; David Baker; Hana El-Samad&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2019-07-24&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;De novo-designed proteins1-3 hold great promise as building blocks for synthetic circuits, and can complement the use of engineered variants of natural proteins4-7. One such designer protein-degronLOCKR, which is based on &amp;#x27;latching orthogonal cage-key proteins&amp;#x27; (LOCKR) technology8-is a switch that degrades a protein of interest in vivo upon induction by a genetically encoded small peptide. Here we leverage the plug-and-play nature of degronLOCKR to implement feedback control of endogenous signalling pathways and synthetic gene circuits. We first generate synthetic negative and positive feedback in the yeast mating pathway by fusing degronLOCKR to endogenous signalling molecules, illustrating the ease with which this strategy can be used to rewire complex endogenous pathways. We next evaluate feedback control mediated by degronLOCKR on a synthetic gene circuit9, to quantify the feedback capabilities and operational range of the feedback control circuit. The designed nature of degronLOCKR proteins enables simple and rational modifications to tune feedback behaviour in both the synthetic circuit and the mating pathway. The ability to engineer feedback control into living cells represents an important milestone in achieving the full potential of synthetic biology10,11,12. More broadly, this work demonstrates the large and untapped potential of de novo design of proteins for generating tools that implement complex synthetic functionalities in cells for biotechnological and therapeutic applications.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;pubmed (published) — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-019-1425-7"&gt;Published version — DOI: 10.1038/s41586-019-1425-7&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>
