@@ -7,94 +7,168 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-23T13:44:58Z</updated>
+  <updated>2026-12-25T01:18:14Z</updated>
+  <entry>
+    <id>urn:uuid:0a9ee9fb-e06e-5d7b-a758-c407d500bcb0</id>
+    <title>Templating and confining calcium phosphate mineralization within designed protein assemblies.</title>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-25T01:18:14Z</updated>
+    <link href="https://doi.org/10.1126/science.aef2946" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Le Tracy Yu</name>
+    </author>
+    <author>
+      <name>Xinqi Li</name>
+    </author>
+    <author>
+      <name>Harley Pyles</name>
+    </author>
+    <author>
+      <name>Anjali P Patni</name>
+    </author>
+    <author>
+      <name>Andrew J Borst</name>
+    </author>
+    <author>
+      <name>Neville P Bethel</name>
+    </author>
+    <author>
+      <name>Paul S Kwon</name>
+    </author>
+    <author>
+      <name>Connor Weidle</name>
+    </author>
+    <author>
+      <name>Ryan D Kibler</name>
+    </author>
+    <author>
+      <name>Kenneth D Carr</name>
+    </author>
+    <author>
+      <name>Yulai Liu</name>
+    </author>
+    <author>
+      <name>Dongsheng Li</name>
+    </author>
+    <author>
+      <name>Stanislav Moroz</name>
+    </author>
+    <author>
+      <name>Hannele Ruohola-Baker</name>
+    </author>
+    <author>
+      <name>Shuai Zhang</name>
+    </author>
+    <author>
+      <name>James De Yoreo</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Le Tracy Yu; Xinqi Li; Harley Pyles; Anjali P Patni; Andrew J Borst; Neville P Bethel; Paul S Kwon; Connor Weidle; Ryan D Kibler; Kenneth D Carr; Yulai Liu; Dongsheng Li; Stanislav Moroz; Hannele Ruohola-Baker; Shuai Zhang; James De Yoreo; David Baker&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2026-12-24&lt;/p&gt;
+&lt;p&gt;Journal: Science (New York, N.Y.)&lt;/p&gt;
+&lt;p&gt;Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo designed proteins can template and confine HAp mineralization. We designed trimeric assemblies with inner surfaces chemically complementary to the HAp {010} facet and assembled these through additional interfaces into D3 oligomers, one-dimensional nanotubes, and two-dimensional arrays. Electron microscopy revealed templated mineralization and confinement at each hierarchical level, with mineral shape guided by the underlying protein architecture. Kinetic characterization showed that the designed protein-mineral interface mediates the conversion of an initially formed amorphous phase to ordered HAp. Our results establish a framework for programmable protein-guided mineralization, providing a foundation for next-generation hybrid materials.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aef2946"&gt;pubmed (published) — DOI: 10.1126/science.aef2946&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aef2946"&gt;Published version — DOI: 10.1126/science.aef2946&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f</id>
-    <title>Programmed mineralization of metal-oxides by de novo designed protein templates</title>
+    <title>Programmed mineralization of metal oxides by de novo-designed protein templates.</title>
     <published>2025-11-01T00:00:00Z</published>
-    <updated>2026-12-22T16:44:03Z</updated>
-    <link href="https://doi.org/10.1101/2024.06.24.600095" rel="alternate" />
-    <category term="preprint" />
+    <updated>2026-12-25T01:18:14Z</updated>
+    <link href="https://doi.org/10.1126/science.aef4193" rel="alternate" />
+    <link href="https://doi.org/10.1101/2024.06.24.600095" rel="related" title="biorxiv" />
+    <link href="https://doi.org/10.1101/2024.06.24.600095" rel="related" title="pubmed" />
+    <category term="published" />
     <author>
-      <name>Saragovi, A.</name>
+      <name>Amijai Saragovi</name>
     </author>
     <author>
-      <name>Pyles, H.</name>
+      <name>Harley Pyles</name>
     </author>
     <author>
-      <name>Huddy, E. B.</name>
+      <name>Evelyn B Huddy</name>
     </author>
     <author>
-      <name>Borst, A. J.</name>
+      <name>Andrew J Borst</name>
     </author>
     <author>
-      <name>Hanikel, N.</name>
+      <name>Nikita Hanikel</name>
     </author>
     <author>
-      <name>Kwon, P.</name>
+      <name>Paul S Kwon</name>
     </author>
     <author>
-      <name>Davila-Hernandez, F. A.</name>
+      <name>Fátima A Dávila-Hernández</name>
     </author>
     <author>
-      <name>Li, X.</name>
+      <name>Xinqi Li</name>
     </author>
     <author>
-      <name>Courbet, A.</name>
+      <name>Alexis Courbet</name>
     </author>
     <author>
-      <name>Kibler, R. D.</name>
+      <name>Ryan D Kibler</name>
     </author>
     <author>
-      <name>Dai, W.</name>
+      <name>Wenzhao Dai</name>
     </author>
     <author>
-      <name>Goldschmidt, L.</name>
+      <name>Lukasz Goldschmidt</name>
     </author>
     <author>
-      <name>Vafeados, D. K.</name>
+      <name>Dionne K Vafeados</name>
     </author>
     <author>
-      <name>Allen, A.</name>
+      <name>Aza Allen</name>
     </author>
     <author>
-      <name>Carr, K. D.</name>
+      <name>Kenneth D Carr</name>
     </author>
     <author>
-      <name>Bera, A.</name>
+      <name>Asim K Bera</name>
     </author>
     <author>
-      <name>Kang, A.</name>
+      <name>Alex Kang</name>
     </author>
     <author>
-      <name>Brackenbrough, E.</name>
+      <name>Evans Brackenbrough</name>
     </author>
     <author>
-      <name>Schmid, S.</name>
+      <name>Sakshi Yadav Schmid</name>
     </author>
     <author>
-      <name>Bae, Y.</name>
+      <name>Yuna Bae</name>
     </author>
     <author>
-      <name>Stewart, L.</name>
+      <name>Lance Stewart</name>
     </author>
     <author>
-      <name>Zhang, S.</name>
+      <name>Shuai Zhang</name>
     </author>
     <author>
-      <name>De Yoreo, J.</name>
+      <name>James J De Yoreo</name>
     </author>
     <author>
-      <name>Baker, D.</name>
+      <name>David Baker</name>
     </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Preprint&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Saragovi, A.; Pyles, H.; Huddy, E. B.; Borst, A. J.; Hanikel, N.; Kwon, P.; Davila-Hernandez, F. A.; Li, X.; Courbet, A.; Kibler, R. D.; Dai, W.; Goldschmidt, L.; Vafeados, D. K.; Allen, A.; Carr, K. D.; Bera, A.; Kang, A.; Brackenbrough, E.; Schmid, S.; Bae, Y.; Stewart, L.; Zhang, S.; De Yoreo, J.; Baker, D.&lt;/p&gt;
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Amijai Saragovi; Harley Pyles; Evelyn B Huddy; Andrew J Borst; Nikita Hanikel; Paul S Kwon; Fátima A Dávila-Hernández; Xinqi Li; Alexis Courbet; Ryan D Kibler; Wenzhao Dai; Lukasz Goldschmidt; Dionne K Vafeados; Aza Allen; Kenneth D Carr; Asim K Bera; Alex Kang; Evans Brackenbrough; Sakshi Yadav Schmid; Yuna Bae; Lance Stewart; Shuai Zhang; James J De Yoreo; David Baker&lt;/p&gt;
 &lt;p&gt;Sources: biorxiv, pubmed&lt;/p&gt;
-&lt;p&gt;Preprint date: 2026-12-22&lt;/p&gt;
-&lt;p&gt;We describe a coupled de novo design and screening approach to identify protein interfaces which guide the mineralization of specific metal-oxides, including technologically relevant materials that are not found in biological systems. We identify two interfaces promoting hematite growth in conditions typically yielding magnetite, and three interfaces promoting heterogeneous ZnO nucleation under conditions where traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal-oxide hybrid materials with tunable structure and function.&lt;/p&gt;
+&lt;p&gt;Publication date: 2026-12-24&lt;/p&gt;
+&lt;p&gt;Journal: Science (New York, N.Y.)&lt;/p&gt;
+&lt;p&gt;We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two interfaces promoting hematite growth in conditions typically yielding magnetite and three interfaces promoting heterogeneous zinc oxide (ZnO) nucleation under conditions in which traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO-nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal oxide hybrid materials with tunable structure and function.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;biorxiv (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1101/2024.06.24.600095"&gt;pubmed (preprint) — DOI: 10.1101/2024.06.24.600095&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aef4193"&gt;pubmed (published) — DOI: 10.1126/science.aef4193&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1126/science.aef4193"&gt;Published version — DOI: 10.1126/science.aef4193&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
   <entry>
@@ -384,7 +458,7 @@
     <id>urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8</id>
     <title>De novo design of RNA and nucleoprotein complexes.</title>
     <published>2025-10-02T00:00:00Z</published>
-    <updated>2026-12-18T17:42:25Z</updated>
+    <updated>2026-12-25T01:18:14Z</updated>
     <link href="https://doi.org/10.1038/s41592-026-03340-2" rel="alternate" />
     <link href="https://doi.org/10.1101/2025.10.01.679929" rel="related" title="biorxiv" />
     <link href="https://doi.org/10.1101/2025.10.01.679929" rel="related" title="pubmed" />
@@ -14050,84 +14124,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-021-21511-x"&gt;pubmed (published) — DOI: 10.1038/s41467-021-21511-x&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-021-21511-x"&gt;Published version — DOI: 10.1038/s41467-021-21511-x&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:b4ef54ae-6ceb-578f-bde4-f3c8cceec7ac</id>
-    <title>Design of biologically active binary protein 2D materials.</title>
-    <published>2021-01-06T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41586-020-03120-8" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Ariel J Ben-Sasson</name>
-    </author>
-    <author>
-      <name>Joseph L Watson</name>
-    </author>
-    <author>
-      <name>William Sheffler</name>
-    </author>
-    <author>
-      <name>Matthew Camp Johnson</name>
-    </author>
-    <author>
-      <name>Alice Bittleston</name>
-    </author>
-    <author>
-      <name>Logeshwaran Somasundaram</name>
-    </author>
-    <author>
-      <name>Justin Decarreau</name>
-    </author>
-    <author>
-      <name>Fang Jiao</name>
-    </author>
-    <author>
-      <name>Jiajun Chen</name>
-    </author>
-    <author>
-      <name>Ioanna Mela</name>
-    </author>
-    <author>
-      <name>Andrew A Drabek</name>
-    </author>
-    <author>
-      <name>Sanchez M Jarrett</name>
-    </author>
-    <author>
-      <name>Stephen C Blacklow</name>
-    </author>
-    <author>
-      <name>Clemens F Kaminski</name>
-    </author>
-    <author>
-      <name>Greg L Hura</name>
-    </author>
-    <author>
-      <name>James J De Yoreo</name>
-    </author>
-    <author>
-      <name>Justin M Kollman</name>
-    </author>
-    <author>
-      <name>Hannele Ruohola-Baker</name>
-    </author>
-    <author>
-      <name>Emmanuel Derivery</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Ariel J Ben-Sasson; Joseph L Watson; William Sheffler; Matthew Camp Johnson; Alice Bittleston; Logeshwaran Somasundaram; Justin Decarreau; Fang Jiao; Jiajun Chen; Ioanna Mela; Andrew A Drabek; Sanchez M Jarrett; Stephen C Blacklow; Clemens F Kaminski; Greg L Hura; James J De Yoreo; Justin M Kollman; Hannele Ruohola-Baker; Emmanuel Derivery; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2021-01-06&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;Ordered two-dimensional arrays such as S-layers1,2 and designed analogues3-5 have intrigued bioengineers6,7, but with the exception of a single lattice formed with flexible linkers8, they are constituted from just one protein component. Materials composed of two components have considerable potential advantages for modulating assembly dynamics and incorporating more complex functionality9-12. Here we describe a computational method to generate co-assembling binary layers by designing rigid interfaces between pairs of dihedral protein building blocks, and use it to design a p6m lattice. The designed array components are soluble at millimolar concentrations, but when combined at nanomolar concentrations, they rapidly assemble into nearly crystalline micrometre-scale arrays nearly identical to the computational design model in vitro and in cells without the need for a two-dimensional support. Because the material is designed from the ground up, the components can be readily functionalized and their symmetry reconfigured, enabling formation of ligand arrays with distinguishable surfaces, which we demonstrate can drive extensive receptor clustering, downstream protein recruitment and signalling. Using atomic force microscopy on supported bilayers and quantitative microscopy on living cells, we show that arrays assembled on membranes have component stoichiometry and structure similar to arrays formed in vitro, and that our material can therefore impose order onto fundamentally disordered substrates such as cell membranes. In contrast to previously characterized cell surface receptor binding assemblies such as antibodies and nanocages, which are rapidly endocytosed, we find that large arrays assembled at the cell surface suppress endocytosis in a tunable manner, with potential therapeutic relevance for extending receptor engagement and immune evasion. Our work provides a foundation for a synthetic cell biology in which multi-protein macroscale materials are designed to modulate cell responses and reshape synthetic and living systems.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;pubmed (published) — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;Published version — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

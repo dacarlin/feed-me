@@ -2,81 +2,81 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-24T18:42:46Z",
+      "last_success": "2026-12-25T01:18:14Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-24T18:42:46Z",
+      "last_success": "2026-12-25T01:18:14Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
-      "last_success": "2026-12-24T01:27:57Z",
+      "last_success": "2026-12-25T01:18:14Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-24T18:42:46Z",
+      "last_success": "2026-12-25T01:18:14Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
   "refresh": {
-    "pubmed:42702625": "2026-12-18T00:31:36Z",
-    "pubmed:42696459": "2026-12-18T00:31:36Z",
-    "pubmed:42162421": "2026-12-18T00:31:36Z",
-    "pubmed:41284265": "2026-12-18T00:31:36Z",
-    "pubmed:39574666": "2026-12-18T00:31:36Z",
+    "pubmed:42702625": "2026-12-25T01:18:14Z",
+    "pubmed:42696459": "2026-12-25T01:18:14Z",
+    "pubmed:42162421": "2026-12-25T01:18:14Z",
+    "pubmed:41284265": "2026-12-25T01:18:14Z",
+    "pubmed:39574666": "2026-12-25T01:18:14Z",
     "biorxiv:10.64898/2026.08.13.744004": "2026-12-20T04:56:26Z",
     "biorxiv:10.64898/2026.09.08.750245": "2026-12-20T04:56:26Z",
-    "pubmed:42677469": "2026-12-18T00:31:36Z",
-    "pubmed:42658941": "2026-12-18T00:31:36Z",
-    "pubmed:42461986": "2026-12-18T00:31:36Z",
-    "pubmed:42425911": "2026-12-18T00:31:36Z",
-    "pubmed:42391386": "2026-12-18T00:31:36Z",
-    "pubmed:42298100": "2026-12-18T00:31:36Z",
-    "pubmed:42295740": "2026-12-18T00:31:36Z",
-    "pubmed:42282680": "2026-12-18T00:31:36Z",
-    "pubmed:42282627": "2026-12-18T00:31:36Z",
-    "pubmed:42239184": "2026-12-18T00:31:36Z",
-    "pubmed:42227562": "2026-12-18T00:31:36Z",
-    "pubmed:42168559": "2026-12-18T00:31:36Z",
-    "pubmed:42162430": "2026-12-18T00:31:36Z",
-    "pubmed:42151133": "2026-12-18T00:31:36Z",
-    "pubmed:42146344": "2026-12-18T00:31:36Z",
-    "pubmed:42094432": "2026-12-18T00:31:36Z",
-    "pubmed:42079119": "2026-12-18T00:31:36Z",
-    "pubmed:42018576": "2026-12-18T00:31:36Z",
-    "pubmed:41994174": "2026-12-18T00:31:36Z",
-    "pubmed:41909827": "2026-12-18T00:31:36Z",
-    "pubmed:41904144": "2026-12-18T00:31:36Z",
-    "pubmed:41847033": "2026-12-18T00:31:36Z",
-    "pubmed:41826298": "2026-12-18T00:31:36Z",
-    "pubmed:41819089": "2026-12-18T00:31:36Z",
-    "pubmed:41775935": "2026-12-18T00:31:36Z",
-    "pubmed:41765949": "2026-12-18T00:31:36Z",
-    "pubmed:41757106": "2026-12-18T00:31:36Z",
-    "pubmed:41565823": "2026-12-18T00:31:36Z",
-    "pubmed:41481462": "2026-12-18T00:31:36Z",
-    "pubmed:41350440": "2026-12-18T00:31:36Z",
-    "pubmed:41289379": "2026-12-18T00:31:36Z",
-    "pubmed:41187076": "2026-12-18T00:31:36Z",
-    "pubmed:41125887": "2026-12-18T00:31:36Z",
-    "pubmed:41004565": "2026-12-18T00:31:36Z",
-    "pubmed:40997207": "2026-12-18T00:31:36Z",
-    "pubmed:40950233": "2026-12-18T00:31:36Z",
-    "pubmed:40911686": "2026-12-18T00:31:36Z",
-    "pubmed:40745093": "2026-12-18T00:31:36Z",
-    "pubmed:40720516": "2026-12-18T00:31:36Z",
-    "pubmed:40705892": "2026-12-18T00:31:36Z",
-    "pubmed:40674483": "2026-12-18T00:31:36Z",
-    "pubmed:40295764": "2026-12-18T00:31:36Z",
-    "pubmed:40011747": "2026-12-18T00:31:36Z",
-    "pubmed:39946508": "2026-12-18T00:31:36Z",
-    "pubmed:39651227": "2026-12-18T00:31:36Z",
-    "pubmed:39636970": "2026-12-18T00:31:36Z",
-    "pubmed:39071356": "2026-12-18T00:31:36Z",
-    "pubmed:38965227": "2026-12-18T00:31:36Z",
-    "pubmed:38052802": "2026-12-18T00:31:36Z",
-    "pubmed:37845322": "2026-12-18T00:31:36Z",
-    "pubmed:35319882": "2026-12-18T00:31:36Z",
+    "pubmed:42677469": "2026-12-25T01:18:14Z",
+    "pubmed:42658941": "2026-12-25T01:18:14Z",
+    "pubmed:42461986": "2026-12-25T01:18:14Z",
+    "pubmed:42425911": "2026-12-25T01:18:14Z",
+    "pubmed:42391386": "2026-12-25T01:18:14Z",
+    "pubmed:42298100": "2026-12-25T01:18:14Z",
+    "pubmed:42295740": "2026-12-25T01:18:14Z",
+    "pubmed:42282680": "2026-12-25T01:18:14Z",
+    "pubmed:42282627": "2026-12-25T01:18:14Z",
+    "pubmed:42239184": "2026-12-25T01:18:14Z",
+    "pubmed:42227562": "2026-12-25T01:18:14Z",
+    "pubmed:42168559": "2026-12-25T01:18:14Z",
+    "pubmed:42162430": "2026-12-25T01:18:14Z",
+    "pubmed:42151133": "2026-12-25T01:18:14Z",
+    "pubmed:42146344": "2026-12-25T01:18:14Z",
+    "pubmed:42094432": "2026-12-25T01:18:14Z",
+    "pubmed:42079119": "2026-12-25T01:18:14Z",
+    "pubmed:42018576": "2026-12-25T01:18:14Z",
+    "pubmed:41994174": "2026-12-25T01:18:14Z",
+    "pubmed:41909827": "2026-12-25T01:18:14Z",
+    "pubmed:41904144": "2026-12-25T01:18:14Z",
+    "pubmed:41847033": "2026-12-25T01:18:14Z",
+    "pubmed:41826298": "2026-12-25T01:18:14Z",
+    "pubmed:41819089": "2026-12-25T01:18:14Z",
+    "pubmed:41775935": "2026-12-25T01:18:14Z",
+    "pubmed:41765949": "2026-12-25T01:18:14Z",
+    "pubmed:41757106": "2026-12-25T01:18:14Z",
+    "pubmed:41565823": "2026-12-25T01:18:14Z",
+    "pubmed:41481462": "2026-12-25T01:18:14Z",
+    "pubmed:41350440": "2026-12-25T01:18:14Z",
+    "pubmed:41289379": "2026-12-25T01:18:14Z",
+    "pubmed:41187076": "2026-12-25T01:18:14Z",
+    "pubmed:41125887": "2026-12-25T01:18:14Z",
+    "pubmed:41004565": "2026-12-25T01:18:14Z",
+    "pubmed:40997207": "2026-12-25T01:18:14Z",
+    "pubmed:40950233": "2026-12-25T01:18:14Z",
+    "pubmed:40911686": "2026-12-25T01:18:14Z",
+    "pubmed:40745093": "2026-12-25T01:18:14Z",
+    "pubmed:40720516": "2026-12-25T01:18:14Z",
+    "pubmed:40705892": "2026-12-25T01:18:14Z",
+    "pubmed:40674483": "2026-12-25T01:18:14Z",
+    "pubmed:40295764": "2026-12-25T01:18:14Z",
+    "pubmed:40011747": "2026-12-25T01:18:14Z",
+    "pubmed:39946508": "2026-12-25T01:18:14Z",
+    "pubmed:39651227": "2026-12-25T01:18:14Z",
+    "pubmed:39636970": "2026-12-25T01:18:14Z",
+    "pubmed:39071356": "2026-12-25T01:18:14Z",
+    "pubmed:38965227": "2026-12-25T01:18:14Z",
+    "pubmed:38052802": "2026-12-25T01:18:14Z",
+    "pubmed:37845322": "2026-12-25T01:18:14Z",
+    "pubmed:35319882": "2026-12-25T01:18:14Z",
     "pubmed:42526427": "2026-12-20T04:56:26Z",
     "pubmed:42523424": "2026-12-20T04:56:26Z",
     "pubmed:26727239": "2026-12-20T04:56:26Z",
@@ -84,28 +84,28 @@
     "pubmed:39322662": "2026-12-23T05:58:15Z",
     "pubmed:39922190": "2026-12-23T05:58:15Z",
     "pubmed:37781598": "2026-12-23T05:58:15Z",
-    "pubmed:39868203": "2026-12-18T00:31:36Z",
-    "pubmed:41193805": "2026-12-18T00:31:36Z",
-    "pubmed:39375454": "2026-12-18T00:31:36Z",
-    "pubmed:39322764": "2026-12-18T00:31:36Z",
-    "pubmed:40196579": "2026-12-18T00:31:36Z",
-    "pubmed:39386615": "2026-12-18T00:31:36Z",
-    "pubmed:39345553": "2026-12-18T00:31:36Z",
-    "pubmed:38502697": "2026-12-18T00:31:36Z",
-    "pubmed:37577478": "2026-12-18T00:31:36Z",
-    "pubmed:42754580": "2026-12-18T00:31:36Z",
-    "pubmed:42758048": "2026-12-18T00:31:36Z",
-    "pubmed:41292956": "2026-12-18T00:31:36Z",
-    "pubmed:41282098": "2026-12-18T00:31:36Z",
-    "pubmed:41279593": "2026-12-18T00:31:36Z",
-    "pubmed:41279583": "2026-12-18T00:31:36Z",
-    "pubmed:41279570": "2026-12-18T00:31:36Z",
-    "pubmed:41279521": "2026-12-18T00:31:36Z",
-    "pubmed:41256668": "2026-12-18T00:31:36Z",
-    "pubmed:41256494": "2026-12-18T00:31:36Z",
-    "pubmed:41256432": "2026-12-18T00:31:36Z",
-    "pubmed:41256377": "2026-12-18T00:31:36Z",
-    "pubmed:41000976": "2026-12-18T00:31:36Z",
+    "pubmed:39868203": "2026-12-25T01:18:14Z",
+    "pubmed:41193805": "2026-12-25T01:18:14Z",
+    "pubmed:39375454": "2026-12-25T01:18:14Z",
+    "pubmed:39322764": "2026-12-25T01:18:14Z",
+    "pubmed:40196579": "2026-12-25T01:18:14Z",
+    "pubmed:39386615": "2026-12-25T01:18:14Z",
+    "pubmed:39345553": "2026-12-25T01:18:14Z",
+    "pubmed:38502697": "2026-12-25T01:18:14Z",
+    "pubmed:37577478": "2026-12-25T01:18:14Z",
+    "pubmed:42754580": "2026-12-25T01:18:14Z",
+    "pubmed:42758048": "2026-12-25T01:18:14Z",
+    "pubmed:41292956": "2026-12-25T01:18:14Z",
+    "pubmed:41282098": "2026-12-25T01:18:14Z",
+    "pubmed:41279593": "2026-12-25T01:18:14Z",
+    "pubmed:41279583": "2026-12-25T01:18:14Z",
+    "pubmed:41279570": "2026-12-25T01:18:14Z",
+    "pubmed:41279521": "2026-12-25T01:18:14Z",
+    "pubmed:41256668": "2026-12-25T01:18:14Z",
+    "pubmed:41256494": "2026-12-25T01:18:14Z",
+    "pubmed:41256432": "2026-12-25T01:18:14Z",
+    "pubmed:41256377": "2026-12-25T01:18:14Z",
+    "pubmed:41000976": "2026-12-25T01:18:14Z",
     "pubmed:41509375": "2026-12-20T04:56:26Z",
     "pubmed:41332769": "2026-12-20T04:56:26Z",
     "pubmed:41332722": "2026-12-20T04:56:26Z",
@@ -121,15 +121,15 @@
     "pubmed:39695145": "2026-12-23T05:58:15Z",
     "pubmed:39024436": "2026-12-23T05:58:15Z",
     "pubmed:38861993": "2026-12-23T05:58:15Z",
-    "pubmed:42777708": "2026-12-18T00:31:36Z",
-    "pubmed:42779973": "2026-12-18T00:31:36Z",
-    "pubmed:40489613": "2026-12-18T00:31:36Z",
-    "pubmed:39394803": "2026-12-18T00:31:36Z",
-    "pubmed:39091726": "2026-12-18T00:31:36Z",
-    "pubmed:41519838": "2026-12-18T00:31:36Z",
-    "pubmed:40953261": "2026-12-18T00:31:36Z",
-    "pubmed:40450691": "2026-12-18T00:31:36Z",
-    "pubmed:40145385": "2026-12-18T00:31:36Z",
+    "pubmed:42777708": "2026-12-25T01:18:14Z",
+    "pubmed:42779973": "2026-12-25T01:18:14Z",
+    "pubmed:40489613": "2026-12-25T01:18:14Z",
+    "pubmed:39394803": "2026-12-25T01:18:14Z",
+    "pubmed:39091726": "2026-12-25T01:18:14Z",
+    "pubmed:41519838": "2026-12-25T01:18:14Z",
+    "pubmed:40953261": "2026-12-25T01:18:14Z",
+    "pubmed:40450691": "2026-12-25T01:18:14Z",
+    "pubmed:40145385": "2026-12-25T01:18:14Z",
     "pubmed:34622888": "2026-12-20T04:56:26Z",
     "pubmed:36397834": "2026-12-22T06:41:37Z",
     "pubmed:36108048": "2026-12-23T05:58:15Z",
@@ -139,8 +139,8 @@
     "pubmed:41339547": "2026-12-23T05:58:15Z",
     "pubmed:40739343": "2026-12-23T05:58:15Z",
     "pubmed:39695226": "2026-12-23T05:58:15Z",
-    "pubmed:42845701": "2026-12-18T00:31:36Z",
-    "biorxiv:10.1101/2025.08.03.668343": "2026-12-18T00:31:36Z",
+    "pubmed:42845701": "2026-12-25T01:18:14Z",
+    "biorxiv:10.1101/2025.08.03.668343": "2026-12-25T01:18:14Z",
     "pubmed:42856427": "2026-12-20T04:56:26Z",
     "pubmed:42056544": "2026-12-20T04:56:26Z",
     "pubmed:39448841": "2026-12-20T04:56:26Z",
@@ -149,25 +149,25 @@
     "pubmed:34759384": "2026-12-20T04:56:26Z",
     "pubmed:31341280": "2026-12-20T04:56:26Z",
     "pubmed:27995916": "2026-12-20T04:56:26Z",
-    "pubmed:42875488": "2026-12-18T00:31:36Z",
-    "pubmed:42875487": "2026-12-18T00:31:36Z",
-    "pubmed:42879533": "2026-12-18T00:31:36Z",
-    "pubmed:42818144": "2026-12-18T00:31:36Z",
-    "pubmed:40120690": "2026-12-18T00:31:36Z",
+    "pubmed:42875488": "2026-12-25T01:18:14Z",
+    "pubmed:42875487": "2026-12-25T01:18:14Z",
+    "pubmed:42879533": "2026-12-25T01:18:14Z",
+    "pubmed:42818144": "2026-12-25T01:18:14Z",
+    "pubmed:40120690": "2026-12-25T01:18:14Z",
     "pubmed:37433327": "2026-12-20T04:56:26Z",
     "biorxiv:10.64898/2026.10.19.760300": "2026-12-22T06:41:37Z",
     "biorxiv:10.64898/2026.10.19.759896": "2026-12-23T05:58:15Z",
-    "pubmed:38662830": "2026-12-18T00:31:36Z",
-    "pubmed:24352111": "2026-12-18T00:31:36Z",
-    "pubmed:42906913": "2026-12-18T00:31:36Z",
+    "pubmed:38662830": "2026-12-25T01:18:14Z",
+    "pubmed:24352111": "2026-12-25T01:18:14Z",
+    "pubmed:42906913": "2026-12-25T01:18:14Z",
     "pubmed:38289949": "2026-12-19T05:07:41Z",
     "pubmed:37398067": "2026-12-19T05:07:41Z",
     "pubmed:42926493": "2026-12-20T04:56:26Z",
     "pubmed:41332739": "2026-12-22T06:41:37Z",
-    "pubmed:40631088": "2026-12-18T00:31:36Z",
-    "pubmed:37695922": "2026-12-18T00:31:36Z",
-    "pubmed:37632837": "2026-12-18T00:31:36Z",
-    "pubmed:25389263": "2026-12-18T00:31:36Z",
+    "pubmed:40631088": "2026-12-25T01:18:14Z",
+    "pubmed:37695922": "2026-12-25T01:18:14Z",
+    "pubmed:37632837": "2026-12-25T01:18:14Z",
+    "pubmed:25389263": "2026-12-25T01:18:14Z",
     "pubmed:42926814": "2026-12-21T05:36:16Z",
     "pubmed:41339749": "2026-12-21T05:36:16Z",
     "pubmed:40993395": "2026-12-21T05:36:16Z",
@@ -217,7 +217,7 @@
     "pubmed:25436519": "2026-12-21T05:36:16Z",
     "pubmed:39714958": "2026-12-22T06:41:37Z",
     "pubmed:36493355": "2026-12-22T06:41:37Z",
-    "biorxiv:10.1101/2024.06.24.600095": "2026-12-18T00:31:36Z",
+    "biorxiv:10.1101/2024.06.24.600095": "2026-12-25T01:18:14Z",
     "pubmed:42995993": "2026-12-20T04:56:26Z",
     "pubmed:42995956": "2026-12-20T04:56:26Z",
     "pubmed:42995874": "2026-12-20T04:56:26Z",
@@ -234,14 +234,14 @@
     "pubmed:25902402": "2026-12-21T05:36:16Z",
     "pubmed:43003026": "2026-12-22T06:41:37Z",
     "pubmed:43003839": "2026-12-22T06:41:37Z",
-    "pubmed:40894640": "2026-12-18T00:31:36Z",
-    "pubmed:42258711": "2026-12-18T00:31:36Z",
-    "biorxiv:10.64898/2026.04.26.720818": "2026-12-18T00:31:36Z",
+    "pubmed:40894640": "2026-12-25T01:18:14Z",
+    "pubmed:42258711": "2026-12-25T01:18:14Z",
+    "biorxiv:10.64898/2026.04.26.720818": "2026-12-25T01:18:14Z",
     "pubmed:42995841": "2026-12-21T05:36:16Z",
     "pubmed:37131615": "2026-12-23T05:58:15Z",
-    "biorxiv:10.64898/2026.11.17.767279": "2026-12-18T00:31:36Z",
-    "pubmed:43053449": "2026-12-18T00:31:36Z",
-    "pubmed:38605024": "2026-12-18T00:31:36Z",
+    "biorxiv:10.64898/2026.11.17.767279": "2026-12-25T01:18:14Z",
+    "pubmed:43053449": "2026-12-25T01:18:14Z",
+    "pubmed:38605024": "2026-12-25T01:18:14Z",
     "pubmed:33863889": "2026-12-19T05:07:41Z",
     "pubmed:33501432": "2026-12-19T05:07:41Z",
     "pubmed:33299994": "2026-12-19T05:07:41Z",
@@ -288,9 +288,9 @@
     "pubmed:37996753": "2026-12-22T06:41:37Z",
     "pubmed:40744494": "2026-12-23T05:58:15Z",
     "pubmed:39386640": "2026-12-23T05:58:15Z",
-    "pubmed:43084643": "2026-12-18T00:31:36Z",
-    "pubmed:43100275": "2026-12-18T00:31:36Z",
-    "pubmed:43100765": "2026-12-18T00:31:36Z",
+    "pubmed:43084643": "2026-12-25T01:18:14Z",
+    "pubmed:43100275": "2026-12-25T01:18:14Z",
+    "pubmed:43100765": "2026-12-25T01:18:14Z",
     "pubmed:38645026": "2026-12-21T05:36:16Z",
     "biorxiv:10.64898/2025.12.30.696949": "2026-12-21T05:36:16Z",
     "pubmed:43060075": "2026-12-22T06:41:37Z",
@@ -298,15 +298,17 @@
     "pubmed:38452047": "2026-12-22T06:41:37Z",
     "pubmed:43060090": "2026-12-23T05:58:15Z",
     "pubmed:38273065": "2026-12-23T05:58:15Z",
-    "biorxiv:10.1101/2025.09.29.678932": "2026-12-18T00:31:36Z",
-    "pubmed:37662224": "2026-12-18T00:31:36Z",
+    "biorxiv:10.1101/2025.09.29.678932": "2026-12-25T01:18:14Z",
+    "pubmed:37662224": "2026-12-25T01:18:14Z",
     "pubmed:43149755": "2026-12-22T06:41:37Z",
     "pubmed:43149754": "2026-12-22T06:41:37Z",
-    "pubmed:43100255": "2026-12-18T00:31:36Z",
-    "biorxiv:10.1101/2025.10.01.679929": "2026-12-18T17:42:25Z",
+    "pubmed:43100255": "2026-12-25T01:18:14Z",
+    "biorxiv:10.1101/2025.10.01.679929": "2026-12-25T01:18:14Z",
     "pubmed:43222641": "2026-12-22T06:41:37Z",
     "pubmed:43224073": "2026-12-22T16:44:03Z",
-    "pubmed:43229422": "2026-12-23T13:44:58Z"
+    "pubmed:43229422": "2026-12-23T13:44:58Z",
+    "pubmed:43239888": "2026-12-25T01:18:14Z",
+    "pubmed:43239881": "2026-12-25T01:18:14Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -16361,7 +16363,7 @@
     "urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8": {
       "id": "urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8",
       "first_seen": "2026-09-18T20:53:28Z",
-      "updated": "2026-12-18T17:42:25Z",
+      "updated": "2026-12-25T01:18:14Z",
       "records": {
         "pubmed:41256432": {
           "source": "pubmed",
@@ -16875,7 +16877,7 @@
           "doi": "10.1101/2025.10.01.679929",
           "status": "preprint",
           "journal": "Nature Methods",
-          "version": "",
+          "version": "1",
           "publication_date": "2026-12-07",
           "identifiers": [],
           "relations": [
@@ -16997,6 +16999,18 @@
             "bioRxiv published-version metadata"
           ],
           "matched_record": "pubmed:43149754"
+        },
+        {
+          "record": "biorxiv:10.1101/2025.10.01.679929",
+          "rank": 2,
+          "method": "biorxiv_published_version",
+          "identifiers": [
+            "doi:10.1038/s41592-026-03340-2"
+          ],
+          "evidence": [
+            "bioRxiv published-version metadata"
+          ],
+          "matched_record": "biorxiv:10.1101/2025.10.01.679929"
         }
       ],
       "published": "2025-10-02T00:00:00Z"
@@ -18133,7 +18147,7 @@
     "urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f": {
       "id": "urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f",
       "first_seen": "2026-09-18T20:53:28Z",
-      "updated": "2026-12-22T16:44:03Z",
+      "updated": "2026-12-25T01:18:14Z",
       "records": {
         "pubmed:41279593": {
           "source": "pubmed",
@@ -18479,6 +18493,218 @@
           "publication_date": "",
           "identifiers": [],
           "relations": []
+        },
+        "pubmed:43239881": {
+          "source": "pubmed",
+          "source_id": "43239881",
+          "title": "Programmed mineralization of metal oxides by de novo-designed protein templates.",
+          "authors": [
+            {
+              "name": "Amijai Saragovi",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-4376-1390"
+            },
+            {
+              "name": "Harley Pyles",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0003-2695-4075"
+            },
+            {
+              "name": "Evelyn B Huddy",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-5455-416X"
+            },
+            {
+              "name": "Andrew J Borst",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0003-4297-7824"
+            },
+            {
+              "name": "Nikita Hanikel",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-3292-5070"
+            },
+            {
+              "name": "Paul S Kwon",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Fátima A Dávila-Hernández",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-7699-2750"
+            },
+            {
+              "name": "Xinqi Li",
+              "affiliations": [
+                "Physical Sciences Division, Pacific Northwest National Laboratory, Richland, WA, USA.",
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0008-8021-0791"
+            },
+            {
+              "name": "Alexis Courbet",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA.",
+                "Centre de Biologie Structurale, Université de Montpellier, CNRS, INSERM. Montpellier, France."
+              ],
+              "orcid": "0000-0003-0539-7011"
+            },
+            {
+              "name": "Ryan D Kibler",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-6984-9887"
+            },
+            {
+              "name": "Wenzhao Dai",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Chemistry, University of Zürich, Zürich, Switzerland."
+              ],
+              "orcid": "0000-0001-7561-8727"
+            },
+            {
+              "name": "Lukasz Goldschmidt",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-2925-1159"
+            },
+            {
+              "name": "Dionne K Vafeados",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-2560-8907"
+            },
+            {
+              "name": "Aza Allen",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-8053-9070"
+            },
+            {
+              "name": "Kenneth D Carr",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0005-1929-3952"
+            },
+            {
+              "name": "Asim K Bera",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-9473-2912"
+            },
+            {
+              "name": "Alex Kang",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-5487-0499"
+            },
+            {
+              "name": "Evans Brackenbrough",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0004-1476-0219"
+            },
+            {
+              "name": "Sakshi Yadav Schmid",
+              "affiliations": [
+                "Physical Sciences Division, Pacific Northwest National Laboratory, Richland, WA, USA.",
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Yuna Bae",
+              "affiliations": [
+                "Physical Sciences Division, Pacific Northwest National Laboratory, Richland, WA, USA.",
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-2604-1180"
+            },
+            {
+              "name": "Lance Stewart",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0003-4264-5125"
+            },
+            {
+              "name": "Shuai Zhang",
+              "affiliations": [
+                "Physical Sciences Division, Pacific Northwest National Laboratory, Richland, WA, USA.",
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0003-0170-6470"
+            },
+            {
+              "name": "James J De Yoreo",
+              "affiliations": [
+                "Physical Sciences Division, Pacific Northwest National Laboratory, Richland, WA, USA.",
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-9541-733X"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-7896-6217"
+            }
+          ],
+          "abstract": "We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two interfaces promoting hematite growth in conditions typically yielding magnetite and three interfaces promoting heterogeneous zinc oxide (ZnO) nucleation under conditions in which traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO-nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal oxide hybrid materials with tunable structure and function.",
+          "date": "2026-12-24",
+          "url": "https://doi.org/10.1126/science.aef4193",
+          "doi": "10.1126/science.aef4193",
+          "status": "published",
+          "journal": "Science (New York, N.Y.)",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": []
         }
       },
       "matched_researchers": {
@@ -18502,6 +18728,18 @@
             "via_work": "urn:uuid:e0bcf50d-9504-5d0f-8712-43761b15f37f",
             "via_record": "pubmed:41279593",
             "method": "shared_identifier"
+          },
+          {
+            "record": "pubmed:43239881",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "orcid",
+                "orcid": "0000-0001-7896-6217"
+              }
+            ]
           }
         ]
       },
@@ -18527,6 +18765,33 @@
           "identifiers": [
             "biorxiv:10.1101/2024.06.24.600095",
             "doi:10.1101/2024.06.24.600095"
+          ],
+          "matched_record": "biorxiv:10.1101/2024.06.24.600095"
+        },
+        {
+          "record": "pubmed:43239881",
+          "rank": 4,
+          "method": "normalized_title_and_authors",
+          "overlapping_authors": [
+            "Alex Kang",
+            "Alexis Courbet",
+            "Amijai Saragovi",
+            "Andrew J Borst",
+            "Aza Allen",
+            "David Baker",
+            "Dionne K Vafeados",
+            "Evans Brackenbrough",
+            "Evelyn B Huddy",
+            "Harley Pyles",
+            "Kenneth D Carr",
+            "Lance Stewart",
+            "Lukasz Goldschmidt",
+            "Nikita Hanikel",
+            "Ryan D Kibler",
+            "Shuai Zhang",
+            "Wenzhao Dai",
+            "Xinqi Li",
+            "Yuna Bae"
           ],
           "matched_record": "biorxiv:10.1101/2024.06.24.600095"
         }
@@ -54905,6 +55170,191 @@
         }
       ],
       "published": "2022-09-01T00:00:00Z"
+    },
+    "urn:uuid:0a9ee9fb-e06e-5d7b-a758-c407d500bcb0": {
+      "id": "urn:uuid:0a9ee9fb-e06e-5d7b-a758-c407d500bcb0",
+      "first_seen": "2026-12-25T01:18:14Z",
+      "updated": "2026-12-25T01:18:14Z",
+      "records": {
+        "pubmed:43239888": {
+          "source": "pubmed",
+          "source_id": "43239888",
+          "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies.",
+          "authors": [
+            {
+              "name": "Le Tracy Yu",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-9904-6460"
+            },
+            {
+              "name": "Xinqi Li",
+              "affiliations": [
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA.",
+                "Integrated Discovery Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, USA."
+              ],
+              "orcid": "0009-0008-8021-0791"
+            },
+            {
+              "name": "Harley Pyles",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0003-2695-4075"
+            },
+            {
+              "name": "Anjali P Patni",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Department of Oral Health Sciences, University of Washington, School of Dentistry, Seattle, WA, USA.",
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington, School of Medicine, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-1745-6552"
+            },
+            {
+              "name": "Andrew J Borst",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0003-4297-7824"
+            },
+            {
+              "name": "Neville P Bethel",
+              "affiliations": [
+                "Department of Chemistry & Biochemistry, University of California San Diego, San Diego, CA, USA."
+              ],
+              "orcid": "0000-0001-7576-9613"
+            },
+            {
+              "name": "Paul S Kwon",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Connor Weidle",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-9354-2276"
+            },
+            {
+              "name": "Ryan D Kibler",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-6984-9887"
+            },
+            {
+              "name": "Kenneth D Carr",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0005-1929-3952"
+            },
+            {
+              "name": "Yulai Liu",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-8175-6269"
+            },
+            {
+              "name": "Dongsheng Li",
+              "affiliations": [
+                "Integrated Discovery Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, USA."
+              ],
+              "orcid": "0000-0002-1030-146X"
+            },
+            {
+              "name": "Stanislav Moroz",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0009-0002-6209-421X"
+            },
+            {
+              "name": "Hannele Ruohola-Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Department of Oral Health Sciences, University of Washington, School of Dentistry, Seattle, WA, USA.",
+                "Institute for Stem Cell and Regenerative Medicine, University of Washington, School of Medicine, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0002-5588-4531"
+            },
+            {
+              "name": "Shuai Zhang",
+              "affiliations": [
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA.",
+                "Integrated Discovery Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, USA."
+              ],
+              "orcid": "0000-0003-0170-6470"
+            },
+            {
+              "name": "James De Yoreo",
+              "affiliations": [
+                "Department of Materials Science and Engineering, University of Washington, Seattle, WA, USA.",
+                "Integrated Discovery Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, USA."
+              ],
+              "orcid": "0000-0002-9541-733X"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Department of Biochemistry, University of Washington, Seattle, WA, USA.",
+                "Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, WA, USA."
+              ],
+              "orcid": "0000-0001-7896-6217"
+            }
+          ],
+          "abstract": "Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo designed proteins can template and confine HAp mineralization. We designed trimeric assemblies with inner surfaces chemically complementary to the HAp {010} facet and assembled these through additional interfaces into D3 oligomers, one-dimensional nanotubes, and two-dimensional arrays. Electron microscopy revealed templated mineralization and confinement at each hierarchical level, with mineral shape guided by the underlying protein architecture. Kinetic characterization showed that the designed protein-mineral interface mediates the conversion of an initially formed amorphous phase to ordered HAp. Our results establish a framework for programmable protein-guided mineralization, providing a foundation for next-generation hybrid materials.",
+          "date": "2026-12-24",
+          "url": "https://doi.org/10.1126/science.aef2946",
+          "doi": "10.1126/science.aef2946",
+          "status": "published",
+          "journal": "Science (New York, N.Y.)",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:43239888",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "orcid",
+                "orcid": "0000-0001-7896-6217"
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:43239888",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2026-12-24T00:00:00Z"
     }
   },
   "aliases": {
