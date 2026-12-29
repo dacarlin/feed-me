@@ -2,19 +2,19 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-29T07:01:39Z",
+      "last_success": "2026-12-29T17:14:12Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-29T07:01:39Z",
+      "last_success": "2026-12-29T17:14:12Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
-      "last_success": "2026-12-28T01:03:04Z",
+      "last_success": "2026-12-29T17:14:12Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-29T07:01:39Z",
+      "last_success": "2026-12-29T17:14:12Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -8120,7 +8120,7 @@
     "urn:uuid:921c43a3-773d-5475-a3ae-fa9914268659": {
       "id": "urn:uuid:921c43a3-773d-5475-a3ae-fa9914268659",
       "first_seen": "2026-09-11T17:54:26Z",
-      "updated": "2026-09-11T17:54:26Z",
+      "updated": "2026-12-29T17:14:12Z",
       "records": {
         "pubmed:41847033": {
           "source": "pubmed",
@@ -8187,7 +8187,92 @@
           "identifiers": [
             "pmc:PMC12991122"
           ],
-          "relations": []
+          "relations": [
+            {
+              "kind": "is_preprint_of",
+              "target": "pubmed:43222641",
+              "evidence": "PubMed preprint UpdateIn"
+            }
+          ]
+        },
+        "pubmed:43222641": {
+          "source": "pubmed",
+          "source_id": "43222641",
+          "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.",
+          "authors": [
+            {
+              "name": "Priyanka Mishra",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States.",
+                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Adam Chazin-Gray",
+              "affiliations": [
+                "Department of Molecular Engineering, University of Washington, Seattle, Washington98195, United States.",
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Gaëlle Lamon",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Kathryn Tao",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States.",
+                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "David Kim",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": "0000-0002-0023-956X"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Nathaniel J Traaseth",
+              "affiliations": [
+                "Department of Chemistry, New York University, New York, New York10003, United States.",
+                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
+              ],
+              "orcid": "0000-0002-1185-6088"
+            }
+          ],
+          "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
+          "date": "2026-12-21",
+          "url": "https://doi.org/10.1021/jacs.6c04842",
+          "doi": "10.1021/jacs.6c04842",
+          "status": "published",
+          "journal": "Journal of the American Chemical Society",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": [
+            {
+              "kind": "update_of",
+              "target": "pubmed:41847033",
+              "evidence": "PubMed UpdateOf; target must be a preprint"
+            }
+          ]
         }
       },
       "matched_researchers": {
@@ -8212,6 +8297,27 @@
                 ]
               }
             ]
+          },
+          {
+            "record": "pubmed:43222641",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "name_and_affiliations",
+                "affiliations": [
+                  "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                  "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                  "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
+                ],
+                "matched_affiliations": [
+                  "Institute for Protein Design",
+                  "University of Washington",
+                  "Department of Biochemistry"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -8220,6 +8326,54 @@
           "record": "pubmed:41847033",
           "method": "new_work",
           "reason": "no existing work"
+        },
+        {
+          "record": "pubmed:43222641",
+          "method": "new_work",
+          "reason": "no existing work"
+        },
+        {
+          "record": "pubmed:41847033",
+          "method": "merge_existing_works",
+          "retained_id": "urn:uuid:921c43a3-773d-5475-a3ae-fa9914268659",
+          "retired_id": "urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1"
+        },
+        {
+          "record": "pubmed:41847033",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:43222641"
+          ],
+          "evidence": [
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:43222641"
+        },
+        {
+          "record": "pubmed:41847033",
+          "rank": 3,
+          "method": "shared_identifier",
+          "identifiers": [
+            "doi:10.64898/2026.03.05.709893",
+            "pmc:PMC12991122",
+            "pubmed:41847033"
+          ],
+          "matched_record": "pubmed:41847033"
+        },
+        {
+          "record": "pubmed:43222641",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:41847033",
+            "pubmed:43222641"
+          ],
+          "evidence": [
+            "PubMed UpdateOf; target must be a preprint",
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:41847033"
         }
       ],
       "published": "2026-03-05T00:00:00Z"
@@ -20943,7 +21097,7 @@
     "urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8": {
       "id": "urn:uuid:c0d0baa2-7040-5523-a813-967f99cad1a8",
       "first_seen": "2026-09-20T04:52:37Z",
-      "updated": "2026-12-22T16:44:03Z",
+      "updated": "2026-12-29T17:14:12Z",
       "records": {
         "pubmed:41509375": {
           "source": "pubmed",
@@ -21577,7 +21731,13 @@
           "identifiers": [
             "pmc:PMC12776560"
           ],
-          "relations": []
+          "relations": [
+            {
+              "kind": "is_preprint_of",
+              "target": "pubmed:43224073",
+              "evidence": "PubMed preprint UpdateIn"
+            }
+          ]
         },
         "biorxiv:10.64898/2025.12.30.696949": {
           "source": "biorxiv",
@@ -22291,7 +22451,13 @@
           "version": "",
           "publication_date": "",
           "identifiers": [],
-          "relations": []
+          "relations": [
+            {
+              "kind": "update_of",
+              "target": "pubmed:41509375",
+              "evidence": "PubMed UpdateOf; target must be a preprint"
+            }
+          ]
         }
       },
       "matched_researchers": {
@@ -22400,6 +22566,32 @@
             "Zi Yang"
           ],
           "matched_record": "biorxiv:10.64898/2025.12.30.696949"
+        },
+        {
+          "record": "pubmed:41509375",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:43224073"
+          ],
+          "evidence": [
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:43224073"
+        },
+        {
+          "record": "pubmed:43224073",
+          "rank": 1,
+          "method": "explicit_relationship",
+          "identifiers": [
+            "pubmed:41509375",
+            "pubmed:43224073"
+          ],
+          "evidence": [
+            "PubMed UpdateOf; target must be a preprint",
+            "PubMed preprint UpdateIn"
+          ],
+          "matched_record": "pubmed:41509375"
         }
       ],
       "published": "2025-12-30T00:00:00Z"
@@ -54946,119 +55138,6 @@
       ],
       "published": "2026-05-02T00:00:00Z"
     },
-    "urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1": {
-      "id": "urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1",
-      "first_seen": "2026-12-22T06:41:37Z",
-      "updated": "2026-12-22T06:41:37Z",
-      "records": {
-        "pubmed:43222641": {
-          "source": "pubmed",
-          "source_id": "43222641",
-          "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA.",
-          "authors": [
-            {
-              "name": "Priyanka Mishra",
-              "affiliations": [
-                "Department of Chemistry, New York University, New York, New York10003, United States.",
-                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Adam Chazin-Gray",
-              "affiliations": [
-                "Department of Molecular Engineering, University of Washington, Seattle, Washington98195, United States.",
-                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Gaëlle Lamon",
-              "affiliations": [
-                "Department of Chemistry, New York University, New York, New York10003, United States."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Kathryn Tao",
-              "affiliations": [
-                "Department of Chemistry, New York University, New York, New York10003, United States.",
-                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "David Kim",
-              "affiliations": [
-                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
-                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States."
-              ],
-              "orcid": "0000-0002-0023-956X"
-            },
-            {
-              "name": "David Baker",
-              "affiliations": [
-                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
-                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
-                "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
-              ],
-              "orcid": null
-            },
-            {
-              "name": "Nathaniel J Traaseth",
-              "affiliations": [
-                "Department of Chemistry, New York University, New York, New York10003, United States.",
-                "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, Minnesota55905, United States."
-              ],
-              "orcid": "0000-0002-1185-6088"
-            }
-          ],
-          "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
-          "date": "2026-12-21",
-          "url": "https://doi.org/10.1021/jacs.6c04842",
-          "doi": "10.1021/jacs.6c04842",
-          "status": "published",
-          "journal": "Journal of the American Chemical Society",
-          "version": "",
-          "publication_date": "",
-          "identifiers": [],
-          "relations": []
-        }
-      },
-      "matched_researchers": {
-        "david-baker": [
-          {
-            "record": "pubmed:43222641",
-            "matched": true,
-            "reason": "strong author identity",
-            "evidence": [
-              {
-                "author": "David Baker",
-                "method": "name_and_affiliations",
-                "affiliations": [
-                  "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
-                  "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
-                  "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
-                ],
-                "matched_affiliations": [
-                  "Institute for Protein Design",
-                  "University of Washington",
-                  "Department of Biochemistry"
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      "deduplication": [
-        {
-          "record": "pubmed:43222641",
-          "method": "new_work",
-          "reason": "no existing work"
-        }
-      ],
-      "published": "2026-12-21T00:00:00Z"
-    },
     "urn:uuid:6cfb52db-860a-5ed1-aa4a-ee8716f6f0a0": {
       "id": "urn:uuid:6cfb52db-860a-5ed1-aa4a-ee8716f6f0a0",
       "first_seen": "2026-12-23T13:44:58Z",
@@ -55362,7 +55441,8 @@
     "urn:uuid:f9f935fd-6d91-53b9-af07-683764a49ed9": "urn:uuid:d9c869ba-c709-5c1a-8aac-288b447ba30d",
     "urn:uuid:774c2fb4-0ae9-5cf2-8d00-7dd18040ab6b": "urn:uuid:b2250367-ed96-58b8-9a5d-46cdfc1bc714",
     "urn:uuid:8d4d0d55-819e-5f56-ae34-a71bae63d702": "urn:uuid:139d2550-a0a4-5767-83d6-dd64246f61d8",
-    "urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0": "urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f"
+    "urn:uuid:beafbb52-e8fd-5b15-a337-8970045318f0": "urn:uuid:fb74c22a-6f6e-5bf5-a602-878c8949732f",
+    "urn:uuid:fc9e0ae1-1bb2-50e2-8b40-a83a050452d1": "urn:uuid:921c43a3-773d-5475-a3ae-fa9914268659"
   },
   "rejected": {
     "arxiv:2612.33788": {
