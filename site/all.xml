@@ -7,7 +7,79 @@
   <author>
     <name>pubtracker</name>
   </author>
-  <updated>2026-12-29T17:14:12Z</updated>
+  <updated>2026-12-31T21:23:26Z</updated>
+  <entry>
+    <id>urn:uuid:65741ca5-0385-5a21-980e-3857fb9ee05e</id>
+    <title>Modular Engineering of Protein Nanoparticles for Programmable Receptor Targeting and Cargo Loading.</title>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T21:23:26Z</updated>
+    <link href="https://doi.org/10.1021/acs.bioconjchem.6c00516" rel="alternate" />
+    <category term="published" />
+    <author>
+      <name>Audrey Olshefsky</name>
+    </author>
+    <author>
+      <name>Gabriel L Butterfield</name>
+    </author>
+    <author>
+      <name>Marc J Lajoie</name>
+    </author>
+    <author>
+      <name>Samuel P Wrenn</name>
+    </author>
+    <author>
+      <name>Rashmi Ravichandran</name>
+    </author>
+    <author>
+      <name>Sharon Ke</name>
+    </author>
+    <author>
+      <name>Justin Decarreau</name>
+    </author>
+    <author>
+      <name>Rebecca Cole</name>
+    </author>
+    <author>
+      <name>Xinting Li</name>
+    </author>
+    <author>
+      <name>Anindya Roy</name>
+    </author>
+    <author>
+      <name>Daniel Ellis</name>
+    </author>
+    <author>
+      <name>Una Nattermann</name>
+    </author>
+    <author>
+      <name>Christian Richardson</name>
+    </author>
+    <author>
+      <name>Issa Benna</name>
+    </author>
+    <author>
+      <name>Lauren Carter</name>
+    </author>
+    <author>
+      <name>Suzie H Pun</name>
+    </author>
+    <author>
+      <name>David Baker</name>
+    </author>
+    <author>
+      <name>Neil P King</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Authors: Audrey Olshefsky; Gabriel L Butterfield; Marc J Lajoie; Samuel P Wrenn; Rashmi Ravichandran; Sharon Ke; Justin Decarreau; Rebecca Cole; Xinting Li; Anindya Roy; Daniel Ellis; Una Nattermann; Christian Richardson; Issa Benna; Lauren Carter; Suzie H Pun; David Baker; Neil P King&lt;/p&gt;
+&lt;p&gt;Sources: pubmed&lt;/p&gt;
+&lt;p&gt;Publication date: 2026-12-31&lt;/p&gt;
+&lt;p&gt;Journal: Bioconjugate chemistry&lt;/p&gt;
+&lt;p&gt;Targeting specific cell populations is a fundamental capability of any drug delivery platform and remains challenging for both synthetic and viral delivery systems. Our group previously designed and evolved a protein nanoparticle to encapsulate its own mRNA genome, improve its packaging efficiency, and extend its circulation half-life in vivo. Here, we demonstrate that the resulting synthetic nucleocapsid can be modularly retargeted to cancer cell lines by simple genetic fusion of previously validated receptor binding domains. In parallel, the cargo can be reassigned by mutation of interior surface residues to allow either RNA packaging or coupling to small molecules. With both RNA- and fluorescence-based readouts, we report target-dependent binding to cell lines expressing EGFR, Her2, and αvβ6 integrin. Finally, we demonstrate target-dependent internalization of EGFR-targeted nanoparticles by confocal microscopy. Our results establish synthetic nucleocapsids as a modular platform for receptor-specific targeting and programmable cargo loading.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1021/acs.bioconjchem.6c00516"&gt;pubmed (published) — DOI: 10.1021/acs.bioconjchem.6c00516&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://doi.org/10.1021/acs.bioconjchem.6c00516"&gt;Published version — DOI: 10.1021/acs.bioconjchem.6c00516&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>urn:uuid:0a9ee9fb-e06e-5d7b-a758-c407d500bcb0</id>
     <title>Templating and confining calcium phosphate mineralization within designed protein assemblies.</title>
@@ -14093,84 +14165,6 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-021-21511-x"&gt;pubmed (published) — DOI: 10.1038/s41467-021-21511-x&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://doi.org/10.1038/s41467-021-21511-x"&gt;Published version — DOI: 10.1038/s41467-021-21511-x&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <id>urn:uuid:b4ef54ae-6ceb-578f-bde4-f3c8cceec7ac</id>
-    <title>Design of biologically active binary protein 2D materials.</title>
-    <published>2021-01-06T00:00:00Z</published>
-    <updated>2026-11-02T21:41:53Z</updated>
-    <link href="https://doi.org/10.1038/s41586-020-03120-8" rel="alternate" />
-    <category term="published" />
-    <author>
-      <name>Ariel J Ben-Sasson</name>
-    </author>
-    <author>
-      <name>Joseph L Watson</name>
-    </author>
-    <author>
-      <name>William Sheffler</name>
-    </author>
-    <author>
-      <name>Matthew Camp Johnson</name>
-    </author>
-    <author>
-      <name>Alice Bittleston</name>
-    </author>
-    <author>
-      <name>Logeshwaran Somasundaram</name>
-    </author>
-    <author>
-      <name>Justin Decarreau</name>
-    </author>
-    <author>
-      <name>Fang Jiao</name>
-    </author>
-    <author>
-      <name>Jiajun Chen</name>
-    </author>
-    <author>
-      <name>Ioanna Mela</name>
-    </author>
-    <author>
-      <name>Andrew A Drabek</name>
-    </author>
-    <author>
-      <name>Sanchez M Jarrett</name>
-    </author>
-    <author>
-      <name>Stephen C Blacklow</name>
-    </author>
-    <author>
-      <name>Clemens F Kaminski</name>
-    </author>
-    <author>
-      <name>Greg L Hura</name>
-    </author>
-    <author>
-      <name>James J De Yoreo</name>
-    </author>
-    <author>
-      <name>Justin M Kollman</name>
-    </author>
-    <author>
-      <name>Hannele Ruohola-Baker</name>
-    </author>
-    <author>
-      <name>Emmanuel Derivery</name>
-    </author>
-    <author>
-      <name>David Baker</name>
-    </author>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Published&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Authors: Ariel J Ben-Sasson; Joseph L Watson; William Sheffler; Matthew Camp Johnson; Alice Bittleston; Logeshwaran Somasundaram; Justin Decarreau; Fang Jiao; Jiajun Chen; Ioanna Mela; Andrew A Drabek; Sanchez M Jarrett; Stephen C Blacklow; Clemens F Kaminski; Greg L Hura; James J De Yoreo; Justin M Kollman; Hannele Ruohola-Baker; Emmanuel Derivery; David Baker&lt;/p&gt;
-&lt;p&gt;Sources: pubmed&lt;/p&gt;
-&lt;p&gt;Publication date: 2021-01-06&lt;/p&gt;
-&lt;p&gt;Journal: Nature&lt;/p&gt;
-&lt;p&gt;Ordered two-dimensional arrays such as S-layers1,2 and designed analogues3-5 have intrigued bioengineers6,7, but with the exception of a single lattice formed with flexible linkers8, they are constituted from just one protein component. Materials composed of two components have considerable potential advantages for modulating assembly dynamics and incorporating more complex functionality9-12. Here we describe a computational method to generate co-assembling binary layers by designing rigid interfaces between pairs of dihedral protein building blocks, and use it to design a p6m lattice. The designed array components are soluble at millimolar concentrations, but when combined at nanomolar concentrations, they rapidly assemble into nearly crystalline micrometre-scale arrays nearly identical to the computational design model in vitro and in cells without the need for a two-dimensional support. Because the material is designed from the ground up, the components can be readily functionalized and their symmetry reconfigured, enabling formation of ligand arrays with distinguishable surfaces, which we demonstrate can drive extensive receptor clustering, downstream protein recruitment and signalling. Using atomic force microscopy on supported bilayers and quantitative microscopy on living cells, we show that arrays assembled on membranes have component stoichiometry and structure similar to arrays formed in vitro, and that our material can therefore impose order onto fundamentally disordered substrates such as cell membranes. In contrast to previously characterized cell surface receptor binding assemblies such as antibodies and nanocages, which are rapidly endocytosed, we find that large arrays assembled at the cell surface suppress endocytosis in a tunable manner, with potential therapeutic relevance for extending receptor engagement and immune evasion. Our work provides a foundation for a synthetic cell biology in which multi-protein macroscale materials are designed to modulate cell responses and reshape synthetic and living systems.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;pubmed (published) — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://doi.org/10.1038/s41586-020-03120-8"&gt;Published version — DOI: 10.1038/s41586-020-03120-8&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>

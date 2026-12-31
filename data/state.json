@@ -2,11 +2,11 @@
   "schema_version": 1,
   "checkpoints": {
     "biorxiv-publications": {
-      "last_success": "2026-12-31T14:37:38Z",
+      "last_success": "2026-12-31T21:23:26Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "pubmed": {
-      "last_success": "2026-12-31T14:37:38Z",
+      "last_success": "2026-12-31T21:23:26Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "arxiv": {
@@ -14,7 +14,7 @@
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     },
     "biorxiv": {
-      "last_success": "2026-12-31T14:37:38Z",
+      "last_success": "2026-12-31T21:23:26Z",
       "config": "318a8d1d592a9eb42ffcec92af8e9ba324924e17eca8041a0c89ff772505b46e"
     }
   },
@@ -308,7 +308,8 @@
     "pubmed:43224073": "2026-12-29T07:01:39Z",
     "pubmed:43229422": "2026-12-30T06:18:58Z",
     "pubmed:43239888": "2026-12-25T01:18:14Z",
-    "pubmed:43239881": "2026-12-25T01:18:14Z"
+    "pubmed:43239881": "2026-12-25T01:18:14Z",
+    "pubmed:43261827": "2026-12-31T21:23:26Z"
   },
   "works": {
     "urn:uuid:7f477453-6c38-52e7-b591-accb9b0e6576": {
@@ -55434,6 +55435,201 @@
         }
       ],
       "published": "2026-12-24T00:00:00Z"
+    },
+    "urn:uuid:65741ca5-0385-5a21-980e-3857fb9ee05e": {
+      "id": "urn:uuid:65741ca5-0385-5a21-980e-3857fb9ee05e",
+      "first_seen": "2026-12-31T21:23:26Z",
+      "updated": "2026-12-31T21:23:26Z",
+      "records": {
+        "pubmed:43261827": {
+          "source": "pubmed",
+          "source_id": "43261827",
+          "title": "Modular Engineering of Protein Nanoparticles for Programmable Receptor Targeting and Cargo Loading.",
+          "authors": [
+            {
+              "name": "Audrey Olshefsky",
+              "affiliations": [
+                "Department of Bioengineering, University of Washington, Seattle, Washington98195, United States.",
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": "0000-0002-4028-5587"
+            },
+            {
+              "name": "Gabriel L Butterfield",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Molecular and Cellular Biology, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Marc J Lajoie",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Samuel P Wrenn",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Rashmi Ravichandran",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": "0000-0002-2630-7487"
+            },
+            {
+              "name": "Sharon Ke",
+              "affiliations": [
+                "Department of Bioengineering, University of Washington, Seattle, Washington98195, United States.",
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Justin Decarreau",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Rebecca Cole",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Xinting Li",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Anindya Roy",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Daniel Ellis",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Molecular and Cellular Biology, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Una Nattermann",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                "Graduate Program in Biological Physics, Structure & Design, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Christian Richardson",
+              "affiliations": [
+                "Department of Bioengineering, University of Washington, Seattle, Washington98195, United States.",
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Issa Benna",
+              "affiliations": [
+                "Department of Bioengineering, University of Washington, Seattle, Washington98195, United States.",
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Lauren Carter",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Suzie H Pun",
+              "affiliations": [
+                "Department of Bioengineering, University of Washington, Seattle, Washington98195, United States.",
+                "Molecular Engineering and Sciences Institute, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": "0000-0003-1443-4996"
+            },
+            {
+              "name": "David Baker",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": null
+            },
+            {
+              "name": "Neil P King",
+              "affiliations": [
+                "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States."
+              ],
+              "orcid": "0000-0002-2978-4692"
+            }
+          ],
+          "abstract": "Targeting specific cell populations is a fundamental capability of any drug delivery platform and remains challenging for both synthetic and viral delivery systems. Our group previously designed and evolved a protein nanoparticle to encapsulate its own mRNA genome, improve its packaging efficiency, and extend its circulation half-life in vivo. Here, we demonstrate that the resulting synthetic nucleocapsid can be modularly retargeted to cancer cell lines by simple genetic fusion of previously validated receptor binding domains. In parallel, the cargo can be reassigned by mutation of interior surface residues to allow either RNA packaging or coupling to small molecules. With both RNA- and fluorescence-based readouts, we report target-dependent binding to cell lines expressing EGFR, Her2, and αvβ6 integrin. Finally, we demonstrate target-dependent internalization of EGFR-targeted nanoparticles by confocal microscopy. Our results establish synthetic nucleocapsids as a modular platform for receptor-specific targeting and programmable cargo loading.",
+          "date": "2026-12-31",
+          "url": "https://doi.org/10.1021/acs.bioconjchem.6c00516",
+          "doi": "10.1021/acs.bioconjchem.6c00516",
+          "status": "published",
+          "journal": "Bioconjugate chemistry",
+          "version": "",
+          "publication_date": "",
+          "identifiers": [],
+          "relations": []
+        }
+      },
+      "matched_researchers": {
+        "david-baker": [
+          {
+            "record": "pubmed:43261827",
+            "matched": true,
+            "reason": "strong author identity",
+            "evidence": [
+              {
+                "author": "David Baker",
+                "method": "name_and_affiliations",
+                "affiliations": [
+                  "Institute for Protein Design, University of Washington, Seattle, Washington98195, United States.",
+                  "Department of Biochemistry, University of Washington, Seattle, Washington98195, United States.",
+                  "Howard Hughes Medical Institute, University of Washington, Seattle, Washington98195, United States."
+                ],
+                "matched_affiliations": [
+                  "Institute for Protein Design",
+                  "University of Washington",
+                  "Department of Biochemistry"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "deduplication": [
+        {
+          "record": "pubmed:43261827",
+          "method": "new_work",
+          "reason": "no existing work"
+        }
+      ],
+      "published": "2026-12-31T00:00:00Z"
     }
   },
   "aliases": {
